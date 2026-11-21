@@ -1,4 +1,4 @@
-﻿'use client'
+'use client'
 
 import { Disc3, Download, FileDown, LoaderCircle, Palette, Play, Presentation } from 'lucide-react'
 import { useEffect, useMemo, useRef, useState } from 'react'
@@ -12,6 +12,7 @@ import { analyzeDesign, parsePdf } from '@/lib/pdf-client'
 import { ocrScanned, stepOneScan, stepTwoExpand } from '@/lib/pipeline'
 import { extractReferenceSources } from '@/lib/reference-sources'
 import { renderDocumentHtml, softTint } from '@/lib/render-document'
+import { renderVisualBentoHtml } from '@/lib/visual-bento-renderer'
 import {
   DEFAULT_THEME,
   FIXED_TEST_COUNT,
@@ -414,7 +415,11 @@ export function Workbench() {
     }
   }, [run.doc, run.figures, design, productType, language, ref1, ref2, includeR1, subject, targetPages, theme])
 
-  const html = useMemo(() => (renderOptions ? renderDocumentHtml(renderOptions) : null), [renderOptions])
+  const [visualMode, setVisualMode] = useState<'classic' | 'bento'>('bento')
+  const html = useMemo(() => {
+    if (!renderOptions) return null
+    return visualMode === 'bento' ? renderVisualBentoHtml(renderOptions) : renderDocumentHtml(renderOptions)
+  }, [renderOptions, visualMode])
 
   const [audit, setAudit] = useState<RenderAudit | null>(null)
   useEffect(() => {
@@ -733,7 +738,21 @@ export function Workbench() {
                 </h2>
                   <p className="text-sm text-muted-foreground">Exactly {targetPages} fixed A4 page{Number(targetPages) === 1 ? '' : 's'} in the sample&apos;s colors, fonts and margins.</p>
               </div>
-              <div className="flex flex-wrap gap-2">
+                            <div className="flex flex-wrap gap-2">
+                <Button
+                  type="button"
+                  variant={visualMode === 'bento' ? 'default' : 'outline'}
+                  onClick={() => setVisualMode('bento')}
+                >
+                  Visual Bento + Infographic
+                </Button>
+                <Button
+                  type="button"
+                  variant={visualMode === 'classic' ? 'default' : 'outline'}
+                  onClick={() => setVisualMode('classic')}
+                >
+                  Classic Layout
+                </Button>
                 <Button variant="outline" onClick={exportPdf} disabled={exporting !== null}>
                   {exporting === 'pdf' ? <LoaderCircle className="size-4 animate-spin" aria-hidden="true" /> : <Download className="size-4" aria-hidden="true" />}
                   {exporting === 'pdf' ? 'Generating PDF…' : 'Download PDF'}
