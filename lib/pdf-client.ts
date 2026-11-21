@@ -286,9 +286,9 @@ export async function analyzeDesign(file: File): Promise<DesignSpec> {
     logo = await findLogo(px.canvas, 1, null, px.img).catch(() => '')
   }
   const owner = tail
-    .split(/\s*[·|•]\s*/)
+    .split(/\s*[Â·|â€¢]\s*/)
     .filter((s) => s && !/\bref/i.test(s) && !/^\d+$/.test(s))
-    .join(' · ')
+    .join(' Â· ')
   const swatches = extractSwatches(data)
   if (!swatches.length) throw new Error('Could not read the colors of the design sample')
   if (imageCanvas) layout = detectImageLayout(imageCanvas, swatches)
@@ -328,34 +328,74 @@ export async function extractFigures(
   pages: { page: number; text: string }[],
   max = FIGURE_CANDIDATE_LIMIT,
   background = '#FFFFFF',
-  subjectTerms: string[] = [],
+  _subjectTerms: string[] = [],
 ): Promise<Figure[]> {
   const doc = await openPdf(file)
   const pdfjs = await getPdfjs()
   const figures: Figure[] = []
-  const regions = new Map<number, FigureRegion[]>()
-  const signatures = new Set<string>()
   const paper = hexToRgb(background)
   const imageOps = new Set(IMAGE_OPS_KEYS.map((key) => pdfjs.OPS[key]))
   const isInk = (r: number, g: number, b: number) =>
-    Math.abs(r - paper[0]) + Math.abs(g - paper[1]) + Math.abs(b - paper[2]) > 60
+    Math.abs(r - paper.at(0)!) + Math.abs(g - paper.at(1)!) + Math.abs(b - paper.at(2)!) > 40
 
-  const add = (pageNumber: number, context: string, canvas: HTMLCanvasElement, region: FigureRegion) => {
-    if (region.w < 60 || region.h < 60 || region.x < 0 || region.y < 0) return
-    if (region.x + region.w > canvas.width + 1 || region.y + region.h > canvas.height + 1) return
-    // Running heads, footers, divider rules and full-page background scans are page furniture.
-    if (region.y < canvas.height * 0.1 || region.y + region.h > canvas.height * 0.85) return
-    if (region.w > canvas.width * 0.94 && region.h < canvas.height * 0.18) return
-    if (region.w > canvas.width * 0.92 && region.h > canvas.height * 0.82) return
-    // subject filter relaxed to keep all diagrams
-    const signature = `${normalize(context).slice(0, 120)}:${Math.round(region.w / 10)}x${Math.round(region.h / 10)}:${Math.round((region.y / canvas.height) * 20)}`
-    if (signatures.has(signature)) return
-    const existing = regions.get(pageNumber) ?? []
-    if (existing.some((other) => sameRegion(other, region))) return
-    existing.push(region)
-    regions.set(pageNumber, existing)
-    signatures.add(signature)
-    const crop = cropCanvas(canvas, region)
+  for (const { page: pageNumber, text } of pages) {
+    if (figures.length >= max) break
+    const pageObj = await doc.getPage(pageNumber)
+    const ops = await pageObj.getOperatorList()
+    const hasRaster = ops.fnArray.some((fn) => imageOps.has(fn))
+    const vectorPaths = ops.fnArray.filter((fn) => fn === pdfjs.OPS.constructPath).length
+
+    if (!hasRaster && vectorPaths < 2) continue
+
+    const scale = 2.2
+    const { canvas } = await renderPage(doc, pageNumber, scale, false)
+    const ctx = canvas.getContext('2d')
+    if (!ctx) continue
+
+    // Mask out text items so only diagrams, tables, and embedded images remain
+    const viewport = pageObj.getViewport({ scale })
+    const textContent = await pageObj.getTextContent()
+    ctx.fillStyle = background
+    for (const item of textContent.items) {
+      if (!('str' in item) || !item.str.trim()) continue
+      const m = pdfjs.Util.transform(viewport.transform, item.transform)
+      const th = Math.abs(item.height || 10) * scale
+      ctx.fillRect(m.at(4)! - 2, m.at(5)! - th - 2, item.width * scale + 4, th + 6)
+    }
+
+    const W = canvas.width
+    const H = canvas.height
+    const topGuard = Math.floor(H * 0.08)
+    const bottomGuard = Math.floor(H * 0.90)
+    const px = ctx.getImageData(0, 0, W, H).data
+
+    let minX = W, maxX = 0, minY = bottomGuard, maxY = topGuard
+    let inkPixels = 0
+
+    for (let y = topGuard; y < bottomGuard; y += 3) {
+      for (let x = Math.floor(W * 0.04); x < Math.floor(W * 0.96); x += 3) {
+        const k = (y * W + x) * 4
+        if (isInk(px.at(k)!, px.at(k + 1)!, px.at(k + 2)!)) {
+          inkPixels++
+          if (x < minX) minX = x
+          if (x > maxX) maxX = x
+          if (y < minY) minY = y
+          if (y > maxY) maxY = y
+        }
+      }
+    }
+
+    if (inkPixels < 120 || maxX <= minX + 60 || maxY <= minY + 50) continue
+
+    const pad = 14
+    const rx = Math.max(0, minX - pad)
+    const ry = Math.max(topGuard, minY - pad)
+    const rw = Math.min(W - rx, (maxX - minX) + pad * 2)
+    const rh = Math.min(bottomGuard - ry, (maxY - minY) + pad * 2)
+
+    const crop = cropCanvas(canvas, { x: rx, y: ry, w: rw, h: rh })
+    const context = cleanPageText(text).slice(0, 450) || `Diagram from page ${pageNumber}`
+
     figures.push({
       id: `R${reference}-FIG-${String(figures.length + 1).padStart(3, '0')}-P${pageNumber}`,
       reference,
@@ -367,105 +407,6 @@ export async function extractFigures(
     })
   }
 
-  for (const { page: pageNumber, text } of pages) {
-    if (figures.length >= max) break
-    const context = text.slice(0, 500)
-    // subject filter relaxed
-    const ops = await (await doc.getPage(pageNumber)).getOperatorList()
-    const hasRaster = ops.fnArray.some((fn) => imageOps.has(fn))
-    const vectorPaths = ops.fnArray.filter((fn) => fn === pdfjs.OPS.constructPath).length
-    if (!hasRaster && vectorPaths < 2) continue
-
-    const scale = hasRaster ? 6 : 5
-    const { canvas, page } = await renderPage(doc, pageNumber, scale, hasRaster)
-
-    // Image XObjects: pdfjs records three normalised corners for every painted image.
-    const coords = page.imageCoordinates as ArrayLike<number> | null
-    if (coords && coords.length >= 6) {
-      for (let i = 0; i + 5 < coords.length && figures.length < max; i += 6) {
-        const xs = [coords[i], coords[i + 2], coords[i + 4]]
-        const ys = [coords[i + 1], coords[i + 3], coords[i + 5]]
-        const left = Math.floor(Math.max(0, Math.min(...xs)) * canvas.width)
-        const top = Math.floor(Math.max(0, Math.min(...ys)) * canvas.height)
-        const width = Math.round((Math.min(1, Math.max(...xs)) - Math.max(0, Math.min(...xs))) * canvas.width)
-        const height = Math.round((Math.min(1, Math.max(...ys)) - Math.max(0, Math.min(...ys))) * canvas.height)
-        add(pageNumber, context, canvas, { x: left, y: top, w: width, h: height })
-      }
-    }
-
-    // Vector charts, tables and flowcharts: isolate every drawn band, then keep nearby text labels in the crop.
-    if (vectorPaths >= 2 && figures.length < max) {
-      const viewport = page.getViewport({ scale })
-      const probe = document.createElement('canvas')
-      probe.width = canvas.width
-      probe.height = canvas.height
-      const g = probe.getContext('2d')
-      if (g) {
-        g.drawImage(canvas, 0, 0)
-        g.fillStyle = background
-        const textBoxes: FigureRegion[] = []
-        for (const item of (await page.getTextContent()).items) {
-          if (!('str' in item)) continue
-          const m = pdfjs.Util.transform(viewport.transform, item.transform)
-          const th = Math.abs(item.height || 10) * scale
-          const box = { x: m[4] - 3, y: m[5] - th - 3, w: item.width * scale + 6, h: th + 9 }
-          textBoxes.push(box)
-          g.fillRect(box.x, box.y, box.w, box.h)
-        }
-        const px = g.getImageData(0, 0, probe.width, probe.height).data
-        const bandTop = Math.floor(probe.height * 0.1)
-        const bandBottom = Math.floor(probe.height * 0.85)
-        const rows = new Uint32Array(probe.height)
-        for (let y = bandTop; y < bandBottom; y += 2) {
-          for (let x = 0; x < probe.width; x += 2) {
-            const k = (y * probe.width + x) * 4
-            if (isInk(px[k], px[k + 1], px[k + 2])) rows[y]++
-          }
-        }
-        const bands: { start: number; end: number }[] = []
-        let runStart = -1
-        for (let y = bandTop; y < bandBottom; y++) {
-          if (rows[y] >= 2) {
-            if (runStart < 0) runStart = y
-          } else if (runStart >= 0) {
-            if (y - runStart >= 120) bands.push({ start: runStart, end: y })
-            runStart = -1
-          }
-        }
-        if (runStart >= 0 && bandBottom - runStart >= 120) bands.push({ start: runStart, end: bandBottom })
-        const pad = Math.max(16, Math.round(3.5 * scale))
-        for (const band of bands) {
-          if (figures.length >= max) break
-          let y0 = Math.max(0, band.start - pad)
-          let y1 = Math.min(probe.height, band.end + pad)
-          let x0 = probe.width
-          let x1 = 0
-          for (let y = y0; y < y1; y += 2) {
-            for (let x = 0; x < probe.width; x += 2) {
-              const k = (y * probe.width + x) * 4
-              if (!isInk(px[k], px[k + 1], px[k + 2])) continue
-              if (x < x0) x0 = x
-              if (x > x1) x1 = x
-            }
-          }
-          if (x1 <= x0) continue
-          for (let pass = 0; pass < 2; pass++) {
-            for (const box of textBoxes) {
-              const bx1 = box.x + box.w
-              const by1 = box.y + box.h
-              if (by1 < y0 - pad * 2 || box.y > y1 + pad * 2) continue
-              if (bx1 < x0 - pad * 4 || box.x > x1 + pad * 4) continue
-              y0 = Math.max(0, Math.min(y0, box.y - pad))
-              y1 = Math.min(probe.height, Math.max(y1, by1 + pad))
-              x0 = Math.max(0, Math.min(x0, box.x - pad))
-              x1 = Math.min(probe.width, Math.max(x1, bx1 + pad))
-            }
-          }
-          add(pageNumber, context, canvas, { x: x0, y: y0, w: x1 - x0, h: y1 - y0 })
-        }
-      }
-    }
-  }
   return figures
 }
 
