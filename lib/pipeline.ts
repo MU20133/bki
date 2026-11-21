@@ -27,7 +27,7 @@ export type StepOneParams = {
 export type StepOneResult = {
   keywords: string[]
   baseCount: number
-  ref1Hits: PageHit[]
+  ref1Hits: ScanResult['ref1Hits'][number][]
   ref1Coverage: number
   footer: { pages: number[]; list: boolean } | undefined
   verification: Verification
@@ -59,9 +59,9 @@ function cleanParsedPdf(pdf: ParsedPdf): ParsedPdf {
   }
 }
 
-function scorePages(pdf: ParsedPdf, terms: string[]): PageHit[] {
+function scorePages(pdf: ParsedPdf, terms: string[]): ScanResult['ref1Hits'][number][] {
   const cleanTerms = terms.map((t) => t.toLowerCase()).filter((t) => t.length >= 2)
-  const hits: PageHit[] = []
+  const hits: ScanResult['ref1Hits'][number][] = []
   for (const p of pdf.pages) {
     const lower = p.text.toLowerCase()
     if (!lower.trim()) continue
@@ -165,7 +165,6 @@ export async function stepTwoExpand(params: StepTwoParams): Promise<{ scan: Scan
 
   const scan: ScanResult = {
     keywords,
-    baseCount: params.step1.baseCount,
     ref1Hits,
     ref2Hits,
     ref1Coverage: params.step1.ref1Coverage,
