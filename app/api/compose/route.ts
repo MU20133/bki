@@ -1,4 +1,4 @@
-﻿import { z } from 'zod'
+import { z } from 'zod'
 import { extractLifeCycle, localDocument } from '@/lib/local-fallback'
 import { generateOllamaJson, ollamaTextModel } from '@/lib/ollama'
 import { stripReferenceCodes } from '@/lib/reference-codes'
@@ -154,9 +154,9 @@ Write concise, dense, evidence-based prose with short points and print-ready tab
     const output = await generateOllamaJson({
       schema: documentSchema,
       model: ollamaTextModel(),
-      timeoutMs: 1500,
+      timeoutMs: 120000,
       numPredict: 16384,
-      system: `You are a senior scientific writer producing publication-ready material. You never invent facts: every claim must come from the supplied passages, and each section lists the reference pages it draws from. Never write uploaded file names as academic references; use only the single primary scholarly source named in the prompt. The Oxford Handbook of Clinical Medicine, every other handbook, Wilkinson and OUP are content aids only and must never appear as a citation or attribution. ${languageRule} Return only JSON matching the required schema.\n\n${HUMAN_STYLE_RULES}`,
+      system: `<role>Senior Clinical Pharmacology Editor</role><rules>1. Extract concrete drug names, drug classes, mechanisms, doses, and contraindications strictly from REFERENCE PASSAGES. 2. Reject unrelated disease snippets. 3. Never write generic filler without drug names or clinical figures.</rules> You never invent facts: every claim must come from the supplied passages, and each section lists the reference pages it draws from. Never write uploaded file names as academic references; use only the single primary scholarly source named in the prompt. The Oxford Handbook of Clinical Medicine, every other handbook, Wilkinson and OUP are content aids only and must never appear as a citation or attribution. ${languageRule} Return only JSON matching the required schema.\n\n${HUMAN_STYLE_RULES}`,
       prompt: `Product: ${d.productType}
 Guidance: ${PRODUCT_GUIDANCE[d.productType] ?? PRODUCT_GUIDANCE.brochure}
 Write everything in language code: ${d.language}
