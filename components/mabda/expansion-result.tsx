@@ -9,9 +9,9 @@ export function ExpansionResult({ scan, figures, doc }: Props) {
   return (
     <div className="flex flex-col gap-4">
       <dl className="grid grid-cols-3 gap-3 border-b pb-4">
-        <Stat label="R2 pages matched" value={String(scan.ref2Hits.slice(0, 8).length)} />
-        <Stat label="Sections using R2" value={`${fromR2}/${doc.sections.length}`} />
-        <Stat label="Figures attached" value={`${used.size}/${figures.length}`} />
+        <Stat label="R2 pages matched" value={String((scan?.ref2Hits ?? []).slice(0, 8).length)} />
+        <Stat label="Sections using R2" value={`${fromR2}/${(doc?.sections ?? []).length}`} />
+        <Stat label="Figures attached" value={`${used.size}/${(figures ?? []).length}`} />
       </dl>
 
       <ol className="flex flex-col gap-2">
@@ -38,7 +38,7 @@ export function ExpansionResult({ scan, figures, doc }: Props) {
         ))}
       </ol>
 
-      {figures.length > 0 ? (
+      {(figures ?? []).length > 0 ? (
         <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3">
           {figures.map((f) => {
             const cap = doc.figureCaptions.find((c) => c.id === f.id)
