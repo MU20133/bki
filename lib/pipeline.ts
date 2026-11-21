@@ -79,7 +79,7 @@ function scorePages(pdf: ParsedPdf, terms: string[]): ScanResult['ref1Hits'][num
         page: p.page,
         score: Math.max(1, score),
         matched: matched.slice(0, 12),
-        excerpt: p.text.slice(0, 320),
+        text: p.text.slice(0, 320),
       })
     }
   }
@@ -100,11 +100,11 @@ export async function stepOneScan(params: StepOneParams): Promise<StepOneResult>
   const totalPages = Math.max(1, activePdf.pages.length)
   const ref1Coverage = Math.min(1, activeHits.length / totalPages)
 
-  const topPassages = (activeHits.length > 0 ? activeHits : activePdf.pages.map((p) => ({ page: p.page, score: 1, matched: [], excerpt: p.text })))
+  const topPassages = (activeHits.length > 0 ? activeHits : activePdf.pages.map((p) => ({ page: p.page, score: 1, matched: [], text: p.text })))
     .slice(0, 14)
     .map((h) => {
       const fullPage = activePdf.pages.find((p) => p.page === h.page)
-      return { page: h.page, text: (fullPage?.text || h.excerpt || '').slice(0, 3800) }
+      return { page: h.page, text: (fullPage?.text || h.text || '').slice(0, 3800) }
     })
     .filter((p) => p.text.trim().length > 0)
 
@@ -188,15 +188,15 @@ export async function stepTwoExpand(params: StepTwoParams): Promise<{ scan: Scan
   const rankedFigures = rankRelevantFigures(allFigures, [params.subject, params.step1.verification.mainTopic, ...keywords])
   const finalFigures = rankedFigures.length > 0 ? rankedFigures : allFigures
 
-  const ref1Passages = (ref1Hits.length > 0 ? ref1Hits : ref1.pages.map((p) => ({ page: p.page, score: 1, matched: [], excerpt: p.text })))
+  const ref1Passages = (ref1Hits.length > 0 ? ref1Hits : ref1.pages.map((p) => ({ page: p.page, score: 1, matched: [], text: p.text })))
     .slice(0, 24)
-    .map((h) => ({ page: h.page, text: (ref1.pages.find((p) => p.page === h.page)?.text || h.excerpt || '').slice(0, 5500) }))
+    .map((h) => ({ page: h.page, text: (ref1.pages.find((p) => p.page === h.page)?.text || h.text || '').slice(0, 5500) }))
     .filter((p) => p.text.trim().length > 0)
 
   const ref2Passages = ref2
-    ? (ref2Hits.length > 0 ? ref2Hits : ref2.pages.map((p) => ({ page: p.page, score: 1, matched: [], excerpt: p.text })))
+    ? (ref2Hits.length > 0 ? ref2Hits : ref2.pages.map((p) => ({ page: p.page, score: 1, matched: [], text: p.text })))
         .slice(0, 24)
-        .map((h) => ({ page: h.page, text: (ref2.pages.find((p) => p.page === h.page)?.text || h.excerpt || '').slice(0, 5500) }))
+        .map((h) => ({ page: h.page, text: (ref2.pages.find((p) => p.page === h.page)?.text || h.text || '').slice(0, 5500) }))
         .filter((p) => p.text.trim().length > 0)
     : []
 
