@@ -48,7 +48,7 @@ export function matchFiguresToUnits(
       usedFigIds.add(bestFig.id)
       const ratio = bestFig.height > 0 ? bestFig.width / bestFig.height : 1.4
       const orientation: 'landscape' | 'portrait' = ratio >= 1.3 ? 'landscape' : 'portrait'
-      const maxHeightPx = orientation === 'landscape' ? 115 : 125
+      const maxHeightPx = orientation === 'landscape' ? 185 : 210
       result.set(unit.index, { figure: bestFig, orientation, maxHeightPx })
     }
   }
