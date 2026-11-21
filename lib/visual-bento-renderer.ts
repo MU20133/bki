@@ -2,6 +2,7 @@ import { cleanPageText } from './text'
 function escapeHtml(s: string) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;') }
 
 import { PRIMARY_ACADEMIC_REFERENCE } from './reference-sources'
+import { BRAND_QR_DATA_URL, BRAND_QR_PATH } from './brand-qr'
 import type { DesignSpec, Figure, GeneratedDocument, Language, ThemeColors } from './types'
 
 export type BentoRenderInput = {
@@ -160,9 +161,20 @@ export function renderVisualBentoHtml(input: BentoRenderInput): string {
 
         <footer class="bento-footer">
           ${refAboveFooter}
-          <div class="bento-footer-bar" style="border-top: 2.5px solid ${sec2};">
-            <span>${escapeHtml(cleanPageText(doc.title || input.subject))}</span>
-            ${design.footer?.logo ? `<img src="${design.footer.logo}" class="bento-logo" alt="Logo" />` : `<span class="bento-brand">Dr. Mutaz Elibrahim · BKI</span>`}
+          <div class="bento-footer-bar" style="border-top: 3px solid ${sec2};">
+            <div class="bento-tail-left">
+              <span class="bento-tail-label">TOPIC</span>
+              <span class="bento-tail-topic">${escapeHtml(cleanPageText(doc.title || input.subject))}</span>
+              <span class="bento-tail-page">${pageIdx + 1}</span>
+            </div>
+            <div class="bento-tail-right">
+              ${design.footer?.logo ? `<img src="${design.footer.logo}" class="bento-sample-logo" alt="Sample Logo" />` : ''}
+              
+                <span class="bento-tail-owner" style="color:${sec2};">@DRUG_EXPLORATION</span>
+                <span class="bento-tail-platform">TELEGRAM</span>
+              </div>
+              <img class="bento-logo" src="${BRAND_QR_PATH}" data-fallback="${BRAND_QR_DATA_URL}" onerror="this.onerror=null;this.src=this.dataset.fallback" alt="QR Logo" />
+            </div>
           </div>
         </footer>
       </section>`
@@ -196,10 +208,19 @@ export function renderVisualBentoHtml(input: BentoRenderInput): string {
   .bento-fig span{font-size:8px;color:#64748B;font-weight:600}
   .bento-takeaways{background:#FFFBEB;padding:2mm 3mm;border-radius:4px;font-size:9.5px;line-height:1.32}
   .bento-takeaways ul{margin:1mm 0 0;padding-inline-start:4.5mm;columns:2;column-gap:6mm}
-  .bento-footer{position:absolute;left:11mm;right:11mm;bottom:4mm;display:flex;flex-direction:column;gap:1mm}
+  .bento-footer{position:absolute;left:11mm;right:11mm;bottom:3mm;display:flex;flex-direction:column;gap:.8mm}
+  .bento-tail-left{display:flex;flex-direction:column;align-items:flex-start;gap:.2mm}
+  .bento-tail-label{font-size:7.5px;letter-spacing:.16em;color:#64748B;font-weight:700}
+  .bento-tail-topic{font-size:9.5px;font-weight:700;color:#0F172A}
+  .bento-tail-page{font-size:9.5px;font-weight:700;color:#334155}
+  .bento-tail-right{display:flex;align-items:center;gap:2.5mm}
+  .bento-tail-identity{display:flex;flex-direction:column;align-items:flex-end;gap:.3mm}
+  .bento-tail-owner{font-size:9.5px;font-weight:800;letter-spacing:.02em}
+  .bento-tail-platform{font-size:7.5px;letter-spacing:.18em;color:#64748B;font-weight:600}
+  .bento-sample-logo{height:34px;max-width:90px;object-fit:contain}
   .bento-ref-line{font-size:8px;color:#475569;font-style:italic}
   .bento-footer-bar{padding-top:1.2mm;display:flex;justify-content:space-between;align-items:center;font-size:9px;font-weight:700;color:#334155}
-  .bento-logo{height:26px;object-fit:contain}
+  .bento-logo{width:42px;height:42px;object-fit:contain;display:block}
   .bento-brand{color:${primary};font-weight:800}
   @media print{body{background:#FFF;padding:0}.bento-sheet{margin:0;box-shadow:none}}
 </style>

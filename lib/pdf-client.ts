@@ -341,7 +341,7 @@ export async function extractFigures(
     Math.abs(r - paper[0]) + Math.abs(g - paper[1]) + Math.abs(b - paper[2]) > 60
 
   const add = (pageNumber: number, context: string, canvas: HTMLCanvasElement, region: FigureRegion) => {
-    if (region.w < 160 || region.h < 110 || region.x < 0 || region.y < 0) return
+    if (region.w < 60 || region.h < 60 || region.x < 0 || region.y < 0) return
     if (region.x + region.w > canvas.width + 1 || region.y + region.h > canvas.height + 1) return
     // Running heads, footers, divider rules and full-page background scans are page furniture.
     if (region.y < canvas.height * 0.1 || region.y + region.h > canvas.height * 0.85) return
@@ -374,7 +374,7 @@ export async function extractFigures(
     const ops = await (await doc.getPage(pageNumber)).getOperatorList()
     const hasRaster = ops.fnArray.some((fn) => imageOps.has(fn))
     const vectorPaths = ops.fnArray.filter((fn) => fn === pdfjs.OPS.constructPath).length
-    if (!hasRaster && vectorPaths < 4) continue
+    if (!hasRaster && vectorPaths < 2) continue
 
     const scale = hasRaster ? 6 : 5
     const { canvas, page } = await renderPage(doc, pageNumber, scale, hasRaster)
@@ -394,7 +394,7 @@ export async function extractFigures(
     }
 
     // Vector charts, tables and flowcharts: isolate every drawn band, then keep nearby text labels in the crop.
-    if (vectorPaths >= 4 && figures.length < max) {
+    if (vectorPaths >= 2 && figures.length < max) {
       const viewport = page.getViewport({ scale })
       const probe = document.createElement('canvas')
       probe.width = canvas.width
