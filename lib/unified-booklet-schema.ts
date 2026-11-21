@@ -41,14 +41,21 @@ export function filterTopicRelevantText(text: string, subject: string, extraTerm
     .map((s) => s.trim())
     .filter((s) => s.length > 18)
 
-  const kept = sentences.filter((sentence) => {
+  // Keep all rich pharmacological sentences; prioritize domain-matching ones without dropping valid clinical facts
+  const domainBoost = /\b(mg|mcg|iv|po|oral|dose|half-life|t½|cyp|renal|hepatic|receptor|channel|block|inhibit|agonist|antagonist|contraindicat|adverse|toxicity|monitor|ecg|qt|bp|heart|arrhythmia|hypertension|seizure|migraine|clearance|bioavailability)\b/i
+  const scored = sentences.map((sentence) => {
     const words = tokenize(sentence).map((w) => w.toLowerCase())
-    if (words.length === 0) return false
-    const hits = words.filter((w) => coreTerms.has(w)).length
-    return hits >= 1
+    const topicHits = words.filter((w) => coreTerms.has(w)).length
+    const pharmHits = domainBoost.test(sentence) ? 2 : 0
+    return { sentence, score: topicHits * 3 + pharmHits }
   })
 
-  return (kept.length > 0 ? kept : sentences.slice(0, 3)).join(' ')
+  const rich = scored
+    .filter((item) => item.score >= 2 || item.sentence.length >= 45)
+    .sort((a, b) => b.score - a.score)
+    .map((item) => item.sentence)
+
+  return (rich.length > 0 ? rich : sentences).join(' ')
 }
 
 export function buildUnifiedBooklet(
@@ -85,7 +92,7 @@ export function buildUnifiedBooklet(
     const pureBody = filterTopicRelevantText(sec.body, subject, [sec.heading])
     const sents = pureBody.split(/(?<=[.!?۔])\s+/).filter(Boolean)
     const coreIdea = sents.at(0) ?? cleanPageText(sec.heading)
-    const mechanismSteps = sents.slice(1, 4).map((s) => s.slice(0, 95))
+    const mechanismSteps = sents.slice(1, 4).map((s) => s.slice(0, 120))
     const details = sents.slice(1).length > 0 ? sents.slice(1) : [pureBody]
     const warningSent = sents.find((s) => /\b(contraindicat|avoid|toxicity|warning|caution|risk|adverse|fatal|ممنوع|تحذير|خطر)\b/i.test(s))
     const src = sec.sources.at(0)
