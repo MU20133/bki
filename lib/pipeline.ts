@@ -1,135 +1,279 @@
-import type {
-  ComposePayload,
-  Figure,
-  GeneratedDocument,
-  Language,
-  ParsedPdf,
-  ProductType,
-  ScanResult,
-  ThemeColors,
-  Verification,
+import { localDocument, localOcr, localVerification } from './local-fallback'
+import { extractFigures, renderPageJpeg } from './pdf-client'
+import { extractReferenceSources } from './reference-sources'
+import { FIGURE_CANDIDATE_LIMIT } from './section-structure'
+import { cleanPageText, rankRelevantFigures, semanticTerms, tokenize } from './text'
+import {
+  MAX_SOURCE_PAGES,
+  type Figure,
+  type GeneratedDocument,
+  type Language,
+    type ParsedPdf,
+  type ProductType,
+  type ScanResult,
+  type ThemeColors,
+  type Verification,
 } from './types'
-import { localOcr } from './local-fallback'
 
-const COMPOSE_TIMEOUT_MS = 240_000
-const FIGURE_CANDIDATE_LIMIT = 12
-const MAX_FIGURES = 6
-const FIGURE_MAX_WIDTH = 1600
-const FIGURE_JPEG_QUALITY = 0.85
+export type StepOneParams = {
+  subject: string
+  productType: ProductType
+  language: Language
+  ref1: ParsedPdf
+  ref2?: ParsedPdf
+  includeR1?: boolean
+}
 
-function clampPageCount(n: number) { return Math.max(1, Math.min(100, Math.round(n))) }
-function truncate(text: string, n: number) { return text.length > n ? text.slice(0, n - 1) + '…' : text }
-function cleanScientificText(text: string) { return text.replace(/\s+/g, ' ').trim() }
-function stripReferenceCodes(text: string) { return text.replace(/\[\d+\]/g, '').trim() }
-function tokenize(text: string): string[] { return text.toLowerCase().split(/[^a-z0-9]+/).filter((w) => w.length > 2) }
-function semanticTerms(...texts: string[]) { return Array.from(new Set(texts.flatMap(tokenize))) }
-function semanticMatch(a: string, terms: string[]) {
-  const words = new Set(tokenize(a))
-  const hits = terms.filter((t) => words.has(t)).length
-  return { score: terms.length ? hits / terms.length : 0 }
+export type StepOneResult = {
+  keywords: string[]
+  baseCount: number
+  ref1Hits: PageHit[]
+  ref1Coverage: number
+  footer: { pages: number[]; list: boolean } | undefined
+  verification: Verification
 }
-function isSubjectRelated(text: string, terms: string[]) {
-  return semanticMatch(text, terms).score > 0.1
+
+export type StepTwoParams = {
+  subject: string
+  productType: ProductType
+  language: Language
+  targetPages: number
+  theme: ThemeColors
+  ref1: ParsedPdf
+  ref2?: ParsedPdf
+  ref1File: File
+  ref2File?: File
+  includeR1?: boolean
+  step1: StepOneResult
+  onStatus?: (text: string) => void
+  [key: string]: unknown
 }
+
 function cleanParsedPdf(pdf: ParsedPdf): ParsedPdf {
-  return { ...pdf, pages: pdf.pages.map((p) => ({ ...p, text: cleanScientificText(p.text), foot: cleanScientificText(p.foot || '') })) }
-}
-function subjectKeywords(subject: string, ref: ParsedPdf): string[] {
-  const subjectWords = new Set(tokenize(subject))
-  const refWords = new Map<string, number>()
-  for (const page of ref.pages) for (const w of tokenize(page.text)) refWords.set(w, (refWords.get(w) || 0) + 1)
-  return Array.from(refWords.entries())
-    .filter(([w]) => subjectWords.has(w) || w.length > 5)
-    .sort((a, b) => b[1] - a[1])
-    .slice(0, 120)
-    .map(([w]) => w)
-}
-function scorePages(ref: ParsedPdf, reference: 1 | 2, keywords: string[], baseCount: number) {
-  return ref.pages
-    .map((p) => ({ page: p.page, text: p.text, reference, score: semanticMatch(p.text, keywords).score * (baseCount / Math.max(1, keywords.length)) }))
-    .filter((p) => p.score > 0)
-    .sort((a, b) => b.score - a.score)
-    .map((p) => ({ ...p, id: `p${p.page}` }))
-}
-function coverage(ref: ParsedPdf, keywords: string[]) {
-  const text = ref.pages.map((p) => p.text).join(' ')
-  const hits = keywords.filter((k) => text.toLowerCase().includes(k)).length
-  return keywords.length ? hits / keywords.length : 0
-}
-function footerScan(ref: ParsedPdf, keywords: string[]) {
-  return ref.pages.find((p) => semanticMatch(p.foot || '', keywords).score > 0.3)?.foot
-}
-function localVerification(payload: any, reason: string): Verification {
   return {
-    isPartOfReference: true,
-    mainTopic: payload.subject,
-    subIdeas: [],
-    confidence: 1,
-    verdict: 'Verified',
-    evidence: [],
-    reason,
+    ...pdf,
+    pages: pdf.pages.slice(0, MAX_SOURCE_PAGES).map((p) => ({
+      ...p,
+      text: cleanPageText(p.text),
+    })),
   }
 }
 
-const SECTION_TITLES_EN = ['Overview', 'Key Aspects', 'Applications', 'Challenges', 'Future Directions', 'Conclusion']
-function canonicalSectionTitles(lang: string) { return SECTION_TITLES_EN }
-
-function canonicalizeSections(sections: any[], language: string, evidenceText: string) {
-  return sections.map((s: any, i: number) => ({ ...s, heading: s.heading || `Section ${i + 1}` }))
-}
-
-function rankRelevantFigures(figures: Figure[], terms: string[], max: number) {
-  return figures
-    .map((f) => ({ ...f, score: semanticMatch(f.context, terms).score }))
-    .sort((a, b) => b.score - a.score)
-    .slice(0, max)
-}
-
-async function postJson<T>(url: string, body: any, retry = 1, timeoutMs = 120_000): Promise<T> {
-  const controller = new AbortController()
-  const timer = setTimeout(() => controller.abort(), timeoutMs)
-  try {
-    const res = await fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body), signal: controller.signal })
-    clearTimeout(timer)
-    if (!res.ok) throw new Error(`Request failed (${res.status})`)
-    return await res.json() as T
-  } catch (e) {
-    clearTimeout(timer)
-    if (retry > 0) return postJson<T>(url, body, retry - 1, timeoutMs)
-    throw e
+function scorePages(pdf: ParsedPdf, terms: string[]): PageHit[] {
+  const cleanTerms = terms.map((t) => t.toLowerCase()).filter((t) => t.length >= 2)
+  const hits: PageHit[] = []
+  for (const p of pdf.pages) {
+    const lower = p.text.toLowerCase()
+    if (!lower.trim()) continue
+    const matched = cleanTerms.filter((t) => lower.includes(t))
+    let score = matched.length * 10
+    for (const term of matched) {
+      let idx = 0
+      while ((idx = lower.indexOf(term, idx)) !== -1) {
+        score += 2
+        idx += term.length
+      }
+    }
+    if (score > 0 || cleanTerms.length === 0) {
+      hits.push({
+        page: p.page,
+        score: Math.max(1, score),
+        matched: matched.slice(0, 12),
+        excerpt: p.text.slice(0, 320),
+      })
+    }
   }
+  return hits.sort((a, b) => b.score - a.score)
 }
 
-async function renderPageJpeg(file: File, pageNum: number): Promise<string> {
-  return ''
-}
-
-async function extractFigures(file: File, reference: 1 | 2, pages: any[], limit: number, paperColor?: string, terms?: string[]): Promise<Figure[]> {
-  return []
-}
-
-export function buildLocalFallback(request: ComposePayload, reason: string): GeneratedDocument {
-  return {
-    title: request.subject || 'Booklet',
-    subtitle: request.subject,
-    lead: '',
-    sections: [],
-    takeaways: [],
-    figureCaptions: [],
-    ref2Evidence: [],
-  }
-}
-
-export async function stepOneScan(params: any) {
+export async function stepOneScan(params: StepOneParams): Promise<StepOneResult> {
+  const skipR1 = params.includeR1 === false
   const ref1 = cleanParsedPdf(params.ref1)
-  const keywords = subjectKeywords(params.subject, ref1)
-  return { keywords, baseCount: new Set(tokenize(params.subject)).size, ref1Hits: [], ref1Coverage: 0, footer: undefined, verification: localVerification({}, 'Local') }
+  const ref2 = params.ref2 ? cleanParsedPdf(params.ref2) : undefined
+  const activePdf = skipR1 && ref2 ? ref2 : ref1
+  const terms = semanticTerms(params.subject)
+  const keywords = terms.length > 0 ? terms : tokenize(params.subject)
+  const baseCount = Math.max(1, new Set(tokenize(params.subject)).size)
+
+  const ref1Hits = skipR1 ? [] : scorePages(ref1, keywords)
+  const activeHits = skipR1 && ref2 ? scorePages(ref2, keywords) : ref1Hits
+  const totalPages = Math.max(1, activePdf.pages.length)
+  const ref1Coverage = Math.min(1, activeHits.length / totalPages)
+
+  const topPassages = (activeHits.length > 0 ? activeHits : activePdf.pages.map((p) => ({ page: p.page, score: 1, matched: [], excerpt: p.text })))
+    .slice(0, 14)
+    .map((h) => {
+      const fullPage = activePdf.pages.find((p) => p.page === h.page)
+      return { page: h.page, text: (fullPage?.text || h.excerpt || '').slice(0, 3800) }
+    })
+    .filter((p) => p.text.trim().length > 0)
+
+  const fallbackInput = {
+    subject: params.subject,
+    language: params.language,
+    referenceName: activePdf.name,
+    keywords,
+    coverage: ref1Coverage,
+    passages: topPassages,
+  }
+
+  let verification: Verification
+  try {
+    const res = await fetch('/api/verify', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        subject: params.subject,
+        productType: params.productType,
+        language: params.language,
+        referenceName: activePdf.name,
+        keywords,
+        coverage: ref1Coverage,
+        passages: topPassages,
+        includeR1: !skipR1,
+      }),
+    })
+    if (res.ok) {
+      const data = await res.json()
+      verification = data.verification ?? data
+    } else {
+      verification = localVerification(fallbackInput, 'Local verification engine')
+    }
+  } catch {
+    verification = localVerification(fallbackInput, 'Local verification engine')
+  }
+
+  return {
+    keywords,
+    baseCount,
+    ref1Hits,
+    ref1Coverage,
+    footer: undefined,
+    verification,
+  }
 }
 
-export async function stepTwoExpand(params: any) {
-  return { scan: {} as ScanResult, figures: [], doc: buildLocalFallback(params, 'Local') }
+export async function stepTwoExpand(params: StepTwoParams): Promise<{ scan: ScanResult; figures: Figure[]; doc: GeneratedDocument }> {
+  const skipR1 = params.includeR1 === false
+  const ref1 = cleanParsedPdf(params.ref1)
+  const ref2 = params.ref2 ? cleanParsedPdf(params.ref2) : undefined
+  const keywords = params.step1.keywords
+
+  params.onStatus?.('Scanning full reference passages…')
+  const ref1Hits = skipR1 ? [] : (params.step1.ref1Hits.length ? params.step1.ref1Hits : scorePages(ref1, keywords))
+  const ref2Hits = ref2 ? scorePages(ref2, keywords) : []
+
+  const scan: ScanResult = {
+    keywords,
+    baseCount: params.step1.baseCount,
+    ref1Hits,
+    ref2Hits,
+    ref1Coverage: params.step1.ref1Coverage,
+    ref2Coverage: ref2 ? Math.min(1, ref2Hits.length / Math.max(1, ref2.pages.length)) : 0,
+    footer: params.step1.footer,
+  }
+
+  params.onStatus?.('Extracting scientific figures and diagrams…')
+  const allFigures: Figure[] = []
+  if (!skipR1 && params.ref1File) {
+    const candidatePages1 = (ref1Hits.length > 0 ? ref1Hits.slice(0, 35).map((h) => ref1.pages.find((p) => p.page === h.page)!) : ref1.pages.slice(0, 35)).filter(Boolean)
+    const figs1 = await extractFigures(params.ref1File, 1, candidatePages1, FIGURE_CANDIDATE_LIMIT).catch(() => [])
+    allFigures.push(...figs1)
+  }
+  if (ref2 && params.ref2File) {
+    const candidatePages2 = (ref2Hits.length > 0 ? ref2Hits.slice(0, 35).map((h) => ref2.pages.find((p) => p.page === h.page)!) : ref2.pages.slice(0, 35)).filter(Boolean)
+    const figs2 = await extractFigures(params.ref2File, 2, candidatePages2, FIGURE_CANDIDATE_LIMIT).catch(() => [])
+    allFigures.push(...figs2)
+  }
+
+  const rankedFigures = rankRelevantFigures(allFigures, [params.subject, params.step1.verification.mainTopic, ...keywords])
+  const finalFigures = rankedFigures.length > 0 ? rankedFigures : allFigures
+
+  const ref1Passages = (ref1Hits.length > 0 ? ref1Hits : ref1.pages.map((p) => ({ page: p.page, score: 1, matched: [], excerpt: p.text })))
+    .slice(0, 24)
+    .map((h) => ({ page: h.page, text: (ref1.pages.find((p) => p.page === h.page)?.text || h.excerpt || '').slice(0, 5500) }))
+    .filter((p) => p.text.trim().length > 0)
+
+  const ref2Passages = ref2
+    ? (ref2Hits.length > 0 ? ref2Hits : ref2.pages.map((p) => ({ page: p.page, score: 1, matched: [], excerpt: p.text })))
+        .slice(0, 24)
+        .map((h) => ({ page: h.page, text: (ref2.pages.find((p) => p.page === h.page)?.text || h.excerpt || '').slice(0, 5500) }))
+        .filter((p) => p.text.trim().length > 0)
+    : []
+
+  const composeInput = {
+    subject: params.subject,
+    productType: params.productType,
+    language: params.language,
+    targetPages: params.targetPages,
+    pageCount: params.targetPages,
+    theme: params.theme,
+    includeR1: !skipR1,
+    mainTopic: params.step1.verification.mainTopic || params.subject,
+    subIdeas: params.step1.verification.subIdeas ?? [],
+    ref1Name: ref1.name,
+    ref1Sources: skipR1 ? [] : extractReferenceSources(ref1),
+    ref2Sources: ref2 ? extractReferenceSources(ref2) : [],
+    ...(ref2 ? { ref2Name: ref2.name } : {}),
+    ref1Passages: skipR1 ? [] : ref1Passages,
+    ref2Passages,
+    figures: finalFigures.map((f) => ({ id: f.id, reference: f.reference, page: f.page, context: f.context.slice(0, 400) })),
+  }
+
+  params.onStatus?.('Composing dense scientific layout…')
+  let doc: GeneratedDocument
+  try {
+    const res = await fetch('/api/compose', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(composeInput),
+    })
+    if (res.ok) {
+      const data = await res.json()
+      doc = data.doc ?? data
+    } else {
+      doc = localDocument(composeInput, 'Local dense composer')
+    }
+  } catch {
+    doc = localDocument(composeInput, 'Local dense composer')
+  }
+
+  return { scan, figures: finalFigures, doc }
 }
 
-export async function ocrScanned(file: File, parsed: ParsedPdf, onProgress: (done: number, total: number) => void, language: Language = 'en') {
-  return
+export async function ocrScanned(
+  file: File,
+  parsed: ParsedPdf,
+  onProgress: (done: number, total: number) => void,
+  language: Language = 'en',
+) {
+  const total = parsed.pages.length
+  const pageImages: { page: number; image: string }[] = []
+  for (let i = 0; i < total; i++) {
+    const p = parsed.pages[i]
+    if (p.text.replace(/\s+/g, '').length < 40) {
+      const image = await renderPageJpeg(file, p.page, 1.5).catch(() => '')
+      if (image) pageImages.push({ page: p.page, image })
+    }
+    onProgress(i + 1, total)
+  }
+  if (!pageImages.length) return
+  try {
+    const res = await fetch('/api/ocr', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ pages: pageImages, language, referenceName: parsed.name }),
+    })
+    const data = res.ok ? await res.json() : localOcr({ pages: pageImages, language, referenceName: parsed.name })
+    for (const out of data.pages ?? []) {
+      const target = parsed.pages.find((p) => p.page === out.page)
+      if (target && out.text) target.text = cleanPageText(out.text)
+    }
+  } catch {
+    const fallback = localOcr({ pages: pageImages, language, referenceName: parsed.name })
+    for (const out of fallback.pages) {
+      const target = parsed.pages.find((p) => p.page === out.page)
+      if (target) target.text = cleanPageText(out.text)
+    }
+  }
 }
