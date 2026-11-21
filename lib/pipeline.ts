@@ -186,7 +186,7 @@ export async function stepTwoExpand(params: StepTwoParams): Promise<{ scan: Scan
   }
 
   const rankedFigures = rankRelevantFigures(allFigures, [params.subject, params.step1.verification.mainTopic, ...keywords])
-  const finalFigures = rankedFigures.length > 0 ? rankedFigures : allFigures
+  const rankedIds = new Set(rankedFigures.map((f) => f.id)); const finalFigures = [...rankedFigures, ...allFigures.filter((f) => !rankedIds.has(f.id))]
 
   const ref1Passages = (ref1Hits.length > 0 ? ref1Hits : ref1.pages.map((p) => ({ page: p.page, score: 1, matched: [], text: p.text })))
     .slice(0, 24)

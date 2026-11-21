@@ -286,9 +286,9 @@ export async function analyzeDesign(file: File): Promise<DesignSpec> {
     logo = await findLogo(px.canvas, 1, null, px.img).catch(() => '')
   }
   const owner = tail
-    .split(/\s*[Â·|â€¢]\s*/)
+    .split(/\s*[Ã‚Â·|Ã¢â‚¬Â¢]\s*/)
     .filter((s) => s && !/\bref/i.test(s) && !/^\d+$/.test(s))
-    .join(' Â· ')
+    .join(' Ã‚Â· ')
   const swatches = extractSwatches(data)
   if (!swatches.length) throw new Error('Could not read the colors of the design sample')
   if (imageCanvas) layout = detectImageLayout(imageCanvas, swatches)
@@ -336,38 +336,45 @@ export async function extractFigures(
   const paper = hexToRgb(background)
   const imageOps = new Set(IMAGE_OPS_KEYS.map((key) => pdfjs.OPS[key]))
   const isInk = (r: number, g: number, b: number) =>
-    Math.abs(r - paper.at(0)!) + Math.abs(g - paper.at(1)!) + Math.abs(b - paper.at(2)!) > 40
+    Math.abs(r - paper.at(0)!) + Math.abs(g - paper.at(1)!) + Math.abs(b - paper.at(2)!) > 28
 
   for (const { page: pageNumber, text } of pages) {
     if (figures.length >= max) break
     const pageObj = await doc.getPage(pageNumber)
     const ops = await pageObj.getOperatorList()
     const hasRaster = ops.fnArray.some((fn) => imageOps.has(fn))
+    const hasForm = ops.fnArray.includes(pdfjs.OPS.paintFormXObjectBegin)
     const vectorPaths = ops.fnArray.filter((fn) => fn === pdfjs.OPS.constructPath).length
 
-    if (!hasRaster && vectorPaths < 2) continue
+    if (!hasRaster && !hasForm && vectorPaths < 12) continue
 
-    const scale = 2.2
+    const scale = 2.0
     const { canvas } = await renderPage(doc, pageNumber, scale, false)
     const ctx = canvas.getContext('2d')
     if (!ctx) continue
 
-    // Mask out text items so only diagrams, tables, and embedded images remain
+    // Create a clean mask copy where text is masked only to locate the exact figure bounding box
+    const maskCanvas = document.createElement('canvas')
+    maskCanvas.width = canvas.width
+    maskCanvas.height = canvas.height
+    const mctx = maskCanvas.getContext('2d')!
+    mctx.drawImage(canvas, 0, 0)
+
     const viewport = pageObj.getViewport({ scale })
     const textContent = await pageObj.getTextContent()
-    ctx.fillStyle = background
+    mctx.fillStyle = background
     for (const item of textContent.items) {
       if (!('str' in item) || !item.str.trim()) continue
       const m = pdfjs.Util.transform(viewport.transform, item.transform)
       const th = Math.abs(item.height || 10) * scale
-      ctx.fillRect(m.at(4)! - 2, m.at(5)! - th - 2, item.width * scale + 4, th + 6)
+      mctx.fillRect(m.at(4)! - 2, m.at(5)! - th - 2, item.width * scale + 4, th + 6)
     }
 
     const W = canvas.width
     const H = canvas.height
-    const topGuard = Math.floor(H * 0.08)
-    const bottomGuard = Math.floor(H * 0.90)
-    const px = ctx.getImageData(0, 0, W, H).data
+    const topGuard = Math.floor(H * 0.06)
+    const bottomGuard = Math.floor(H * 0.92)
+    const px = mctx.getImageData(0, 0, W, H).data
 
     let minX = W, maxX = 0, minY = bottomGuard, maxY = topGuard
     let inkPixels = 0
@@ -385,9 +392,10 @@ export async function extractFigures(
       }
     }
 
-    if (inkPixels < 120 || maxX <= minX + 60 || maxY <= minY + 50) continue
+    if (inkPixels < 70 || maxX <= minX + 60 || maxY <= minY + 50) continue
 
-    const pad = 14
+    // Crop from the ORIGINAL unmasked canvas so all labels, axes, and legends stay crystal clear!
+    const pad = 18
     const rx = Math.max(0, minX - pad)
     const ry = Math.max(topGuard, minY - pad)
     const rw = Math.min(W - rx, (maxX - minX) + pad * 2)
