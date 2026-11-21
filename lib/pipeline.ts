@@ -78,7 +78,6 @@ function scorePages(pdf: ParsedPdf, terms: string[]): ScanResult['ref1Hits'][num
       hits.push({
         page: p.page,
         score: Math.max(1, score),
-        matched: matched.slice(0, 12),
         text: p.text.slice(0, 320),
       })
     }
