@@ -175,12 +175,12 @@ export async function stepTwoExpand(params: StepTwoParams): Promise<{ scan: Scan
   params.onStatus?.('Extracting scientific figures and diagrams…')
   const allFigures: Figure[] = []
   if (!skipR1 && params.ref1File) {
-    const candidatePages1 = (ref1Hits.length > 0 ? ref1Hits.slice(0, 35).map((h) => ref1.pages.find((p) => p.page === h.page)!) : ref1.pages.slice(0, 35)).filter(Boolean)
+    const candidatePages1 = (ref1Hits.length > 0 ? ref1Hits.slice(0, 120).map((h) => ref1.pages.find((p) => p.page === h.page)!) : ref1.pages.slice(0, 120)).filter(Boolean)
     const figs1 = await extractFigures(params.ref1File, 1, candidatePages1, FIGURE_CANDIDATE_LIMIT).catch(() => [])
     allFigures.push(...figs1)
   }
   if (ref2 && params.ref2File) {
-    const candidatePages2 = (ref2Hits.length > 0 ? ref2Hits.slice(0, 35).map((h) => ref2.pages.find((p) => p.page === h.page)!) : ref2.pages.slice(0, 35)).filter(Boolean)
+    const candidatePages2 = (ref2Hits.length > 0 ? ref2Hits.slice(0, 120).map((h) => ref2.pages.find((p) => p.page === h.page)!) : ref2.pages.slice(0, 120)).filter(Boolean)
     const figs2 = await extractFigures(params.ref2File, 2, candidatePages2, FIGURE_CANDIDATE_LIMIT).catch(() => [])
     allFigures.push(...figs2)
   }
