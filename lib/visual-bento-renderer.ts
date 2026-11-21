@@ -1,3 +1,4 @@
+import { matchFiguresToUnits } from './figure-layout-engine'
 import { cleanPageText } from './text'
 import { PRIMARY_ACADEMIC_REFERENCE } from './reference-sources'
 import { BRAND_QR_DATA_URL, BRAND_QR_PATH } from './brand-qr'
