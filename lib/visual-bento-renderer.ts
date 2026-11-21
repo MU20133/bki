@@ -37,7 +37,7 @@ export function renderVisualBentoHtml(input: BentoRenderInput): string {
   const overviewMapSvg = renderOverviewMapSvg(unified.overviewNodes, theme)
   const rawRef = (input.ref1Sources.at(0) ?? PRIMARY_ACADEMIC_REFERENCE).replace(/^Reference:\s*/i, '').replace(/T\s*O\s*P\s*I\s*C[\s\S]*$/i, '').trim()
   const refText = `Reference: ${rawRef}`
-  const unitsPerPage = Math.max(1, Math.ceil(unified.units.length / pagesCount))
+  const scheduledFigs = matchFiguresToUnits(unified.units, figures); const unitsPerPage = Math.max(1, Math.ceil(unified.units.length / pagesCount))
   const pagesHtml = Array.from({ length: pagesCount }, (_, pageIdx) => {
     const pageNum = pageIdx + 1
     const isFirst = pageIdx === 0
