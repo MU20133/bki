@@ -59,7 +59,7 @@ function cleanParsedPdf(pdf: ParsedPdf): ParsedPdf {
   }
 }
 
-function scorePages(pdf: ParsedPdf, terms: string[]): ScanResult['ref1Hits'][number][] {
+function scorePages(pdf: ParsedPdf, terms: string[], reference: 1 | 2 = 1): ScanResult['ref1Hits'][number][] {
   const cleanTerms = terms.map((t) => t.toLowerCase()).filter((t) => t.length >= 2)
   const hits: ScanResult['ref1Hits'][number][] = []
   for (const p of pdf.pages) {
@@ -76,6 +76,7 @@ function scorePages(pdf: ParsedPdf, terms: string[]): ScanResult['ref1Hits'][num
     }
     if (score > 0 || cleanTerms.length === 0) {
       hits.push({
+        reference,
         page: p.page,
         score: Math.max(1, score),
         text: p.text.slice(0, 320),
@@ -95,7 +96,7 @@ export async function stepOneScan(params: StepOneParams): Promise<StepOneResult>
   const baseCount = Math.max(1, new Set(tokenize(params.subject)).size)
 
   const ref1Hits = skipR1 ? [] : scorePages(ref1, keywords)
-  const activeHits = skipR1 && ref2 ? scorePages(ref2, keywords) : ref1Hits
+  const activeHits = skipR1 && ref2 ? scorePages(ref2, keywords, 2) : ref1Hits
   const totalPages = Math.max(1, activePdf.pages.length)
   const ref1Coverage = Math.min(1, activeHits.length / totalPages)
 
@@ -160,7 +161,7 @@ export async function stepTwoExpand(params: StepTwoParams): Promise<{ scan: Scan
 
   params.onStatus?.('Scanning full reference passages…')
   const ref1Hits = skipR1 ? [] : (params.step1.ref1Hits.length ? params.step1.ref1Hits : scorePages(ref1, keywords))
-  const ref2Hits = ref2 ? scorePages(ref2, keywords) : []
+  const ref2Hits = ref2 ? scorePages(ref2, keywords, 2) : []
 
   const scan: ScanResult = {
     keywords,
