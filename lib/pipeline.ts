@@ -1,4 +1,4 @@
-﻿import type {
+import type {
   ComposePayload,
   Figure,
   GeneratedDocument,
@@ -41,7 +41,7 @@ function subjectKeywords(subject: string, ref: ParsedPdf): string[] {
   return Array.from(refWords.entries())
     .filter(([w]) => subjectWords.has(w) || w.length > 5)
     .sort((a, b) => b[1] - a[1])
-    .slice(0, 30)
+    .slice(0, 120)
     .map(([w]) => w)
 }
 function scorePages(ref: ParsedPdf, reference: 1 | 2, keywords: string[], baseCount: number) {

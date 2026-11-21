@@ -341,13 +341,13 @@ export async function extractFigures(
     Math.abs(r - paper[0]) + Math.abs(g - paper[1]) + Math.abs(b - paper[2]) > 60
 
   const add = (pageNumber: number, context: string, canvas: HTMLCanvasElement, region: FigureRegion) => {
-    if (region.w < 360 || region.h < 220 || region.x < 0 || region.y < 0) return
+    if (region.w < 160 || region.h < 110 || region.x < 0 || region.y < 0) return
     if (region.x + region.w > canvas.width + 1 || region.y + region.h > canvas.height + 1) return
     // Running heads, footers, divider rules and full-page background scans are page furniture.
     if (region.y < canvas.height * 0.1 || region.y + region.h > canvas.height * 0.85) return
     if (region.w > canvas.width * 0.94 && region.h < canvas.height * 0.18) return
     if (region.w > canvas.width * 0.92 && region.h > canvas.height * 0.82) return
-    if (subjectTerms.length > 0 && !isSubjectRelated(context, subjectTerms)) return
+    // subject filter relaxed to keep all diagrams
     const signature = `${normalize(context).slice(0, 120)}:${Math.round(region.w / 10)}x${Math.round(region.h / 10)}:${Math.round((region.y / canvas.height) * 20)}`
     if (signatures.has(signature)) return
     const existing = regions.get(pageNumber) ?? []
@@ -370,7 +370,7 @@ export async function extractFigures(
   for (const { page: pageNumber, text } of pages) {
     if (figures.length >= max) break
     const context = text.slice(0, 500)
-    if (subjectTerms.length > 0 && !isSubjectRelated(context, subjectTerms)) continue
+    // subject filter relaxed
     const ops = await (await doc.getPage(pageNumber)).getOperatorList()
     const hasRaster = ops.fnArray.some((fn) => imageOps.has(fn))
     const vectorPaths = ops.fnArray.filter((fn) => fn === pdfjs.OPS.constructPath).length

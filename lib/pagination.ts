@@ -1,4 +1,4 @@
-﻿import { CANONICAL_SECTION_ORDER } from './section-structure'
+import { CANONICAL_SECTION_ORDER } from './section-structure'
 import { clampPageCount, LANGUAGES, type DocSection, type Figure, type GeneratedDocument, type Language, type ProductType } from './types'
 
 export type McqItem = { question: string; options: string[]; answer: string; explanation: string }
@@ -340,7 +340,7 @@ export function paginate(pieces: Piece[], pageCount: number): { pages: Piece[][]
   const expanded = expandPieces(ordered, count * 2)
   const costs = expanded.map(pieceWeight)
   const total = costs.reduce((sum, weight) => sum + weight, 0)
-  const target = Math.max(total / count, 4350) * 0.96
+  const target = Math.max(total / count, 6400) * 0.96
 
   const pages: Piece[][] = Array.from({ length: count }, () => [])
   const weights = new Array<number>(count).fill(0)

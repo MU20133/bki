@@ -1,4 +1,4 @@
-﻿import { cleanScientificText, MIN_FIGURES, MAX_FIGURES, normalize } from './text'
+import { cleanScientificText, MIN_FIGURES, MAX_FIGURES, normalize } from './text'
 
 export { MIN_FIGURES, MAX_FIGURES }
 
@@ -45,7 +45,7 @@ export const CANONICAL_SECTION_ORDER: CanonicalSectionId[] = [
 
 export const SECTION_COUNT = CANONICAL_SECTION_ORDER.length
 /** Extract a smaller candidate pool first, then rank it down to 3-6 figures. */
-export const FIGURE_CANDIDATE_LIMIT = 18
+export const FIGURE_CANDIDATE_LIMIT = 45
 
 const TITLES: Record<string, Record<CanonicalSectionId, string>> = {
   en: {

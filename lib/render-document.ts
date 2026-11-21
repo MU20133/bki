@@ -373,7 +373,7 @@ export function renderDocumentHtml({
   .page-head{position:absolute;top:0;left:0;right:0;height:14mm;background:var(--bg);color:var(--text);display:flex;align-items:center;justify-content:space-between;gap:6mm;padding:0 14mm;border-bottom:1px solid var(--line);font-family:var(--body);font-size:9px;letter-spacing:.05em;z-index:2}
   .page-head .head-topic{font-weight:700;min-width:0;white-space:normal;overflow-wrap:break-word;word-wrap:break-word;word-break:break-word;line-height:1.25}
   .page-head .head-class{flex:0 0 auto;text-align:end;opacity:.95}
-  .stack{height:100%;min-height:0;display:flex;flex-direction:column;justify-content:flex-start;gap:1.6mm;overflow:hidden}
+  .stack{height:100%;min-height:0;display:flex;flex-direction:column;justify-content:space-between;gap:1.4mm;overflow:hidden}
   .stack>*{flex:0 0 auto;min-width:0}
   .cover{min-height:0;display:flex;flex-direction:column;gap:2mm}
   .cover-banner{flex:0 0 auto;background:var(--bg);color:var(--text);padding:4mm 6mm;display:flex;align-items:center;justify-content:space-between;gap:4mm;border-inline-start:3px solid var(--accent)}
@@ -416,7 +416,7 @@ export function renderDocumentHtml({
   .fig-head{display:flex;align-items:center;justify-content:space-between;gap:3mm;width:100%;font-size:9px;line-height:1.2}
   .fig-frame{display:flex;align-items:center;justify-content:center;width:100%;max-width:100%;height:auto;max-height:none;padding:1.5mm;border:1px solid var(--line);background:var(--bg);overflow:hidden;break-inside:avoid;page-break-inside:avoid}
   .fig-frame--diagram{max-height:none;align-items:stretch;padding:2mm;overflow:visible}
-  figure.fig img{width:auto;max-width:100%;max-height:120px;object-fit:contain;display:block;margin:0 auto}
+  figure.fig img{width:auto;max-width:100%;max-height:220px;object-fit:contain;display:block;margin:0 auto}
   figcaption{font-size:9px;color:var(--muted);margin:0;text-align:center;max-width:100%;line-height:1.3;font-style:italic;break-inside:avoid;page-break-inside:avoid;white-space:normal;word-wrap:break-word;overflow-wrap:break-word;word-break:break-word}
   .fig-id{font-weight:700;color:var(--text)}
   .fig-source{color:var(--muted);font-variant-numeric:tabular-nums;white-space:normal;word-wrap:break-word;overflow-wrap:break-word;word-break:break-word;max-width:70%;text-align:end}
