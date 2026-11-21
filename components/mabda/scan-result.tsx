@@ -10,10 +10,10 @@ type Props = {
   footer?: FooterScan
 }
 
-export function ScanResult({ verification, keywords, coverage, hits, pageCount, footer }: Props) {
+export function ScanResult({ verification, keywords = [], coverage, hits = [], pageCount, footer }: Props) {
   const ok = verification.isPartOfReference
-  const hitPages = new Set(hits.slice(0, 12).map((h) => h.page))
-  const maxScore = hits[0]?.score ?? 1
+  const hitPages = new Set((hits ?? []).slice(0, 12).map((h) => h.page))
+  const maxScore = (hits ?? [])[0]?.score ?? 1
   return (
     <div className="flex flex-col gap-4">
       <div
