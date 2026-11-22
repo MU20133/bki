@@ -1,3 +1,4 @@
+import { composeWithPuter } from './puter-ai'
 import { localDocument, localOcr, localVerification } from './local-fallback'
 import { extractFigures, renderPageJpeg } from './pdf-client'
 import { extractReferenceSources } from './reference-sources'
@@ -222,8 +223,10 @@ export async function stepTwoExpand(params: StepTwoParams): Promise<{ scan: Scan
     figures: finalFigures.map((f) => ({ id: f.id, reference: f.reference, page: f.page, context: f.context.slice(0, 400) })),
   }
 
-  params.onStatus?.('Composing dense scientific layout…')
+  params.onStatus?.('Composing dense scientific layout via Puter.js AI…')
   let doc: GeneratedDocument
+  const puterDoc = await composeWithPuter(composeInput)
+  if (puterDoc && puterDoc.sections.length > 0) { doc = puterDoc } else
   try {
     const res = await fetch('/api/compose', {
       method: 'POST',
