@@ -1,3 +1,4 @@
+import { buildDeepEvidenceAndInfographics } from './deep-reference-miner'
 import { matchFiguresToUnits } from './figure-layout-engine'
 import { cleanPageText } from './text'
 import { PRIMARY_ACADEMIC_REFERENCE } from './reference-sources'
@@ -38,7 +39,7 @@ export function renderVisualBentoHtml(input: BentoRenderInput): string {
   const overviewMapSvg = renderOverviewMapSvg(unified.overviewNodes, theme)
   const candidateRef = (input.ref1Sources.at(0) ?? "").trim(); const isFileName = /\.pdf\b|\bpdf\b/i.test(candidateRef) || candidateRef.length < 12; const rawRef = (isFileName ? PRIMARY_ACADEMIC_REFERENCE : candidateRef).replace(/^Reference:\s*/i, "").replace(/T\s*O\s*P\s*I\s*C[\s\S]*$/i, "").trim();
   const refText = `Reference: ${rawRef}`
-  const scheduledFigs = matchFiguresToUnits(unified.units, figures); const unitsPerPage = Math.max(1, Math.ceil(unified.units.length / pagesCount))
+  const scheduledFigs = matchFiguresToUnits(unified.units, figures); const deepEvidence = buildDeepEvidenceAndInfographics(doc, figures, theme); const unitsPerPage = Math.max(1, Math.ceil(unified.units.length / pagesCount))
   const pagesHtml = Array.from({ length: pagesCount }, (_, pageIdx) => {
     const pageNum = pageIdx + 1
     const isFirst = pageIdx === 0
@@ -50,12 +51,12 @@ export function renderVisualBentoHtml(input: BentoRenderInput): string {
     const slice = unified.units.slice(pageIdx * unitsPerPage, (pageIdx + 1) * unitsPerPage)
     const cardsHtml = slice.map((u, idx) => {
       const accent = u.index % 3 === 1 ? primary : u.index % 3 === 2 ? sec1 : sec2
-      const scheduled = scheduledFigs.get(u.index); const activeFig = scheduled?.figure; const isPortraitFig = scheduled?.orientation === "portrait";
+      const scheduled = scheduledFigs.get(u.index); const unitEv = deepEvidence.get(u.index); const activeFig = unitEv?.matchedFigure ?? scheduled?.figure; const isPortraitFig = scheduled?.orientation === "portrait";
       const mechSvg = !activeFig ? renderMechanismFlowSvg(u.mechanismSteps, theme) : ''
       const figHtml = activeFig ? `<div class="bento-fig"><img style="max-height:340px;" src="${activeFig.dataUrl}" alt="Fig ${u.index}" /><span>Figure ${u.index} · Reference Source (p. ${activeFig.page})</span></div>` : mechSvg
       const warnHtml = u.warning ? `<div class="safety-inline" style="border-inline-start:3px solid ${danger};background:#FEF2F2;color:#7F1D1D;"><strong>CAUTION:</strong> ${escapeHtml(u.warning)}</div>` : ''
       const spanFull = slice.length === 1 || (idx === 0 && slice.length % 2 === 1) ? 'bento-card--wide' : ''
-      return `<article class="bento-card ${spanFull}" style="border-top: 3px solid ${accent};"><div class="bento-card-head"><span class="bento-badge" style="background:${accent};">${String(u.index).padStart(2, '0')}</span><h3>${escapeHtml(u.heading)}</h3>${u.citation ? `<span class="cite-chip">${escapeHtml(u.citation)}</span>` : ''}</div><div class="core-idea-line" style="color:${primary};">${escapeHtml(u.coreIdea)}</div><div class="bento-card-body" style="display:flex;flex-direction:column;gap:2mm;"><div class="bento-text">${u.details.slice(0, 6).map((d) => `<p>${escapeHtml(d)}</p>`).join('')}</div>${figHtml}${warnHtml}</div></article>`
+      return `<article class="bento-card ${spanFull}" style="border-top: 3px solid ${accent};"><div class="bento-card-head"><span class="bento-badge" style="background:${accent};">${String(u.index).padStart(2, '0')}</span><h3>${escapeHtml(u.heading)}</h3>${u.citation ? `<span class="cite-chip">${escapeHtml(u.citation)}</span>` : ''}</div><div class="core-idea-line" style="color:${primary};">${escapeHtml(u.coreIdea)}</div><div class="bento-card-body" style="display:flex;flex-direction:column;gap:2mm;"><div class="bento-text">${u.details.slice(0, 6).map((d) => `<p>${escapeHtml(d)}</p>`).join('')}</div>${figHtml}${unitEv?.infographicHtml ?? ""}${warnHtml}</div></article>`
     }).join('')
 
     const closingSynthesis = isLast ? `<div class="synthesis-grid"><div class="cmp-wrap"><div class="sec-mini-title" style="color:${primary};">COMPARATIVE SUMMARY MATRIX</div><table class="cmp-table"><thead><tr style="background:${primary};color:#FFF;"><th>Group / Unit</th><th>Mechanism &amp; Action</th><th>Key Clinical Caution</th></tr></thead><tbody>${unified.comparisonRows.slice(0, 4).map((r) => `<tr><td><strong>${escapeHtml(r.group)}</strong></td><td>${escapeHtml(r.mechanism)}</td><td>${escapeHtml(r.keyCaution)}</td></tr>`).join('')}</tbody></table></div><div class="recall-wrap"><div class="sec-mini-title" style="color:${sec2};">SELF-TEST &amp; KEY TAKEAWAYS</div><ul class="takeaway-list">${unified.summaryTakeaways.slice(0, 3).map((t) => `<li>${escapeHtml(cleanPageText(t))}</li>`).join('')}</ul><div class="quiz-box">${unified.reviewQuestions.slice(0, 2).map((q, qi) => `<div><strong>Q${qi + 1}:</strong> ${escapeHtml(q.q)} <em>(${escapeHtml(q.a.slice(0, 75))}…)</em></div>`).join('')}</div></div></div>` : ''
