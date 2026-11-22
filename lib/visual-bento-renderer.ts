@@ -1,3 +1,4 @@
+import { synthesizeComprehensiveDefinition, renderCreativeTopicInfographic } from './creative-infographics'
 import { buildDeepEvidenceAndInfographics } from './deep-reference-miner'
 import { matchFiguresToUnits } from './figure-layout-engine'
 import { cleanPageText } from './text'
@@ -47,7 +48,7 @@ export function renderVisualBentoHtml(input: BentoRenderInput): string {
     const isLast = pageIdx === effectivePages - 1
     const modeLabel = unified.mode === 'drug-card' ? 'CLINICAL DRUG CARD · RAPID REFERENCE' : unified.mode === 'brochure' ? 'THERAPEUTIC BROCHURE · VISUAL SYNTHESIS' : 'EDUCATIONAL MINIBOOK · STRUCTURED PATHWAY'
 
-    const openingBlock = isFirst ? `<div class="hero-panel"><div class="def-card" style="border-inline-start:3.5px solid ${sec1};"><span class="tag-pill" style="background:${sec1};">DEFINITION &amp; SCOPE</span><p>${escapeHtml(unified.definition)}</p></div><div class="obj-card"><span class="tag-pill" style="background:${primary};">LEARNING OBJECTIVES</span><ul>${unified.learningObjectives.map((o) => `<li>${escapeHtml(o)}</li>`).join('')}</ul></div></div>${overviewMapSvg}<div class="pathway-strip" style="background:${primary}14;border:1px solid ${primary}33;color:${primary};">Definition &rarr; Classification &rarr; Mechanism &rarr; Clinical Comparison &rarr; Safety &amp; Recall</div>` : ''
+    const openingBlock = isFirst ? `<div class="hero-panel"><div class="def-card" style="border-inline-start:3.5px solid ${sec1};"><span class="tag-pill" style="background:${sec1};">DEFINITION &amp; SCOPE</span><p>${escapeHtml(synthesizeComprehensiveDefinition(doc, input.subject || unified.title))}</p></div><div class="obj-card"><span class="tag-pill" style="background:${primary};">LEARNING OBJECTIVES</span><ul>${unified.learningObjectives.map((o) => `<li>${escapeHtml(o)}</li>`).join('')}</ul></div></div>${renderCreativeTopicInfographic(doc, input.subject || unified.title, theme)}${overviewMapSvg}<div class="pathway-strip" style="background:${primary}14;border:1px solid ${primary}33;color:${primary};">Definition &rarr; Classification &rarr; Mechanism &rarr; Clinical Comparison &rarr; Safety &amp; Recall</div>` : ''
 
     const slice = unified.units.slice(pageIdx * unitsPerPage, (pageIdx + 1) * unitsPerPage)
     const cardsHtml = slice.map((u, idx) => {
