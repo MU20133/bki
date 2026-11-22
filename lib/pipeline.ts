@@ -1,7 +1,7 @@
 import { localDocument, localOcr, localVerification } from './local-fallback'
 import { extractFigures, renderPageJpeg } from './pdf-client'
 import { extractReferenceSources } from './reference-sources'
-import { 45 } from './section-structure'
+
 import { cleanPageText, rankRelevantFigures, semanticTerms, tokenize } from './text'
 import {
   MAX_SOURCE_PAGES,
