@@ -326,7 +326,7 @@ export async function extractFigures(
   file: File,
   reference: 1 | 2,
   pages: { page: number; text: string }[],
-  max = FIGURE_CANDIDATE_LIMIT,
+  max = 45,
   background = '#FFFFFF',
   _subjectTerms: string[] = [],
 ): Promise<Figure[]> {
@@ -402,7 +402,7 @@ export async function extractFigures(
     const rh = Math.min(bottomGuard - ry, (maxY - minY) + pad * 2)
 
     const crop = cropCanvas(canvas, { x: rx, y: ry, w: rw, h: rh })
-    const context = cleanPageText(text).slice(0, 450) || `Diagram from page ${pageNumber}`
+    const context = cleanPageText(text).slice(0, 1400) || `Diagram from page ${pageNumber}`
 
     figures.push({
       id: `R${reference}-FIG-${String(figures.length + 1).padStart(3, '0')}-P${pageNumber}`,
