@@ -333,7 +333,7 @@ export function localDocument(input: LocalComposeInput, _reason: string): Genera
       heading: onePage ? sectionTitle(input.language, id) : titles[index],
       body: sectionBody(id, evidenceSentences, usedSentences, input.language, takeaways),
       sources,
-      figureIds: input.figures.at(sections.length) ? [input.figures.at(sections.length)!.id] : [] as string[],
+      figureIds: input.figures.at(index) ? [input.figures.at(index)!.id] : ([] as string[]),
     }
   })
   const sections = onePage
