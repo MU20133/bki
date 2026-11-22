@@ -347,7 +347,7 @@ export function localDocument(input: LocalComposeInput, _reason: string): Genera
     subjectTerms,
     MAX_FIGURES,
   )
-  for (const figure of figures) {
+  const activeFigs = figures.length > 0 ? figures : input.figures.slice(0, MAX_FIGURES); for (const figure of activeFigs) {
     let best = -1
     let bestScore = 0
     sections.forEach((section, index) => {
@@ -357,7 +357,7 @@ export function localDocument(input: LocalComposeInput, _reason: string): Genera
         best = index
       }
     })
-    if (best >= 0) {
+    if (best < 0 && sections.length > 0) { best = sections.findIndex((s) => s.figureIds.length === 0) } if (best >= 0) {
       sections[best].figureIds.push(figure.id)
       if (!sections[best].sources.some((source) => source.reference === figure.reference && Math.abs(source.page - figure.page) <= 1)) {
         sections[best].sources = [...sections[best].sources, { reference: figure.reference as 1 | 2, page: figure.page }]
