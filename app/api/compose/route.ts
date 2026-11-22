@@ -111,6 +111,10 @@ export async function POST(req: Request) {
 
   const targetPages = clampPageCount(d.pageCount ?? d.targetPages ?? 1)
   const onePage = targetPages === 1
+  const avgFiguresPerPage = Math.min(1.5, relevantFigures.length / Math.max(1, targetPages))
+  // A4 capacity ~560 words; subtract 140 words per figure/infographic block to prevent overflow or whitespace
+  const netWordsPerPage = Math.max(260, Math.round(560 - avgFiguresPerPage * 140 - 75))
+  const netCharsPerPage = netWordsPerPage * 6
 
   try {
     const bodyPages = Math.max(1, targetPages - 1)
@@ -167,7 +171,7 @@ Sub-ideas: ${subIdeas.join('; ') || 'none listed'}
 Canonical section titles (English, for semantic figure placement): ${sectionTitles.join('; ') || mainTopic}
 ${onePage ? `OUTPUT SHAPE: 5-6 short, topic-specific sections with 120-180 words each, one concise lead, 6-8 short takeaways and a one-line clinical takeaway.` : `REQUIRED OUTPUT HEADINGS IN ORDER (${SECTION_COUNT} sections)
 ${canonicalList}`}
-Target page count (A4): exactly ${targetPages} pages, never more than ${TARGET_PAGE_MAX}. ${onePage ? `Fill the single fixed A4 sheet completely with balanced, dense prose; do not generate figures, tables, quizzes, cover or contents pages, and never overflow to a second page.` : `The renderer reserves page 1 for the cover/overview/contents and page 2 for the visual infographic; fill the other ${bodyPages} pages with dense, publication-ready prose totaling roughly 450-550 words and 25-30 lines per page, at most 5 sentences per paragraph, so they reach about 95% fill without large gaps.`} Never repeat a sentence, idea, table row or quiz item. Expand every idea and sub-idea thoroughly while staying factual to the passages.
+Target page count (A4): exactly ${targetPages} pages, never more than ${TARGET_PAGE_MAX}. ${onePage ? `Fill the single fixed A4 sheet completely with balanced, dense prose; do not generate figures, tables, quizzes, cover or contents pages, and never overflow to a second page.` : `The renderer reserves page 1 for the cover/overview/contents and page 2 for the visual infographic; fill the other ${bodyPages} pages with dense, publication-ready prose totaling roughly ${netWordsPerPage}-${netWordsPerPage + 60} words (~${netCharsPerPage} chars) per page after deducting space for ${relevantFigures.length} figures and generated infographics, at most 5 sentences per paragraph, so they reach about 95% fill without large gaps.`} ZERO BLANK PAGES AUDIT: Every single page (1 to ${targetPages}) MUST contain ~${netWordsPerPage} words of dense R1+R2 scientific text alongside its paired figure/infographic. Never leave trailing empty pages, never repeat a sentence, and verify that extracted figures match the page topic. Expand every idea and sub-idea thoroughly while staying factual to the passages.
 
 TASK
 ${task}
