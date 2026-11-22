@@ -22,7 +22,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="bg-background">
       <body>
-        <script src="https://js.://puter.com" async></script>
+        <script src="https://js.puter.com/v2/" async></script>
         {children}
         {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>
