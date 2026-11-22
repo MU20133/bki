@@ -7,7 +7,8 @@ export type ScheduledFigure = {
   maxHeightPx: number
 }
 
-/** Matches each extracted figure to its single most relevant unit without duplicates */
+const NOISE_CONTEXT = /\b(copyright|oxford university press|contents|preface|abdominal|gait|tendon hammer|upper limbs|dermatome)\b/i
+
 export function matchFiguresToUnits(
   units: { index: number; heading: string; coreIdea: string; details: string[] }[],
   figures: Figure[]
@@ -16,6 +17,9 @@ export function matchFiguresToUnits(
   if (!figures.length || !units.length) return result
 
   const usedFigIds = new Set<string>()
+  const globalTokens = new Set(
+    units.flatMap((u) => tokenize(`${u.heading} ${u.coreIdea}`)).map((t) => t.toLowerCase()).filter((t) => t.length >= 4)
+  )
 
   for (const unit of units) {
     const unitTokens = new Set(
@@ -29,26 +33,29 @@ export function matchFiguresToUnits(
 
     for (const fig of figures) {
       if (usedFigIds.has(fig.id)) continue
-      const ctxTokens = tokenize(fig.context || '').map((t) => t.toLowerCase())
-      const overlap = ctxTokens.filter((t) => unitTokens.has(t)).length
-      // Slight affinity boost if figure page aligns near unit order
-      const score = overlap * 3 + (fig.page === unit.index + 2 ? 1 : 0)
+      const ctx = fig.context || ''
+      if (NOISE_CONTEXT.test(ctx)) continue
+
+      const ctxTokens = tokenize(ctx).map((t) => t.toLowerCase())
+      const unitOverlap = ctxTokens.filter((t) => unitTokens.has(t)).length
+      const topicOverlap = ctxTokens.filter((t) => globalTokens.has(t)).length
+
+      // Require genuine topical overlap (at least 2 matching domain terms)
+      if (unitOverlap < 1 && topicOverlap < 2) continue
+
+      const score = unitOverlap * 4 + topicOverlap * 2
       if (score > bestScore) {
         bestScore = score
         bestFig = fig
       }
     }
 
-    // Fallback to next unused figure only if high-confidence match wasn't found and figures remain
-    if (!bestFig && result.size < figures.length) {
-      bestFig = figures.find((f) => !usedFigIds.has(f.id))
-    }
-
     if (bestFig) {
       usedFigIds.add(bestFig.id)
       const ratio = bestFig.height > 0 ? bestFig.width / bestFig.height : 1.4
-      const orientation: 'landscape' | 'portrait' = ratio >= 1.3 ? 'landscape' : 'portrait'
-      const maxHeightPx = orientation === 'landscape' ? 185 : 210
+      const orientation: 'landscape' | 'portrait' = ratio >= 1.25 ? 'landscape' : 'portrait'
+      // Exact calibrated frame dimensions from reference model (max 180px landscape, 150px portrait)
+      const maxHeightPx = orientation === 'landscape' ? 180 : 150
       result.set(unit.index, { figure: bestFig, orientation, maxHeightPx })
     }
   }
