@@ -1,4 +1,4 @@
-﻿import { stripReferenceCodes } from './reference-codes'
+import { stripReferenceCodes } from './reference-codes'
 import { canonicalizeSections, canonicalSectionLead, canonicalSectionTitles, CANONICAL_SECTION_ORDER, MAX_FIGURES, SECTION_EVIDENCE_TERMS, sectionTitle, type CanonicalSectionId } from './section-structure'
 import { cleanScientificText, normalize, rankRelevantFigures, scientificSentences, semanticMatch, semanticTerms } from './text'
 import { clampPageCount, type GeneratedDocument, type LifeCycleData, type LifeCycleStage } from './types'
@@ -333,7 +333,7 @@ export function localDocument(input: LocalComposeInput, _reason: string): Genera
       heading: onePage ? sectionTitle(input.language, id) : titles[index],
       body: sectionBody(id, evidenceSentences, usedSentences, input.language, takeaways),
       sources,
-      figureIds: [] as string[],
+      figureIds: input.figures[idx] ? [input.figures[idx].id] : [] as string[],
     }
   })
   const sections = onePage
