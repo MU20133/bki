@@ -399,7 +399,7 @@ export async function extractFigures(
     const rx = Math.max(0, minX - pad)
     const ry = Math.max(topGuard, minY - pad)
     const rw = Math.min(W - rx, (maxX - minX) + pad * 2)
-    const rh = Math.min(bottomGuard - ry, (maxY - minY) + pad * 2)
+    const rawH = Math.min(bottomGuard - ry, (maxY - minY) + pad * 2); const rh = Math.min(rawH, Math.floor(H * 0.48))
 
     const crop = cropCanvas(canvas, { x: rx, y: ry, w: rw, h: rh })
     const context = cleanPageText(text).slice(0, 1400) || `Diagram from page ${pageNumber}`
