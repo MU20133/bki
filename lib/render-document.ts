@@ -1,3 +1,4 @@
+import { renderVisualBentoHtml } from './visual-bento-renderer'
 import {
   clampPageCount,
   DEFAULT_THEME,
