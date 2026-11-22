@@ -161,7 +161,10 @@ export async function stepTwoExpand(params: StepTwoParams): Promise<{ scan: Scan
 
   params.onStatus?.('Scanning full reference passages…')
   const ref1Hits = skipR1 ? [] : (params.step1.ref1Hits.length ? params.step1.ref1Hits : scorePages(ref1, keywords))
-  const ref2Hits = ref2 ? scorePages(ref2, keywords, 2) : []
+  const r1ExpandedTerms = ref1Hits.length > 0
+    ? Array.from(new Set([...keywords, ...semanticTerms(ref1Hits.slice(0, 5).map((h) => h.text).join(' '))])).slice(0, 18)
+    : keywords
+  const ref2Hits = ref2 ? scorePages(ref2, r1ExpandedTerms, 2) : []
 
   const scan: ScanResult = {
     keywords,
