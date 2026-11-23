@@ -530,18 +530,40 @@ async function findLogo(
   return out.toDataURL('image/png')
 }
 
+export function extractExactR1Citation(pages: { text: string }[]): string | undefined {
+  for (const pg of pages) {
+    const lines = pg.text.split(/\r?\n/).map((l) => l.trim()).filter(Boolean)
+    for (const line of lines) {
+      const m = line.match(/Reference:\s*(.+)$/i)
+      if (m && m[1]) {
+        const cleaned = m[1]
+          .replace(/T\s*O\s*P\s*I\s*C[\s\S]*$/i, '')
+          .replace(/@DRUG_EXPLORATION[\s\S]*$/i, '')
+          .replace(/TELEGRAM[\s\S]*$/i, '')
+          .replace(/\s+\d{1,3}\s*$/, '')
+          .trim()
+        if (cleaned.length >= 10 && !/\.pdf\b/i.test(cleaned)) {
+          return cleaned
+        }
+      }
+    }
+  }
+  return undefined
+}
+
 export async function extractR1FooterBarcode(file: File): Promise<string | undefined> {
   try {
     const doc = await openPdf(file)
-    const { canvas } = await renderPage(doc, 1, 2.0, false)
+    const targetPage = doc.numPages >= 2 ? 2 : 1
+    const { canvas } = await renderPage(doc, targetPage, 2.2, false)
     const W = canvas.width
     const H = canvas.height
-    // Barcode sits in bottom-right footer corner of R1 (x: 74%..96%, y: 88%..98%)
-    const rx = Math.floor(W * 0.74)
-    const ry = Math.floor(H * 0.88)
-    const rw = Math.floor(W * 0.22)
-    const rh = Math.floor(H * 0.10)
-    const crop = cropCanvas(canvas, { x: rx, y: ry, w: rw, h: rh })
+    const crop = cropCanvas(canvas, {
+      x: Math.floor(W * 0.78),
+      y: Math.floor(H * 0.89),
+      w: Math.floor(W * 0.19),
+      h: Math.floor(H * 0.10),
+    })
     return crop.toDataURL('image/png')
   } catch {
     return undefined
