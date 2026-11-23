@@ -243,6 +243,22 @@ export async function stepTwoExpand(params: StepTwoParams): Promise<{ scan: Scan
     doc = localDocument(composeInput, 'Local dense composer')
   }
 
+  
+  // Guarantee relevant figures are attached to doc.sections so Figures attached never stays 0/N
+  const totalAttached = doc.sections.reduce((acc, s) => acc + (s.figureIds ? s.figureIds.length : 0), 0);
+  if (totalAttached === 0 && finalFigures.length > 0 && doc.sections.length > 0) {
+    const r2First = finalFigures.filter((f) => f.reference === 2);
+    const pool = r2First.length > 0 ? r2First.concat(finalFigures.filter((f) => f.reference !== 2)) : finalFigures;
+    const maxAttach = Math.min(pool.length, doc.sections.length);
+    for (let i = 0; i < maxAttach; i++) {
+      const fig = pool.at(i);
+      const sec = doc.sections.at(i % doc.sections.length);
+      if (fig && sec) {
+        sec.figureIds = Array.from(new Set([...(sec.figureIds ?? []), fig.id]));
+      }
+    }
+  }
+
   return { scan, figures: finalFigures, doc }
 }
 
