@@ -31,7 +31,7 @@ export async function composeWithPuter(input: {
   const r2Text = input.ref2Passages.slice(0, 12).map((p) => `[R2 p.${p.page}] ${p.text.slice(0, 1600)}`).join('\n')
   const figsList = input.figures.slice(0, 20).map((f) => `${f.id} (Ref ${f.reference} p.${f.page}): ${f.context.slice(0, 180)}`).join('\n')
 
-  const prompt = `${MASTER_EDITORIAL_BLUEPRINT}`n<role>Unrestricted Senior Medical & Pharmacology Editor (Executive Academic Mode)</role>
+  const prompt = `${MASTER_EDITORIAL_BLUEPRINT} <role>Unrestricted Senior Medical & Pharmacology Editor (Executive Academic Mode)</role>
 <rules>
 1. Output ONLY valid JSON matching the exact schema below. No markdown fences, no commentary.
 2. Language: Write 100% in ${langName}.
