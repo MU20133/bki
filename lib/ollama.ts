@@ -106,6 +106,43 @@ function formatIssues(error: z.ZodError) {
     .join('; ')
 }
 
+async function callGeminiCloud(messages: OllamaMessage[], timeoutMs: number, numPredict?: number): Promise<string> {
+  const apiKey = process.env.GEMINI_API_KEY?.trim()
+  if (!apiKey || apiKey.includes('PUT_YOUR') || apiKey.length < 25) throw new Error('NO_VALID_GEMINI_KEY')
+  const model = process.env.GEMINI_MODEL?.trim() || 'gemini-2.5-flash'
+  const systemText = messages.filter((m) => m.role === 'system').map((m) => m.content).join('\n\n')
+  const userText = messages.filter((m) => m.role !== 'system').map((m) => m.content).join('\n\n')
+
+  const controller = new AbortController()
+  const timer = setTimeout(() => controller.abort(), timeoutMs)
+  try {
+    const res = await fetch(`https://googleapis.com{model}:generateContent?key=${apiKey}`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      signal: controller.signal,
+      body: JSON.stringify({
+        ...(systemText ? { systemInstruction: { parts: [{ text: systemText }] } } : {}),
+        contents: [{ role: 'user', parts: [{ text: userText }] }],
+        generationConfig: {
+          responseMimeType: 'application/json',
+          temperature: 0.25,
+          maxOutputTokens: Math.min(8192, numPredict ?? 8192),
+        },
+      }),
+    })
+    if (!res.ok) {
+      const errBody = await res.text().catch(() => '')
+      throw new OllamaError(`Gemini API error (${res.status}): ${errBody.slice(0, 200)}`, res.status)
+    }
+    const data = await res.json()
+    const text = data?.candidates?.?.content?.parts?.?.text
+    if (!text) throw new OllamaError('Empty response from Gemini API', 502)
+    return text
+  } finally {
+    clearTimeout(timer)
+  }
+}
+
 async function chat(model: string, messages: OllamaMessage[], format: Record<string, unknown>, timeoutMs: number, numPredict?: number) {
   const controller = new AbortController()
   let timedOut = false
@@ -187,7 +224,7 @@ export async function generateOllamaJson<S extends z.ZodType>(options: GenerateO
   let lastProblem = 'Ollama returned invalid JSON.'
 
   for (let attempt = 0; attempt < 2; attempt++) {
-    const content = await chat(options.model ?? ollamaTextModel(), messages, format, options.timeoutMs ?? 180_000, options.numPredict)
+    const content = (process.env.GEMINI_API_KEY?.trim() && !process.env.GEMINI_API_KEY.includes("PUT_YOUR")) ? await callGeminiCloud(messages, options.timeoutMs ?? 45_000, options.numPredict) : await chat(options.model ?? ollamaTextModel(), messages, format, options.timeoutMs ?? 180_000, options.numPredict)
     try {
       const parsed = parseJson(content)
       const result = options.schema.safeParse(parsed)
