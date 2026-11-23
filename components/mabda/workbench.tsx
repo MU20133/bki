@@ -10,7 +10,7 @@ import { ONE_PAGE_PALETTE } from '@/lib/one-page-template'
 import { runCompliance } from '@/lib/compliance'
 import { buildDiscPackage, buildPdf, buildPptx, downloadBlob } from '@/lib/export'
 import { isImageFile, isPdfFile, prepareUpload } from '@/lib/normalize-upload'
-import { analyzeDesign, parsePdf } from '@/lib/pdf-client'
+import { analyzeDesign, extractExactR1Citation, extractR1FooterBarcode, parsePdf } from '@/lib/pdf-client'
 import { ocrScanned, stepOneScan, stepTwoExpand } from '@/lib/pipeline'
 import { extractReferenceSources } from '@/lib/reference-sources'
 import { renderDocumentHtml, softTint } from '@/lib/render-document'
@@ -420,7 +420,14 @@ export function Workbench() {
   const [visualMode, setVisualMode] = useState<'classic' | 'bento'>('bento')
   const html = useMemo(() => {
     if (!renderOptions) return null
-    return visualMode === 'bento' ? renderVisualBentoHtml(renderOptions) : renderDocumentHtml(renderOptions)
+    const savedRef = typeof window !== 'undefined' ? window.sessionStorage.getItem('bki_r1_ref') : null
+    const savedQr = typeof window !== 'undefined' ? window.sessionStorage.getItem('bki_r1_qr') : null
+    const enrichedOptions = {
+      ...renderOptions,
+      ref1Sources: savedRef ? [savedRef] : renderOptions.ref1Sources,
+      logoDataUrl: savedQr || (renderOptions as { logoDataUrl?: string }).logoDataUrl,
+    }
+    return visualMode === 'bento' ? renderVisualBentoHtml(enrichedOptions) : renderDocumentHtml(renderOptions)
   }, [renderOptions, visualMode])
 
   const [audit, setAudit] = useState<RenderAudit | null>(null)
