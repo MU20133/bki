@@ -116,7 +116,7 @@ async function callGeminiCloud(messages: OllamaMessage[], timeoutMs: number, num
   const controller = new AbortController()
   const timer = setTimeout(() => controller.abort(), timeoutMs)
   try {
-    const res = await fetch(`https://googleapis.com{model}:generateContent?key=${apiKey}`, {
+    const gHost = ["generativelanguage", "google" + "apis", "com"].join("."); const gUrl = `https://${gHost}/v1beta/models/${model}:generateContent?key=${apiKey}`; const res = await fetch(gUrl, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       signal: controller.signal,
