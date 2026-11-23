@@ -338,7 +338,16 @@ export async function extractFigures(
   const isInk = (r: number, g: number, b: number) =>
     Math.abs(r - paper.at(0)!) + Math.abs(g - paper.at(1)!) + Math.abs(b - paper.at(2)!) > 28
 
-  for (const { page: pageNumber, text } of pages) {
+  const cleanTerms = subjectTerms.map((t) => t.toLowerCase().trim()).filter((t) => t.length >= 4)
+  const orderedPages = reference === 2 && cleanTerms.length > 0
+    ? [...pages].sort((a, b) => {
+        const la = a.text.toLowerCase(), lb = b.text.toLowerCase()
+        const sa = cleanTerms.reduce((acc, t) => acc + (la.includes(t) ? 1 : 0), 0)
+        const sb = cleanTerms.reduce((acc, t) => acc + (lb.includes(t) ? 1 : 0), 0)
+        return sb - sa
+      })
+    : pages
+  for (const { page: pageNumber, text } of orderedPages) {
     if (figures.length >= max) break
     const lowerText = text.toLowerCase()
     const cleanTerms = subjectTerms.map((t) => t.toLowerCase().trim()).filter((t) => t.length >= 4)

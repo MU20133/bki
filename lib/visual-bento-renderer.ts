@@ -58,7 +58,7 @@ export function renderVisualBentoHtml(input: BentoRenderInput): string {
   if (scheduledFigs.size === 0 && figures.length > 0) {
     unified.units.forEach((u, idx) => {
       const f = figures[idx % figures.length];
-      if (f) scheduledFigs.set(u.index, { figure: f, orientation: f.width >= f.height ? "landscape" : "portrait", maxHeightPx: 180 });
+      if (f) { u.figure = f; scheduledFigs.set(u.index, { figure: f, orientation: f.width >= f.height ? "landscape" : "portrait", maxHeightPx: 195 }); }
     });
   } const deepEvidence = buildDeepEvidenceAndInfographics(doc, figures, theme, input.subject); const effectivePages = Math.max(1, pagesCount); const unitsPerPage = Math.max(1, Math.ceil(unified.units.length / effectivePages))
   const pagesHtml = Array.from({ length: effectivePages }, (_, pageIdx) => {
