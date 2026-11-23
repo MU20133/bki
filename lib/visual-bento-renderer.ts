@@ -65,7 +65,30 @@ export function renderVisualBentoHtml(input: BentoRenderInput): string {
 
     const closingSynthesis = isLast ? `<div class="synthesis-grid"><div class="cmp-wrap"><div class="sec-mini-title" style="color:${primary};">COMPARATIVE SUMMARY MATRIX</div><table class="cmp-table"><thead><tr style="background:${primary};color:#FFF;"><th>Group / Unit</th><th>Mechanism &amp; Action</th><th>Key Clinical Caution</th></tr></thead><tbody>${unified.comparisonRows.slice(0, 4).map((r) => `<tr><td><strong>${escapeHtml(r.group)}</strong></td><td>${escapeHtml(r.mechanism)}</td><td>${escapeHtml(r.keyCaution)}</td></tr>`).join('')}</tbody></table></div><div class="recall-wrap"><div class="sec-mini-title" style="color:${sec2};">SELF-TEST &amp; KEY TAKEAWAYS</div><ul class="takeaway-list">${unified.summaryTakeaways.slice(0, 3).map((t) => `<li>${escapeHtml(cleanPageText(t))}</li>`).join('')}</ul><div class="quiz-box">${unified.reviewQuestions.slice(0, 2).map((q, qi) => `<div><strong>Q${qi + 1}:</strong> ${escapeHtml(q.q)} <em>(${escapeHtml(q.a.slice(0, 75))}…)</em></div>`).join('')}</div></div></div>` : ''
 
-    const footerHtml = `<footer class="bento-footer">${isLast ? `<div class="bento-ref-above">${escapeHtml(refText)}</div>` : ''}<div class="bento-rule" style="border-top: 2.5px solid ${sec2};"></div><div class="bento-tail-main"><div class="bento-tail-left"><span class="bento-tail-label">TOPIC</span><span class="bento-tail-topic">${escapeHtml(unified.title)}</span><span class="bento-tail-page">${pageNum}</span></div><div class="bento-tail-right"><span class="bento-tail-owner" style="color:${sec2};">@DRUG_EXPLORATION</span><span class="bento-tail-platform">TELEGRAM</span></div><span class="bento-qr-sep"></span><div class="bento-qr-box"><img class="bento-qr" src="${BRAND_QR_PATH}" data-fallback="${BRAND_QR_DATA_URL}" onerror="this.onerror=null;this.src=this.dataset.fallback" alt="QR" /></div></div></div></footer>`
+    const qrImg = input.logoDataUrl
+      ? `<img src="${input.logoDataUrl}" alt="@DRUG_EXPLORATION QR" style="height:40px;width:auto;border-radius:4px;border:1px solid #CBD5E1;background:#FFF;padding:1.5px;" />`
+      : `<div style="height:40px;width:40px;border:1.5px solid #4D8B31;border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:6.5px;font-weight:800;color:#4D8B31;text-align:center;line-height:1.1;background:#FFF;">QR<br/>CHANNEL</div>`
+
+    const footerHtml = `
+      <footer style="margin-top:auto;padding-top:1.5mm;">
+        <div style="font-size:8.2px;font-style:italic;color:#64748B;text-align:center;padding-bottom:1.4mm;border-bottom:2.5px solid ${sec2};margin-bottom:1.6mm;">
+          Reference: ${escapeHtml(rawRef)}
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;background:#F3F4F6;padding:1.6mm 2.5mm;border-radius:4px;">
+          <div style="text-align:start;">
+            <div style="font-size:7px;font-weight:800;letter-spacing:.08em;color:#64748B;text-transform:uppercase;">TOPIC</div>
+            <div style="font-size:10.5px;font-weight:800;color:#1E293B;line-height:1.2;">${escapeHtml(cleanPageText(input.subject || unified.title))}</div>
+            <div style="font-size:9px;font-weight:800;color:${sec2};margin-top:.5mm;">${pageNum}</div>
+          </div>
+          <div style="display:flex;align-items:center;gap:2.5mm;">
+            <div style="text-align:end;padding-inline-end:2.5mm;border-inline-end:1.5px solid #94A3B8;">
+              <div style="font-size:11.5px;font-weight:800;color:#A3262A;letter-spacing:.02em;line-height:1.1;">@DRUG_EXPLORATION</div>
+              <div style="font-size:7.5px;font-weight:700;color:#64748B;letter-spacing:.14em;margin-top:.5mm;">TELEGRAM</div>
+            </div>
+            ${qrImg}
+          </div>
+        </div>
+      </footer>`
 
     return `<section class="bento-sheet" dir="${dir}"><header class="bento-header" style="background:${primary};"><div><div class="bento-kicker">${escapeHtml(modeLabel)}</div><h1 style="text-align:center;width:100%;">${escapeHtml(cleanPageText(input.subject || unified.title))}</h1></div><div class="bento-page-pill">Page ${pageNum} / ${effectivePages}</div></header>${openingBlock}<main class="bento-grid">${cardsHtml}</main>${closingSynthesis}${footerHtml}</section>`
   }).join('')
