@@ -417,6 +417,8 @@ export function Workbench() {
   }, [run.doc, run.figures, design, productType, language, ref1, ref2, includeR1, subject, targetPages, theme])
 
   const [visualMode, setVisualMode] = useState<'classic' | 'bento'>('bento')
+  const [manualLogoUrl, setManualLogoUrl] = useState<string>('')
+  const [manualFooterText, setManualFooterText] = useState<string>('@DRUG_EXPLORATION')
   const html = useMemo(() => {
     if (!renderOptions) return null
     const savedRef = typeof window !== 'undefined' ? window.sessionStorage.getItem('bki_r1_ref') : null
@@ -424,7 +426,7 @@ export function Workbench() {
     const enrichedOptions = {
       ...renderOptions,
       ref1Sources: savedRef ? [savedRef.replace(/^(?:Reference:\s*)+/gi, "").replace(/\bT\s*O\s*P\s*I\s*C\b[\s\S]*$/i, "").trim()] : renderOptions.ref1Sources,
-      logoDataUrl: ((renderOptions as { logoDataUrl?: string | null }).logoDataUrl || savedQr) ?? undefined,
+      logoDataUrl: manualLogoUrl || savedQr || undefined, footerBrandText: manualFooterText,
     }
     return visualMode === 'bento' ? renderVisualBentoHtml(enrichedOptions) : renderDocumentHtml(renderOptions)
   }, [renderOptions, visualMode])
