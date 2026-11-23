@@ -226,7 +226,7 @@ export async function stepTwoExpand(params: StepTwoParams): Promise<{ scan: Scan
 
   params.onStatus?.('Composing dense scientific layout via Puter.js AI…')
   let doc: GeneratedDocument
-  const puterDoc = await composeWithPuter(composeInput)
+  const puterDoc = null
   if (puterDoc && puterDoc.sections.length > 0) { doc = puterDoc } else
   try {
     const res = await fetch('/api/compose', {
