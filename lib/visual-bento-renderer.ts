@@ -75,6 +75,7 @@ export function renderVisualBentoHtml(input: BentoRenderInput): string {
       const scheduled = scheduledFigs.get(u.index); const unitEv = deepEvidence.get(u.index); const activeFig = unitEv?.matchedFigure ?? scheduled?.figure; const isPortraitFig = scheduled?.orientation === "portrait";
       const mechSvg = !activeFig ? renderMechanismFlowSvg(u.mechanismSteps, theme) : ''
       const assignedFig = u.figure ?? scheduledFigs.get(u.index)?.figure ?? (figures.length > 0 ? figures[(u.index - 1) % figures.length] : undefined);
+      const assignedFig = u.figure ?? scheduledFigs.get(u.index)?.figure ?? (figures.length > 0 ? figures[(u.index - 1) % figures.length] : undefined);
       const figHtml = assignedFig ? `<figure style="margin:1.5mm 0;padding:1.5mm;background:#FAF8F5;border:1px solid #E2D9CC;border-radius:6px;text-align:center;"><img src="${assignedFig.dataUrl}" alt="${escapeHtml(assignedFig.id)}" style="max-width:100%;max-height:175px;width:auto;height:auto;object-fit:contain;border-radius:4px;display:block;margin:0 auto;" /><figcaption style="font-size:7.5px;color:#64748B;margin-top:1mm;font-weight:700;">${escapeHtml(assignedFig.id)} · Ref ${assignedFig.reference} (p.${assignedFig.page})</figcaption></figure>` : '';
       const warnHtml = u.warning ? `<div class="safety-inline" style="border-inline-start:3px solid ${danger};background:#FEF2F2;color:#7F1D1D;"><strong>CAUTION:</strong> ${escapeHtml(u.warning)}</div>` : ''
       const spanFull = slice.length === 1 || (idx === 0 && slice.length % 2 === 1) ? 'bento-card--wide' : ''
