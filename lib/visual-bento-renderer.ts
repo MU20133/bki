@@ -66,8 +66,8 @@ export function renderVisualBentoHtml(input: BentoRenderInput): string {
 
     const closingSynthesis = isLast ? `<div class="synthesis-grid"><div class="cmp-wrap"><div class="sec-mini-title" style="color:${primary};">COMPARATIVE SUMMARY MATRIX</div><table class="cmp-table"><thead><tr style="background:${primary};color:#FFF;"><th>Group / Unit</th><th>Mechanism &amp; Action</th><th>Key Clinical Caution</th></tr></thead><tbody>${unified.comparisonRows.slice(0, 4).map((r) => `<tr><td><strong>${escapeHtml(r.group)}</strong></td><td>${escapeHtml(r.mechanism)}</td><td>${escapeHtml(r.keyCaution)}</td></tr>`).join('')}</tbody></table></div><div class="recall-wrap"><div class="sec-mini-title" style="color:${sec2};">SELF-TEST &amp; KEY TAKEAWAYS</div><ul class="takeaway-list">${unified.summaryTakeaways.slice(0, 3).map((t) => `<li>${escapeHtml(cleanPageText(t))}</li>`).join('')}</ul><div class="quiz-box">${unified.reviewQuestions.slice(0, 2).map((q, qi) => `<div><strong>Q${qi + 1}:</strong> ${escapeHtml(q.q)} <em>(${escapeHtml(q.a.slice(0, 75))}…)</em></div>`).join('')}</div></div></div>` : ''
 
-    const qrImg = input.logoDataUrl
-      ? `<img src="${input.logoDataUrl}" alt="@DRUG_EXPLORATION QR" style="height:44px;width:44px;object-fit:contain;border-radius:4px;border:1px solid #CBD5E1;background:#FFF;padding:1.5px;" />`
+    const resolvedQr = input.logoDataUrl || (typeof window !== "undefined" ? window.sessionStorage.getItem("bki_r1_qr") ?? undefined : undefined); const qrImg = resolvedQr
+      ? `<img src="${resolvedQr}" alt="@DRUG_EXPLORATION QR" style="height:44px;width:44px;object-fit:contain;border-radius:4px;border:1px solid #CBD5E1;background:#FFF;padding:1.5px;" />`
       : `<div style="height:40px;width:40px;border:1.5px solid #4D8B31;border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:6.5px;font-weight:800;color:#4D8B31;text-align:center;line-height:1.1;background:#FFF;">QR<br/>CHANNEL</div>`
 
     const footerHtml = `

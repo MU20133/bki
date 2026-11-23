@@ -554,17 +554,49 @@ export function extractExactR1Citation(pages: { text: string }[]): string | unde
 export async function extractR1FooterBarcode(file: File): Promise<string | undefined> {
   try {
     const doc = await openPdf(file)
-    const targetPage = doc.numPages >= 2 ? 2 : 1
-    const { canvas } = await renderPage(doc, targetPage, 2.2, false)
-    const W = canvas.width
-    const H = canvas.height
-    const crop = cropCanvas(canvas, {
-      x: Math.floor(W * 0.78),
-      y: Math.floor(H * 0.89),
-      w: Math.floor(W * 0.19),
-      h: Math.floor(H * 0.10),
-    })
-    return crop.toDataURL('image/png')
+    const maxCheck = Math.min(3, doc.numPages)
+    for (let p = 1; p <= maxCheck; p++) {
+      const { canvas } = await renderPage(doc, p, 2.2, false)
+      const W = canvas.width
+      const H = canvas.height
+      // Scan bottom-right footer zone (x: 70%..98%, y: 85%..99%)
+      const rx = Math.floor(W * 0.70)
+      const ry = Math.floor(H * 0.85)
+      const rw = Math.floor(W * 0.28)
+      const rh = Math.floor(H * 0.14)
+      const crop = cropCanvas(canvas, { x: rx, y: ry, w: rw, h: rh })
+      const ctx = crop.getContext('2d')
+      if (!ctx) continue
+      const img = ctx.getImageData(0, 0, crop.width, crop.height).data
+
+      // Find tight bounding box of green/dark QR pixels inside footer zone
+      let minX = crop.width, minY = crop.height, maxX = 0, maxY = 0, inkPixels = 0
+      for (let y = 0; y < crop.height; y++) {
+        for (let x = 0; x < crop.width; x++) {
+          const idx = (y * crop.width + x) * 4
+          const r = img[idx], g = img[idx + 1], b = img[idx + 2], a = img[idx + 3]
+          if (a > 128 && (r < 235 || g < 235 || b < 235)) {
+            inkPixels++
+            if (x < minX) minX = x
+            if (y < minY) minY = y
+            if (x > maxX) maxX = x
+            if (y > maxY) maxY = y
+          }
+        }
+      }
+
+      if (inkPixels > 120 && maxX > minX + 20 && maxY > minY + 20) {
+        const pad = 4
+        const tight = cropCanvas(crop, {
+          x: Math.max(0, minX - pad),
+          y: Math.max(0, minY - pad),
+          w: Math.min(crop.width - Math.max(0, minX - pad), maxX - minX + pad * 2),
+          h: Math.min(crop.height - Math.max(0, minY - pad), maxY - minY + pad * 2),
+        })
+        return tight.toDataURL('image/png')
+      }
+    }
+    return undefined
   } catch {
     return undefined
   }
