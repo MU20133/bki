@@ -135,7 +135,7 @@ async function callGeminiCloud(messages: OllamaMessage[], timeoutMs: number, num
       throw new OllamaError(`Gemini API error (${res.status}): ${errBody.slice(0, 200)}`, res.status)
     }
     const data = await res.json()
-    const text = data?.candidates?.?.content?.parts?.?.text
+    const text = data?.candidates?.[0]?.content?.parts?.[0]?.text
     if (!text) throw new OllamaError('Empty response from Gemini API', 502)
     return text
   } finally {
