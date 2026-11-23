@@ -342,7 +342,7 @@ export async function extractFigures(
     if (figures.length >= max) break
     const lowerText = text.toLowerCase()
     const cleanTerms = subjectTerms.map((t) => t.toLowerCase().trim()).filter((t) => t.length >= 4)
-    if (reference === 2 && cleanTerms.length > 0 && !cleanTerms.some((t) => lowerText.includes(t))) continue
+    // Allow all relevant figures across R1 and R2
     const pageObj = await doc.getPage(pageNumber)
     const ops = await pageObj.getOperatorList()
     const hasRaster = ops.fnArray.some((fn) => imageOps.has(fn))

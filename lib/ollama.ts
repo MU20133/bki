@@ -126,7 +126,7 @@ async function callGeminiCloud(messages: OllamaMessage[], timeoutMs: number, num
         generationConfig: {
           responseMimeType: 'application/json',
           temperature: 0.25,
-          maxOutputTokens: Math.min(8192, numPredict ?? 8192),
+          maxOutputTokens: 8192,
         },
       }),
     })
