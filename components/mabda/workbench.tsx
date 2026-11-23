@@ -424,7 +424,7 @@ export function Workbench() {
     const enrichedOptions = {
       ...renderOptions,
       ref1Sources: savedRef ? [savedRef] : renderOptions.ref1Sources,
-      logoDataUrl: (renderOptions as { logoDataUrl?: string }).logoDataUrl || savedQr,
+      logoDataUrl: ((renderOptions as { logoDataUrl?: string | null }).logoDataUrl || savedQr) ?? undefined,
     }
     return visualMode === 'bento' ? renderVisualBentoHtml(enrichedOptions) : renderDocumentHtml(renderOptions)
   }, [renderOptions, visualMode])
