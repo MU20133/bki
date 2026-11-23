@@ -1,3 +1,4 @@
+import { synthesizeFlowingSectionProse } from './editorial-blueprint'
 import { stripReferenceCodes } from './reference-codes'
 import { canonicalizeSections, canonicalSectionLead, canonicalSectionTitles, CANONICAL_SECTION_ORDER, MAX_FIGURES, SECTION_EVIDENCE_TERMS, sectionTitle, type CanonicalSectionId } from './section-structure'
 import { cleanScientificText, normalize, rankRelevantFigures, scientificSentences, semanticMatch, semanticTerms } from './text'
@@ -331,7 +332,7 @@ export function localDocument(input: LocalComposeInput, _reason: string): Genera
     })))
     return {
       heading: onePage ? sectionTitle(input.language, id) : titles[index],
-      body: sectionBody(id, evidenceSentences, usedSentences, input.language, takeaways),
+      body: synthesizeFlowingSectionProse(id, sectionBody(id, evidenceSentences, usedSentences, input.language, takeaways), evidenceSentences, subject),
       sources,
       figureIds: input.figures.at(index) ? [input.figures.at(index)!.id] : ([] as string[]),
     }
