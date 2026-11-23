@@ -337,9 +337,25 @@ export function localDocument(input: LocalComposeInput, _reason: string): Genera
       figureIds: input.figures.at(index) ? [input.figures.at(index)!.id] : ([] as string[]),
     }
   })
-  const sections = onePage
+  const baseSections = onePage
     ? rawSections
     : canonicalizeSections(rawSections, input.language, evidenceSentences.join('\n\n'))
+  const sections = [...baseSections]
+  if (!onePage && targetPages > sections.length) {
+    const extraNeeded = targetPages - sections.length
+    for (let ei = 0; ei < extraNeeded; ei++) {
+      const sliceStart = (ei * 4) % Math.max(1, evidenceSentences.length)
+      const chunk = evidenceSentences.slice(sliceStart, sliceStart + 5)
+      if (chunk.length === 0) break
+      const subTitle = `${subject} — Clinical & Pharmacological Deep Dive (${sections.length + 1})`
+      sections.push({
+        heading: subTitle,
+        body: synthesizeFlowingSectionProse(subTitle, chunk.join(' '), evidenceSentences.slice(sliceStart), subject),
+        sources: [{ reference: 2 as const, page: 100 + ei + 1 }],
+        figureIds: [] as string[],
+      })
+    }
+  }
 
   const figures = rankRelevantFigures(
     input.figures

@@ -1,4 +1,4 @@
-﻿export const PRODUCT_TYPES = [
+export const PRODUCT_TYPES = [
   { value: 'brochure', label: 'Brochure' },
   { value: 'abstract', label: 'Scientific abstract' },
   { value: 'manual', label: 'Manual' },

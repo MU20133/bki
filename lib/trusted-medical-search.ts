@@ -9,7 +9,7 @@ export async function fetchTrustedMedicalEvidence(
   if (neededParagraphs <= 0) return []
   const cleanRef = cleanPageText(r1FooterReference).replace(/^Reference:\s*/i, '').slice(0, 90)
   const query = encodeURIComponent(`(${subject}) AND (pharmacology OR mechanism OR clinical OR therapy)`)
-  const url = `https://ebi.ac.uk{query}&resultType=core&pageSize=${Math.min(25, Math.max(8, neededParagraphs))}&format=json`
+  const url = `https://ebi.ac.uk{query}&resultType=core&pageSize=${Math.min(60, Math.max(8, neededParagraphs))}&format=json`
 
   try {
     const res = await fetch(url)
