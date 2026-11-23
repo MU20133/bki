@@ -429,7 +429,7 @@ export function Workbench() {
       logoDataUrl: manualLogoUrl || savedQr || undefined, footerBrandText: manualFooterText,
     }
     return visualMode === 'bento' ? renderVisualBentoHtml(enrichedOptions) : renderDocumentHtml(renderOptions)
-  }, [renderOptions, visualMode])
+  }, [renderOptions, visualMode, manualLogoUrl, manualFooterText])
 
   const [audit, setAudit] = useState<RenderAudit | null>(null)
   useEffect(() => {
