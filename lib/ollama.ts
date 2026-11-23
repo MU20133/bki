@@ -130,6 +130,24 @@ async function callGeminiCloud(messages: OllamaMessage[], timeoutMs: number, num
         },
       }),
     })
+    if (res.status === 503 && model !== 'gemini-2.5-pro') {
+      const retryUrl = `https://${gHost}/v1beta/models/gemini-2.5-pro:generateContent?key=${apiKey}`;
+      const res2 = await fetch(retryUrl, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        signal: controller.signal,
+        body: JSON.stringify({
+          ...(systemText ? { systemInstruction: { parts: [{ text: systemText }] } } : {}),
+          contents: [{ role: 'user', parts: [{ text: userText }] }],
+          generationConfig: { responseMimeType: 'application/json', temperature: 0.25, maxOutputTokens: 8192 },
+        }),
+      });
+      if (res2.ok) {
+        const d2 = await res2.json();
+        const t2 = d2?.candidates?.?.content?.parts?.?.text;
+        if (t2) return t2;
+      }
+    }
     if (!res.ok) {
       const errBody = await res.text().catch(() => '')
       throw new OllamaError(`Gemini API error (${res.status}): ${errBody.slice(0, 200)}`, res.status)
