@@ -1,5 +1,4 @@
 import { synthesizeFlowingSectionProse } from './editorial-blueprint'
-import { synthesizeFlowingSectionProse } from './editorial-blueprint'
 import { stripReferenceCodes } from './reference-codes'
 import { canonicalizeSections, canonicalSectionLead, canonicalSectionTitles, CANONICAL_SECTION_ORDER, MAX_FIGURES, SECTION_EVIDENCE_TERMS, sectionTitle, type CanonicalSectionId } from './section-structure'
 import { cleanScientificText, normalize, rankRelevantFigures, scientificSentences, semanticMatch, semanticTerms } from './text'
@@ -21,7 +20,7 @@ export type LocalComposeInput = {
   subject: string
   productType: string
   language: string
-  (input.pageCount ?? input.targetPages ?? 1)?: number
+  targetPages?: number
   mainTopic: string
   subIdeas: string[]
   sectionTitles?: string[]
@@ -278,7 +277,7 @@ function sectionBody(id: CanonicalSectionId, sentences: string[], used: Set<numb
 
 export function localDocument(input: LocalComposeInput, _reason: string): GeneratedDocument {
   const l = labels(input.language)
-  const tp = clampPageCount(input.(input.pageCount ?? input.targetPages ?? 1))
+  const tp = clampPageCount(input.targetPages)
   const skipR1 = input.includeR1 === false
   const subject = cleanScientificText(input.subject || input.mainTopic)
   const mainTopic = cleanScientificText(input.mainTopic || input.subject)
@@ -342,8 +341,7 @@ export function localDocument(input: LocalComposeInput, _reason: string): Genera
     ? rawSections
     : canonicalizeSections(rawSections, input.language, evidenceSentences.join('\n\n'))
   const sections = [...baseSections]
-  if (!onePage && (input.pageCount ?? input.targetPages ?? 1) > sections.length) {
-    const extraNeeded = (input.pageCount ?? input.targetPages ?? 1) - sections.length
+  if (!onePage && tp > sections.length) { const extraNeeded = tp - sections.length
     for (let ei = 0; ei < extraNeeded; ei++) {
       const sliceStart = (ei * 4) % Math.max(1, evidenceSentences.length)
       const chunk = evidenceSentences.slice(sliceStart, sliceStart + 5)
