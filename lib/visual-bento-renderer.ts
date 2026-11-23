@@ -32,9 +32,7 @@ export type BentoRenderInput = {
 }
 
 function isValidImageDataUrl(url: unknown): url is string {
-  if (typeof url !== 'string') return false;
-  const trimmed = url.trim();
-  return (/^data:image\//i.test(trimmed) || /^blob:/i.test(trimmed)) && trimmed.length > 30;
+  return typeof url === 'string' && url.startsWith('data:image/') && url.length > 50;
 }
 
 export function renderVisualBentoHtml(input: BentoRenderInput): string {
@@ -60,6 +58,16 @@ export function renderVisualBentoHtml(input: BentoRenderInput): string {
   const refText = `Reference: ${rawRef}`
   const drugFlows = extractStructuredDrugFlow(doc.sections.map((s) => s.body).join(' '))
   const drugFlowHtml = drugFlows.length === 0 ? '' : `<div style="background:#FAF9F7;border:1px solid #E2D9CC;border-radius:8px;padding:2mm 2.5mm;margin:1mm 0;"><div style="font-size:8.5px;font-weight:800;letter-spacing:.08em;color:${primary};margin-bottom:1.4mm;">STRUCTURED DRUG MONOGRAPH CARDS · CLASS &rarr; AGENTS &rarr; M.O.A. &rarr; DOSING &rarr; CAUTIONS</div><div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.8mm;">${drugFlows.slice(0, 6).map((df) => `<div style="background:#FFFFFF;border:1px solid #E5DFD5;border-inline-start:3.5px solid ${primary};border-radius:5px;padding:1.5mm 2mm;font-size:8.2px;line-height:1.3;"><div style="font-weight:800;color:${primary};font-size:9.2px;">${escapeHtml(df.className)}</div><div><strong>Agents:</strong> <span style="color:#218C91;font-weight:700;">${escapeHtml(df.agents)}</span></div><div><strong>M.O.A.:</strong> ${escapeHtml(df.moa)}</div><div><strong>Dosing:</strong> ${escapeHtml(df.dosing)}</div><div style="color:#991B1B;"><strong>Cautions:</strong> ${escapeHtml(df.cautions)}</div></div>`).join('')}</div></div>`
+  
+  const figureById = new Map(figures.filter((f) => f && isValidImageDataUrl(f.dataUrl)).map((f) => [f.id, f]));
+  const sectionFigByIndex = new Map<number, Figure>();
+  doc.sections.forEach((sec, sIdx) => {
+    const firstId = sec.figureIds?.at(0);
+    if (firstId && figureById.has(firstId)) {
+      sectionFigByIndex.set(sIdx + 1, figureById.get(firstId)!);
+    }
+  });
+
   const scheduledFigs = matchFiguresToUnits(unified.units, figures);
   if (scheduledFigs.size === 0 && figures.length > 0) {
     unified.units.forEach((u, idx) => {
@@ -83,9 +91,7 @@ export function renderVisualBentoHtml(input: BentoRenderInput): string {
 
       const warnHtml = u.warning ? `<div class="safety-inline" style="border-inline-start:3px solid ${danger};background:#FEF2F2;color:#7F1D1D;"><strong>CAUTION:</strong> ${escapeHtml(u.warning)}</div>` : ''
       const spanFull = slice.length === 1 || (idx === 0 && slice.length % 2 === 1) ? 'bento-card--wide' : ''
-      const validFigs = figures.filter((f) => f && isValidImageDataUrl(f.dataUrl));
-      const directFig = [u.figure, scheduledFigs.get(u.index)?.figure].find((f): f is Figure => Boolean(f && isValidImageDataUrl(f.dataUrl)));
-      const cardFig = directFig ?? (validFigs.length > 0 ? validFigs.at((pageIdx * 2 + idx) % validFigs.length) : undefined);
+      const cardFig = sectionFigByIndex.get(u.index) ?? u.figure ?? scheduledFigs.get(u.index)?.figure;
       const renderedFigBox = cardFig ? `<figure style="margin:1.5mm 0;padding:1.5mm;background:#FAF8F5;border:1px solid #E2D9CC;border-radius:6px;text-align:center;"><img src="${cardFig.dataUrl}" alt="${escapeHtml(cardFig.id)}" decoding="sync" loading="eager" style="max-width:100%;max-height:145px;width:auto;height:auto;object-fit:contain;border-radius:4px;display:block;margin:0 auto;" /><figcaption style="font-size:7.5px;color:#64748B;margin-top:1mm;font-weight:700;">${escapeHtml(cardFig.id)} · Ref ${cardFig.reference} (p.${cardFig.page})</figcaption></figure>` : '';
       return `<article class="bento-card ${spanFull}" style="border-top: 3px solid ${accent};"><div class="bento-card-head"><span class="bento-badge" style="background:${accent};">${String(u.index).padStart(2, '0')}</span><h3>${escapeHtml(u.heading)}</h3>${u.citation ? `<span class="cite-chip">${escapeHtml(u.citation)}</span>` : ''}</div><div class="core-idea-line" style="color:${primary};">${escapeHtml(u.coreIdea)}</div><div class="bento-card-body" style="display:flex;flex-direction:column;gap:1.5mm;">${renderedFigBox}<div class="bento-text">${(cardFig ? u.details.slice(0, 2) : u.details.slice(0, 5)).map((d) => `<p style="margin:0 0 1mm 0;">${escapeHtml(d)}</p>`).join('')}</div>${warnHtml}</div></article>`
     }).join('')
