@@ -109,7 +109,7 @@ function formatIssues(error: z.ZodError) {
 async function callGeminiCloud(messages: OllamaMessage[], timeoutMs: number, numPredict?: number): Promise<string> {
   const apiKey = process.env.GEMINI_API_KEY?.trim()
   if (!apiKey || apiKey.includes('PUT_YOUR') || apiKey.length < 25) throw new Error('NO_VALID_GEMINI_KEY')
-  const model = process.env.GEMINI_MODEL?.trim() || 'gemini-2.5-flash'
+  const model = process.env.GEMINI_MODEL?.trim() || 'gemini-flash-latest'
   const systemText = messages.filter((m) => m.role === 'system').map((m) => m.content).join('\n\n')
   const userText = messages.filter((m) => m.role !== 'system').map((m) => m.content).join('\n\n')
 
