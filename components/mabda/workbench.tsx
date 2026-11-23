@@ -423,7 +423,7 @@ export function Workbench() {
     const savedQr = typeof window !== 'undefined' ? window.sessionStorage.getItem('bki_r1_qr') : null
     const enrichedOptions = {
       ...renderOptions,
-      ref1Sources: savedRef ? [savedRef] : renderOptions.ref1Sources,
+      ref1Sources: savedRef ? [savedRef.replace(/^(?:Reference:\s*)+/gi, "").replace(/\bT\s*O\s*P\s*I\s*C\b[\s\S]*$/i, "").trim()] : renderOptions.ref1Sources,
       logoDataUrl: ((renderOptions as { logoDataUrl?: string | null }).logoDataUrl || savedQr) ?? undefined,
     }
     return visualMode === 'bento' ? renderVisualBentoHtml(enrichedOptions) : renderDocumentHtml(renderOptions)
