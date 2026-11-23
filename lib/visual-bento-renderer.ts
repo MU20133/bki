@@ -14,6 +14,7 @@ function escapeHtml(s: string) {
 }
 
 export type BentoRenderInput = {
+  logoDataUrl?: string
   doc: GeneratedDocument
   design: DesignSpec
   figures: Figure[]
