@@ -34,7 +34,7 @@ export type BentoRenderInput = {
 function isValidImageDataUrl(url: unknown): url is string {
   if (typeof url !== 'string') return false;
   const trimmed = url.trim();
-  return trimmed.startsWith('data:image/') && trimmed.includes(';base64,') && trimmed.length > 120;
+  return (/^data:image\//i.test(trimmed) || /^blob:/i.test(trimmed)) && trimmed.length > 30;
 }
 
 export function renderVisualBentoHtml(input: BentoRenderInput): string {
