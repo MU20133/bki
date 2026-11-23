@@ -1,7 +1,7 @@
 import { fetchTrustedMedicalEvidence } from './trusted-medical-search'
 import { composeWithPuter } from './puter-ai'
 import { localDocument, localOcr, localVerification } from './local-fallback'
-import { extractFigures, renderPageJpeg } from './pdf-client'
+import { extractFigures, extractR1FooterBarcode, renderPageJpeg } from './pdf-client'
 import { extractReferenceSources } from './reference-sources'
 
 import { cleanPageText, rankRelevantFigures, semanticTerms, tokenize } from './text'

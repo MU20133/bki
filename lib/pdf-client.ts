@@ -529,3 +529,21 @@ async function findLogo(
   out.getContext('2d')!.drawImage(src, fx0 * sw, fy0 * sh, w, hh, 0, 0, w, hh)
   return out.toDataURL('image/png')
 }
+
+export async function extractR1FooterBarcode(file: File): Promise<string | undefined> {
+  try {
+    const doc = await openPdf(file)
+    const { canvas } = await renderPage(doc, 1, 2.0, false)
+    const W = canvas.width
+    const H = canvas.height
+    // Barcode sits in bottom-right footer corner of R1 (x: 74%..96%, y: 88%..98%)
+    const rx = Math.floor(W * 0.74)
+    const ry = Math.floor(H * 0.88)
+    const rw = Math.floor(W * 0.22)
+    const rh = Math.floor(H * 0.10)
+    const crop = cropCanvas(canvas, { x: rx, y: ry, w: rw, h: rh })
+    return crop.toDataURL('image/png')
+  } catch {
+    return undefined
+  }
+}
