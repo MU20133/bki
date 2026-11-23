@@ -1,6 +1,5 @@
 'use client'
 
-import { extractR1FooterBarcode, extractExactR1Citation } from '@/lib/pdf-client'
 
 import { Disc3, Download, FileDown, LoaderCircle, Palette, Play, Presentation } from 'lucide-react'
 import { useEffect, useMemo, useRef, useState } from 'react'
