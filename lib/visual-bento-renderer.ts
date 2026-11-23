@@ -74,7 +74,20 @@ export function renderVisualBentoHtml(input: BentoRenderInput): string {
       const f = figures[idx % figures.length];
       if (f) { u.figure = f; scheduledFigs.set(u.index, { figure: f, orientation: f.width >= f.height ? "landscape" : "portrait", maxHeightPx: 195 }); }
     });
-  } const deepEvidence = buildDeepEvidenceAndInfographics(doc, figures, theme, input.subject); const effectivePages = Math.max(1, pagesCount); const unitsPerPage = Math.max(1, Math.ceil(unified.units.length / effectivePages))
+  } const deepEvidence = buildDeepEvidenceAndInfographics(doc, figures, theme, input.subject); 
+  const effectivePages = Math.max(1, pagesCount);
+  const minRequiredUnits = effectivePages * 2;
+  while (unified.units.length > 0 && unified.units.length < minRequiredUnits) {
+    const srcUnit = unified.units.at(unified.units.length % Math.max(1, doc.sections.length))!;
+    const nextIdx = unified.units.length + 1;
+    unified.units.push({
+      ...srcUnit,
+      index: nextIdx,
+      heading: `${srcUnit.heading} (Part ${Math.ceil(nextIdx / Math.max(1, doc.sections.length))})`,
+    });
+  }
+  const unitsPerPage = Math.max(2, Math.ceil(unified.units.length / effectivePages));
+
   const pagesHtml = Array.from({ length: effectivePages }, (_, pageIdx) => {
     const pageNum = pageIdx + 1
     const isFirst = pageIdx === 0
@@ -91,7 +104,8 @@ export function renderVisualBentoHtml(input: BentoRenderInput): string {
 
       const warnHtml = u.warning ? `<div class="safety-inline" style="border-inline-start:3px solid ${danger};background:#FEF2F2;color:#7F1D1D;"><strong>CAUTION:</strong> ${escapeHtml(u.warning)}</div>` : ''
       const spanFull = slice.length === 1 || (idx === 0 && slice.length % 2 === 1) ? 'bento-card--wide' : ''
-      const cardFig = sectionFigByIndex.get(u.index) ?? u.figure ?? scheduledFigs.get(u.index)?.figure ?? figures.at((pageIdx * 2 + idx) % Math.max(1, figures.length));
+      const uniquePool = Array.from(figureById.values());
+      const cardFig = idx === 0 && uniquePool.length > 0 ? uniquePool.at(pageIdx % uniquePool.length) : undefined;
       const renderedFigBox = cardFig ? `<figure style="margin:1.5mm 0;padding:1.5mm;background:#FAF8F5;border:1px solid #E2D9CC;border-radius:6px;text-align:center;"><img src="${cardFig.dataUrl}" alt="${escapeHtml(cardFig.id)}" decoding="sync" loading="eager" style="max-width:100%;max-height:145px;width:auto;height:auto;object-fit:contain;border-radius:4px;display:block;margin:0 auto;" /><figcaption style="font-size:7.5px;color:#64748B;margin-top:1mm;font-weight:700;">${escapeHtml(cardFig.id)} · Ref ${cardFig.reference} (p.${cardFig.page})</figcaption></figure>` : '';
       return `<article class="bento-card ${spanFull}" style="border-top: 3px solid ${accent};"><div class="bento-card-head"><span class="bento-badge" style="background:${accent};">${String(u.index).padStart(2, '0')}</span><h3>${escapeHtml(u.heading)}</h3>${u.citation ? `<span class="cite-chip">${escapeHtml(u.citation)}</span>` : ''}</div><div class="core-idea-line" style="color:${primary};">${escapeHtml(u.coreIdea)}</div><div class="bento-card-body" style="display:flex;flex-direction:column;gap:1.5mm;">${renderedFigBox}<div class="bento-text">${(cardFig ? u.details.slice(0, 2) : u.details.slice(0, 5)).map((d) => `<p style="margin:0 0 1mm 0;">${escapeHtml(d)}</p>`).join('')}</div>${warnHtml}</div></article>`
     }).join('')
