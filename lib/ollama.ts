@@ -144,7 +144,7 @@ async function callGeminiCloud(messages: OllamaMessage[], timeoutMs: number, num
       });
       if (res2.ok) {
         const d2 = await res2.json();
-        const t2 = d2?.candidates?.?.content?.parts?.?.text;
+        const t2 = d2?.candidates?.at(0)?.content?.parts?.at(0)?.text;
         if (t2) return t2;
       }
     }
