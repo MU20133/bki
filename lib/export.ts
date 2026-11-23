@@ -178,21 +178,25 @@ async function captureSheets(html: string, pageCount: number, background: string
     const win = frame.contentWindow
     if (!frameDoc?.body || !win) throw new Error('Could not prepare the print layout.')
 
-    await Promise.all([
-      ...Array.from(frameDoc.images).map((img) =>
-        img.complete
-          ? Promise.resolve()
-          : new Promise<void>((resolve) => {
-              img.onload = () => resolve()
-              img.onerror = () => resolve()
-            }),
-      ),
-      win.document.fonts.ready,
-    ])
+    const waitForImages = Promise.allSettled(
+      Array.from(frameDoc.images).map(async (img) => {
+        if (!img.complete) {
+          await new Promise<void>((resolve) => {
+            const timer = setTimeout(resolve, 4000)
+            img.onload = () => { clearTimeout(timer); resolve() }
+            img.onerror = () => { clearTimeout(timer); resolve() }
+          })
+        }
+        if (img.naturalWidth > 0 && typeof img.decode === 'function') {
+          try { await img.decode() } catch {}
+        }
+      }),
+    )
+    await Promise.all([waitForImages, win.document.fonts.ready])
 
     await new Promise<void>((resolve) => win.requestAnimationFrame(() => win.requestAnimationFrame(() => resolve())))
 
-    const sheets = Array.from(frameDoc.querySelectorAll<HTMLElement>('.page'))
+    const sheets = Array.from(frameDoc.querySelectorAll<HTMLElement>('.page, .bento-sheet'))
     if (sheets.length !== pageCount) throw new Error(`Expected ${pageCount} fixed A4 sheets, found ${sheets.length}.`)
 
     const images: string[] = []
