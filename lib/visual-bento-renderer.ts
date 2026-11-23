@@ -76,7 +76,7 @@ export function renderVisualBentoHtml(input: BentoRenderInput): string {
     });
   } const deepEvidence = buildDeepEvidenceAndInfographics(doc, figures, theme, input.subject); 
   const effectivePages = Math.max(1, pagesCount);
-  const minRequiredUnits = effectivePages * 2;
+  const minRequiredUnits = effectivePages * 4;
   while (unified.units.length > 0 && unified.units.length < minRequiredUnits) {
     const srcUnit = unified.units.at(unified.units.length % Math.max(1, doc.sections.length))!;
     const nextIdx = unified.units.length + 1;
@@ -86,7 +86,7 @@ export function renderVisualBentoHtml(input: BentoRenderInput): string {
       heading: `${srcUnit.heading} (Part ${Math.ceil(nextIdx / Math.max(1, doc.sections.length))})`,
     });
   }
-  const unitsPerPage = Math.max(2, Math.ceil(unified.units.length / effectivePages));
+  const unitsPerPage = Math.max(4, Math.ceil(unified.units.length / effectivePages));
 
   const pagesHtml = Array.from({ length: effectivePages }, (_, pageIdx) => {
     const pageNum = pageIdx + 1
@@ -104,10 +104,13 @@ export function renderVisualBentoHtml(input: BentoRenderInput): string {
 
       const warnHtml = u.warning ? `<div class="safety-inline" style="border-inline-start:3px solid ${danger};background:#FEF2F2;color:#7F1D1D;"><strong>CAUTION:</strong> ${escapeHtml(u.warning)}</div>` : ''
       const spanFull = slice.length === 1 || (idx === 0 && slice.length % 2 === 1) ? 'bento-card--wide' : ''
-      const uniquePool = Array.from(figureById.values());
-      const cardFig = idx === 0 && uniquePool.length > 0 ? uniquePool.at(pageIdx % uniquePool.length) : undefined;
-      const renderedFigBox = cardFig ? `<figure style="margin:1.5mm 0;padding:1.5mm;background:#FAF8F5;border:1px solid #E2D9CC;border-radius:6px;text-align:center;"><img src="${cardFig.dataUrl}" alt="${escapeHtml(cardFig.id)}" decoding="sync" loading="eager" style="max-width:100%;max-height:145px;width:auto;height:auto;object-fit:contain;border-radius:4px;display:block;margin:0 auto;" /><figcaption style="font-size:7.5px;color:#64748B;margin-top:1mm;font-weight:700;">${escapeHtml(cardFig.id)} · Ref ${cardFig.reference} (p.${cardFig.page})</figcaption></figure>` : '';
-      return `<article class="bento-card ${spanFull}" style="border-top: 3px solid ${accent};"><div class="bento-card-head"><span class="bento-badge" style="background:${accent};">${String(u.index).padStart(2, '0')}</span><h3>${escapeHtml(u.heading)}</h3>${u.citation ? `<span class="cite-chip">${escapeHtml(u.citation)}</span>` : ''}</div><div class="core-idea-line" style="color:${primary};">${escapeHtml(u.coreIdea)}</div><div class="bento-card-body" style="display:flex;flex-direction:column;gap:1.5mm;">${renderedFigBox}<div class="bento-text">${(cardFig ? u.details.slice(0, 2) : u.details.slice(0, 5)).map((d) => `<p style="margin:0 0 1mm 0;">${escapeHtml(d)}</p>`).join('')}</div>${warnHtml}</div></article>`
+      const allValid = Array.from(figureById.values());
+      const r2Figs = allValid.filter((f) => f.reference === 2);
+      const r1Figs = allValid.filter((f) => f.reference !== 2);
+      const uniquePool = r2Figs.length > 0 ? r2Figs.concat(r1Figs) : allValid;
+      const cardFig = idx < 2 && uniquePool.length > 0 ? uniquePool.at((pageIdx * 2 + idx) % uniquePool.length) : undefined;
+      const renderedFigBox = cardFig ? `<figure style="margin:1.5mm 0;padding:1.5mm;background:#FAF8F5;border:1px solid #E2D9CC;border-radius:6px;text-align:center;"><img src="${cardFig.dataUrl}" alt="${escapeHtml(cardFig.id)}" decoding="sync" loading="eager" style="max-width:100%;max-height:175px;width:auto;height:auto;object-fit:contain;border-radius:4px;display:block;margin:0 auto;" /><figcaption style="font-size:7.5px;color:#64748B;margin-top:1mm;font-weight:700;">${escapeHtml(cardFig.id)} · Ref ${cardFig.reference} (p.${cardFig.page})</figcaption></figure>` : '';
+      return `<article class="bento-card ${spanFull}" style="border-top: 3px solid ${accent};"><div class="bento-card-head"><span class="bento-badge" style="background:${accent};">${String(u.index).padStart(2, '0')}</span><h3>${escapeHtml(u.heading)}</h3>${u.citation ? `<span class="cite-chip">${escapeHtml(u.citation)}</span>` : ''}</div><div class="core-idea-line" style="color:${primary};">${escapeHtml(u.coreIdea)}</div><div class="bento-card-body" style="display:flex;flex-direction:column;gap:1.5mm;">${renderedFigBox}<div class="bento-text">${(cardFig ? u.details.slice(0, 3) : u.details.slice(0, 6)).map((d) => `<p style="margin:0 0 1.2mm 0;">${escapeHtml(d)}</p>`).join('')}${u.mechanismSteps.length > 0 ? `<div style="background:#F8FAFC;border-inline-start:2.5px solid ${accent};padding:1mm 1.5mm;font-size:8.8px;color:#334155;"><strong>Pathway:</strong> ${escapeHtml(u.mechanismSteps.slice(0, 3).join(" → "))}</div>` : ""}</div>${warnHtml}</div></article>`
     }).join('')
 
     const closingSynthesis = isLast ? `<div class="synthesis-grid"><div class="cmp-wrap"><div class="sec-mini-title" style="color:${primary};">COMPARATIVE SUMMARY MATRIX</div><table class="cmp-table"><thead><tr style="background:${primary};color:#FFF;"><th>Group / Unit</th><th>Mechanism &amp; Action</th><th>Key Clinical Caution</th></tr></thead><tbody>${unified.comparisonRows.slice(0, 4).map((r) => `<tr><td><strong>${escapeHtml(r.group)}</strong></td><td>${escapeHtml(r.mechanism)}</td><td>${escapeHtml(r.keyCaution)}</td></tr>`).join('')}</tbody></table></div><div class="recall-wrap"><div class="sec-mini-title" style="color:${sec2};">SELF-TEST &amp; KEY TAKEAWAYS</div><ul class="takeaway-list">${unified.summaryTakeaways.slice(0, 3).map((t) => `<li>${escapeHtml(cleanPageText(t))}</li>`).join('')}</ul><div class="quiz-box">${unified.reviewQuestions.slice(0, 2).map((q, qi) => `<div><strong>Q${qi + 1}:</strong> ${escapeHtml(q.q)} <em>(${escapeHtml(q.a.slice(0, 75))}…)</em></div>`).join('')}</div></div></div>` : ''
