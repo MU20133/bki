@@ -1,3 +1,4 @@
+import { fetchTrustedMedicalEvidence } from './trusted-medical-search'
 import { composeWithPuter } from './puter-ai'
 import { localDocument, localOcr, localVerification } from './local-fallback'
 import { extractFigures, renderPageJpeg } from './pdf-client'
