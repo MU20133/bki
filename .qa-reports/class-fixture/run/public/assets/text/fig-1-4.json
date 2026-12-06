@@ -1,0 +1,51 @@
+{
+  "figureId": "fig-1-4",
+  "items": [
+    {
+      "bbox": [
+        95.0,
+        714.47,
+        109.78,
+        724.09
+      ],
+      "font": "Helvetica",
+      "origin": [
+        95.0,
+        722.0
+      ],
+      "size": 7.0,
+      "text": "Start"
+    },
+    {
+      "bbox": [
+        305.0,
+        722.47,
+        317.06,
+        732.09
+      ],
+      "font": "Helvetica",
+      "origin": [
+        305.0,
+        730.0
+      ],
+      "size": 7.0,
+      "text": "Yes"
+    },
+    {
+      "bbox": [
+        305.0,
+        752.47,
+        313.95,
+        762.09
+      ],
+      "font": "Helvetica",
+      "origin": [
+        305.0,
+        760.0
+      ],
+      "size": 7.0,
+      "text": "No"
+    }
+  ],
+  "sourcePage": 1
+}

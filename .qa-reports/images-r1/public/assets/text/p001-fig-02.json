@@ -1,0 +1,171 @@
+{
+  "figureId": "p001-fig-02",
+  "items": [
+    {
+      "bbox": [
+        316.01,
+        95.71,
+        438.57,
+        109.95
+      ],
+      "font": "LiberationSans-Bold",
+      "origin": [
+        316.01,
+        107.25
+      ],
+      "size": 12.75,
+      "text": "Antiplatelet Therapy"
+    },
+    {
+      "bbox": [
+        316.01,
+        113.14,
+        414.64,
+        120.68
+      ],
+      "font": "LiberationSans-Bold",
+      "origin": [
+        316.01,
+        119.25
+      ],
+      "size": 6.75,
+      "text": "P R E V E N T T H R O M B O S I S"
+    },
+    {
+      "bbox": [
+        316.01,
+        128.55,
+        350.76,
+        136.51
+      ],
+      "font": "LiberationSans-Bold",
+      "origin": [
+        316.01,
+        135.0
+      ],
+      "size": 7.12,
+      "text": "ASPIRIN"
+    },
+    {
+      "bbox": [
+        324.26,
+        144.51,
+        393.01,
+        154.99
+      ],
+      "font": "LiberationSans-Bold",
+      "origin": [
+        324.26,
+        153.0
+      ],
+      "size": 9.38,
+      "text": "COX-1 Inhibitor"
+    },
+    {
+      "bbox": [
+        324.26,
+        158.01,
+        443.14,
+        166.64
+      ],
+      "font": "LiberationSans",
+      "origin": [
+        324.26,
+        165.0
+      ],
+      "size": 7.73,
+      "text": "Irreversibly blocks thromboxane A₂"
+    },
+    {
+      "bbox": [
+        316.01,
+        181.05,
+        393.23,
+        189.01
+      ],
+      "font": "LiberationSans-Bold",
+      "origin": [
+        316.01,
+        187.5
+      ],
+      "size": 7.12,
+      "text": "P2Y₁₂ INHIBITORS"
+    },
+    {
+      "bbox": [
+        324.26,
+        197.01,
+        426.7,
+        207.49
+      ],
+      "font": "LiberationSans-Bold",
+      "origin": [
+        324.26,
+        205.5
+      ],
+      "size": 9.38,
+      "text": "Clopidogrel, Ticagrelor"
+    },
+    {
+      "bbox": [
+        324.26,
+        210.51,
+        413.13,
+        219.14
+      ],
+      "font": "LiberationSans",
+      "origin": [
+        324.26,
+        217.5
+      ],
+      "size": 7.73,
+      "text": "Block platelet aggregation"
+    },
+    {
+      "bbox": [
+        316.01,
+        232.8,
+        376.29,
+        240.76
+      ],
+      "font": "LiberationSans-Bold",
+      "origin": [
+        316.01,
+        239.25
+      ],
+      "size": 7.12,
+      "text": "COMBINATION"
+    },
+    {
+      "bbox": [
+        324.26,
+        248.76,
+        397.88,
+        259.24
+      ],
+      "font": "LiberationSans-Bold",
+      "origin": [
+        324.26,
+        257.25
+      ],
+      "size": 9.38,
+      "text": "Dual Antiplatelet"
+    },
+    {
+      "bbox": [
+        324.26,
+        262.26,
+        429.44,
+        270.89
+      ],
+      "font": "LiberationSans",
+      "origin": [
+        324.26,
+        269.25
+      ],
+      "size": 7.73,
+      "text": "Standard post-stent placement"
+    }
+  ],
+  "sourcePage": 1
+}

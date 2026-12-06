@@ -1,0 +1,501 @@
+{
+  "figureId": "p019-fig-02",
+  "items": [
+    {
+      "bbox": [
+        22.68,
+        275.65,
+        139.04,
+        283.15
+      ],
+      "font": "GriffithGothic-Black",
+      "origin": [
+        22.68,
+        281.71
+      ],
+      "size": 7.5,
+      "text": "Medicine, error, and the humanities"
+    },
+    {
+      "bbox": [
+        22.93,
+        286.4,
+        250.69,
+        293.4
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        22.93,
+        291.9
+      ],
+      "size": 7.0,
+      "text": "Error provides a link between medicine and the humanities. Both strive to bridge "
+    },
+    {
+      "bbox": [
+        22.93,
+        294.4,
+        248.94,
+        301.4
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        22.93,
+        299.9
+      ],
+      "size": 7.0,
+      "text": "the gap between ourselves and the world. Medicine attempts to do this in an ob-"
+    },
+    {
+      "bbox": [
+        22.93,
+        302.4,
+        250.7,
+        309.4
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        22.93,
+        307.9
+      ],
+      "size": 7.0,
+      "text": "jective manner, using disproved hypotheses (error) to progress towards a ‘truth’. "
+    },
+    {
+      "bbox": [
+        22.93,
+        310.4,
+        250.69,
+        317.4
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        22.93,
+        315.9
+      ],
+      "size": 7.0,
+      "text": "Art, however, accepts the unknown, and celebrates transience and subjectivity. "
+    },
+    {
+      "bbox": [
+        22.93,
+        318.4,
+        250.7,
+        325.4
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        22.93,
+        323.9
+      ],
+      "size": 7.0,
+      "text": "By seeing the world through someone else’s eyes, art teaches us empathy. It is at "
+    },
+    {
+      "bbox": [
+        22.93,
+        326.4,
+        250.71,
+        333.4
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        22.93,
+        331.9
+      ],
+      "size": 7.0,
+      "text": "the point where art and medicine collide that doctors can re-attach themselves "
+    },
+    {
+      "bbox": [
+        22.93,
+        334.4,
+        250.72,
+        341.4
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        22.93,
+        339.9
+      ],
+      "size": 7.0,
+      "text": "to the human race and feel those emotions that motivate or terrify our patients. "
+    },
+    {
+      "bbox": [
+        22.93,
+        342.4,
+        250.71,
+        349.4
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        22.93,
+        347.9
+      ],
+      "size": 7.0,
+      "text": "‘Unknowing’ drives medical theory, but also stories and pictures. And these are the "
+    },
+    {
+      "bbox": [
+        22.93,
+        350.41,
+        122.78,
+        357.41
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        22.93,
+        355.9
+      ],
+      "size": 7.0,
+      "text": "hallmark of our highest endeavours."
+    },
+    {
+      "bbox": [
+        28.59,
+        358.3,
+        246.45,
+        365.3
+      ],
+      "font": "GriffithGothic-LightItal",
+      "origin": [
+        28.59,
+        363.91
+      ],
+      "size": 7.0,
+      "text": "We all know that Art is not truth. Art is a lie that makes us realise the truth, "
+    },
+    {
+      "bbox": [
+        27.18,
+        358.41,
+        28.48,
+        365.41
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        27.18,
+        363.91
+      ],
+      "size": 7.0,
+      "text": "‘"
+    },
+    {
+      "bbox": [
+        27.18,
+        366.3,
+        174.36,
+        373.3
+      ],
+      "font": "GriffithGothic-LightItal",
+      "origin": [
+        27.18,
+        371.91
+      ],
+      "size": 7.0,
+      "text": "at least the truth that is given to us to understand.’"
+    },
+    {
+      "bbox": [
+        202.18,
+        375.49,
+        236.77,
+        380.99
+      ],
+      "font": "GriffithGothic-LightItal",
+      "origin": [
+        202.18,
+        379.89
+      ],
+      "size": 5.5,
+      "text": "Picasso Speaks"
+    },
+    {
+      "bbox": [
+        166.17,
+        375.57,
+        202.53,
+        381.07
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        166.17,
+        379.89
+      ],
+      "size": 5.5,
+      "text": "Pablo Picasso in "
+    },
+    {
+      "bbox": [
+        236.85,
+        375.57,
+        239.26,
+        381.07
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        236.85,
+        379.89
+      ],
+      "size": 5.5,
+      "text": ", "
+    },
+    {
+      "bbox": [
+        247.91,
+        375.57,
+        248.93,
+        381.07
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        247.91,
+        379.89
+      ],
+      "size": 5.5,
+      "text": "."
+    },
+    {
+      "bbox": [
+        238.92,
+        376.02,
+        247.91,
+        380.94
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        238.92,
+        379.89
+      ],
+      "size": 4.92,
+      "text": "1923"
+    },
+    {
+      "bbox": [
+        22.68,
+        390.47,
+        75.34,
+        397.97
+      ],
+      "font": "GriffithGothic-Black",
+      "origin": [
+        22.68,
+        396.53
+      ],
+      "size": 7.5,
+      "text": "Duty of candour"
+    },
+    {
+      "bbox": [
+        22.93,
+        401.22,
+        250.7,
+        408.22
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        22.93,
+        406.72
+      ],
+      "size": 7.0,
+      "text": "In a world in which a ‘mistake’ can be redeﬁ ned as a ‘complication’, it is easy to "
+    },
+    {
+      "bbox": [
+        22.93,
+        409.22,
+        171.89,
+        416.22
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        22.93,
+        414.72
+      ],
+      "size": 7.0,
+      "text": "conceal error behind a veil of technical language. In "
+    },
+    {
+      "bbox": [
+        184.09,
+        409.22,
+        250.7,
+        416.22
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        184.09,
+        414.72
+      ],
+      "size": 7.0,
+      "text": ", a professional duty of "
+    },
+    {
+      "bbox": [
+        172.09,
+        409.71,
+        184.09,
+        415.97
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        172.09,
+        414.72
+      ],
+      "size": 6.26,
+      "text": "2014"
+    },
+    {
+      "bbox": [
+        22.93,
+        417.22,
+        250.7,
+        424.22
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        22.93,
+        422.72
+      ],
+      "size": 7.0,
+      "text": "candour became statutory in England for incidents that cause death, severe or "
+    },
+    {
+      "bbox": [
+        22.93,
+        425.22,
+        248.92,
+        432.22
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        22.93,
+        430.72
+      ],
+      "size": 7.0,
+      "text": "moderate harm, or prolonged psychological harm. As soon as practicable, the pa-"
+    },
+    {
+      "bbox": [
+        22.93,
+        433.22,
+        250.71,
+        440.22
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        22.93,
+        438.72
+      ],
+      "size": 7.0,
+      "text": "tient must be told in person what happened, given details of further enquiries, and "
+    },
+    {
+      "bbox": [
+        22.93,
+        441.22,
+        250.7,
+        448.22
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        22.93,
+        446.72
+      ],
+      "size": 7.0,
+      "text": "off ered an apology. But this should not lead to the proff ering of a ‘tick-box’ apology "
+    },
+    {
+      "bbox": [
+        22.93,
+        449.23,
+        250.7,
+        456.23
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        22.93,
+        454.72
+      ],
+      "size": 7.0,
+      "text": "of questionable value. Be reassured that an apology is not an admission of liability. "
+    },
+    {
+      "bbox": [
+        22.93,
+        457.23,
+        250.68,
+        464.23
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        22.93,
+        462.72
+      ],
+      "size": 7.0,
+      "text": "Risks and imperfections are inherent to medicine and you have the freedom to "
+    },
+    {
+      "bbox": [
+        22.93,
+        465.23,
+        250.68,
+        472.23
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        22.93,
+        470.73
+      ],
+      "size": 7.0,
+      "text": "be sorry whenever they occur. Focus not on legislation, but on transparency and "
+    },
+    {
+      "bbox": [
+        22.93,
+        473.23,
+        248.92,
+        480.23
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        22.93,
+        478.73
+      ],
+      "size": 7.0,
+      "text": "learning. The ethics of forgiveness require a complete response in which the pa-"
+    },
+    {
+      "bbox": [
+        22.93,
+        481.23,
+        158.56,
+        488.23
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        22.93,
+        486.73
+      ],
+      "size": 7.0,
+      "text": "tient’s voice is placed at the heart of the process."
+    },
+    {
+      "bbox": [
+        158.56,
+        482.95,
+        160.14,
+        489.7
+      ],
+      "font": "OHCMSsymbols-Regular",
+      "origin": [
+        158.56,
+        486.72
+      ],
+      "size": 6.75,
+      "text": "9"
+    }
+  ],
+  "sourcePage": 19
+}

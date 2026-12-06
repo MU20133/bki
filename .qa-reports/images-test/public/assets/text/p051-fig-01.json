@@ -1,0 +1,291 @@
+{
+  "figureId": "p051-fig-01",
+  "items": [
+    {
+      "bbox": [
+        22.68,
+        151.66,
+        141.59,
+        159.16
+      ],
+      "font": "GriffithGothic-Black",
+      "origin": [
+        22.68,
+        157.72
+      ],
+      "size": 7.5,
+      "text": "Ischaemic heart disease risk factors"
+    },
+    {
+      "bbox": [
+        22.93,
+        162.25,
+        25.93,
+        169.25
+      ],
+      "font": "GriffithGothic-Black",
+      "origin": [
+        22.93,
+        167.91
+      ],
+      "size": 7.0,
+      "text": "•"
+    },
+    {
+      "bbox": [
+        25.93,
+        162.41,
+        65.9,
+        169.41
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        25.93,
+        167.91
+      ],
+      "size": 7.0,
+      "text": " Hypertension."
+    },
+    {
+      "bbox": [
+        22.93,
+        170.26,
+        25.93,
+        177.26
+      ],
+      "font": "GriffithGothic-Black",
+      "origin": [
+        22.93,
+        175.91
+      ],
+      "size": 7.0,
+      "text": "•"
+    },
+    {
+      "bbox": [
+        25.93,
+        170.41,
+        53.14,
+        177.41
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        25.93,
+        175.91
+      ],
+      "size": 7.0,
+      "text": " Smoking."
+    },
+    {
+      "bbox": [
+        22.93,
+        178.26,
+        25.93,
+        185.26
+      ],
+      "font": "GriffithGothic-Black",
+      "origin": [
+        22.93,
+        183.91
+      ],
+      "size": 7.0,
+      "text": "•"
+    },
+    {
+      "bbox": [
+        25.93,
+        178.41,
+        75.41,
+        185.41
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        25.93,
+        183.91
+      ],
+      "size": 7.0,
+      "text": " Diabetes mellitus"
+    },
+    {
+      "bbox": [
+        75.41,
+        179.57,
+        76.45,
+        184.99
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        75.41,
+        183.91
+      ],
+      "size": 5.42,
+      "text": "."
+    },
+    {
+      "bbox": [
+        22.93,
+        186.25,
+        25.93,
+        193.25
+      ],
+      "font": "GriffithGothic-Black",
+      "origin": [
+        22.93,
+        191.91
+      ],
+      "size": 7.0,
+      "text": "•"
+    },
+    {
+      "bbox": [
+        25.93,
+        186.41,
+        70.22,
+        193.41
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        25.93,
+        191.91
+      ],
+      "size": 7.0,
+      "text": " Family history ("
+    },
+    {
+      "bbox": [
+        72.72,
+        186.41,
+        123.81,
+        193.41
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        72.72,
+        191.91
+      ],
+      "size": 7.0,
+      "text": "st-degree relative "
+    },
+    {
+      "bbox": [
+        133.45,
+        186.41,
+        168.26,
+        193.41
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        133.45,
+        191.91
+      ],
+      "size": 7.0,
+      "text": "yrs old with "
+    },
+    {
+      "bbox": [
+        176.7,
+        186.41,
+        180.2,
+        193.41
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        176.7,
+        191.91
+      ],
+      "size": 7.0,
+      "text": ")."
+    },
+    {
+      "bbox": [
+        70.22,
+        186.9,
+        72.72,
+        193.16
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        70.22,
+        191.91
+      ],
+      "size": 6.26,
+      "text": "1"
+    },
+    {
+      "bbox": [
+        126.9,
+        186.9,
+        133.45,
+        193.16
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        126.9,
+        191.91
+      ],
+      "size": 6.26,
+      "text": "60"
+    },
+    {
+      "bbox": [
+        123.54,
+        186.99,
+        126.9,
+        193.25
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        123.54,
+        191.91
+      ],
+      "size": 6.26,
+      "text": "<"
+    },
+    {
+      "bbox": [
+        168.0,
+        187.57,
+        176.7,
+        192.99
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        168.0,
+        191.91
+      ],
+      "size": 5.42,
+      "text": "IHD"
+    },
+    {
+      "bbox": [
+        22.93,
+        194.26,
+        25.93,
+        201.26
+      ],
+      "font": "GriffithGothic-Black",
+      "origin": [
+        22.93,
+        199.91
+      ],
+      "size": 7.0,
+      "text": "•"
+    },
+    {
+      "bbox": [
+        25.93,
+        194.41,
+        74.42,
+        201.41
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        25.93,
+        199.91
+      ],
+      "size": 7.0,
+      "text": " Hyperlipidaemia."
+    }
+  ],
+  "sourcePage": 51
+}

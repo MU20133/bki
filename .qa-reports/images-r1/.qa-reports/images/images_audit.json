@@ -1,0 +1,83 @@
+{
+  "excluded": [],
+  "failedPages": [],
+  "gate": {
+    "checksumMismatches": [],
+    "contactSheet": "C:/Users/Dr.Mutaz Elibrahim/Desktop/ai-project/bki-booklet/.qa-reports/images-r1/.qa-reports/images/sample-sheet.png",
+    "counts": {
+      "ambiguous": 6,
+      "clinical_photo": 0,
+      "diagram_algo": 2,
+      "ecg_waveform": 0,
+      "radiology": 0
+    },
+    "decodeFailures": [],
+    "extraLabels": [],
+    "failedPages": [],
+    "failures": [],
+    "lowDpi": [],
+    "missingCaptions": [],
+    "missingFiles": [],
+    "ok": true,
+    "sampleFailures": [],
+    "samples": [
+      {
+        "classification": "diagram_algo",
+        "figureId": "p001-fig-01",
+        "filePath": "assets/processed/p001-fig-01.png",
+        "height": 1328,
+        "width": 2219
+      },
+      {
+        "classification": "ambiguous",
+        "figureId": "p001-fig-03",
+        "filePath": "assets/processed/p001-fig-03.png",
+        "height": 178,
+        "width": 1015
+      },
+      {
+        "classification": "diagram_algo",
+        "figureId": "p001-fig-02",
+        "filePath": "assets/processed/p001-fig-02.png",
+        "height": 1019,
+        "width": 1093
+      },
+      {
+        "classification": "ambiguous",
+        "figureId": "p001-fig-04",
+        "filePath": "assets/processed/p001-fig-04.png",
+        "height": 179,
+        "width": 1019
+      },
+      {
+        "classification": "ambiguous",
+        "figureId": "p001-fig-05",
+        "filePath": "assets/processed/p001-fig-05.png",
+        "height": 182,
+        "width": 1015
+      },
+      {
+        "classification": "ambiguous",
+        "figureId": "p001-fig-06",
+        "filePath": "assets/processed/p001-fig-06.png",
+        "height": 181,
+        "width": 1019
+      },
+      {
+        "classification": "ambiguous",
+        "figureId": "p001-fig-07",
+        "filePath": "assets/processed/p001-fig-07.png",
+        "height": 178,
+        "width": 1015
+      },
+      {
+        "classification": "ambiguous",
+        "figureId": "p001-fig-08",
+        "filePath": "assets/processed/p001-fig-08.png",
+        "height": 269,
+        "width": 268
+      }
+    ],
+    "warnings": []
+  }
+}

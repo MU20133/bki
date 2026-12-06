@@ -1,0 +1,351 @@
+{
+  "figureId": "p018-fig-02",
+  "items": [
+    {
+      "bbox": [
+        34.02,
+        227.29,
+        142.54,
+        234.79
+      ],
+      "font": "GriffithGothic-Black",
+      "origin": [
+        34.02,
+        233.35
+      ],
+      "size": 7.5,
+      "text": "A razor, a dictum, and a bludgeon"
+    },
+    {
+      "bbox": [
+        34.27,
+        238.04,
+        104.78,
+        245.04
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        34.27,
+        243.54
+      ],
+      "size": 7.0,
+      "text": "Consider three wise men:"
+    },
+    {
+      "bbox": [
+        104.78,
+        239.77,
+        106.36,
+        246.52
+      ],
+      "font": "OHCMSsymbols-Regular",
+      "origin": [
+        104.78,
+        243.54
+      ],
+      "size": 6.75,
+      "text": "6"
+    },
+    {
+      "bbox": [
+        34.27,
+        247.92,
+        77.22,
+        254.92
+      ],
+      "font": "GriffithGothic-RegularIt",
+      "origin": [
+        34.27,
+        253.52
+      ],
+      "size": 7.0,
+      "text": "Occam’s razor:"
+    },
+    {
+      "bbox": [
+        78.38,
+        247.92,
+        223.33,
+        254.92
+      ],
+      "font": "GriffithGothic-LightItal",
+      "origin": [
+        78.38,
+        253.52
+      ],
+      "size": 7.0,
+      "text": "Entia non sunt multiplicanda praeter necessitatem"
+    },
+    {
+      "bbox": [
+        223.44,
+        248.02,
+        262.04,
+        255.02
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        223.44,
+        253.52
+      ],
+      "size": 7.0,
+      "text": " translates as "
+    },
+    {
+      "bbox": [
+        34.27,
+        256.02,
+        262.05,
+        263.02
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        34.27,
+        261.52
+      ],
+      "size": 7.0,
+      "text": "‘entities must not be multiplied unnecessarily’. The physician should therefore seek "
+    },
+    {
+      "bbox": [
+        34.27,
+        264.02,
+        262.05,
+        271.02
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        34.27,
+        269.52
+      ],
+      "size": 7.0,
+      "text": "to achieve diagnostic parsimony and ﬁ nd a single disease to explain all symptoms, "
+    },
+    {
+      "bbox": [
+        34.27,
+        272.03,
+        182.55,
+        279.03
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        34.27,
+        277.52
+      ],
+      "size": 7.0,
+      "text": "rather than proff er two or three unrelated diagnoses."
+    },
+    {
+      "bbox": [
+        34.27,
+        281.91,
+        85.3,
+        288.91
+      ],
+      "font": "GriffithGothic-RegularIt",
+      "origin": [
+        34.27,
+        287.51
+      ],
+      "size": 7.0,
+      "text": "Hickam’s dictum:"
+    },
+    {
+      "bbox": [
+        88.19,
+        281.9,
+        262.04,
+        288.9
+      ],
+      "font": "GriffithGothic-LightItal",
+      "origin": [
+        88.19,
+        287.51
+      ],
+      "size": 7.0,
+      "text": "Patients can have as many diagnoses as they damn well "
+    },
+    {
+      "bbox": [
+        34.27,
+        289.9,
+        54.07,
+        296.9
+      ],
+      "font": "GriffithGothic-LightItal",
+      "origin": [
+        34.27,
+        295.51
+      ],
+      "size": 7.0,
+      "text": "please."
+    },
+    {
+      "bbox": [
+        54.17,
+        290.01,
+        262.03,
+        297.01
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        54.17,
+        295.51
+      ],
+      "size": 7.0,
+      "text": " Signs and symptoms may be due to more than one pathology. Indeed, a "
+    },
+    {
+      "bbox": [
+        34.27,
+        298.01,
+        260.3,
+        305.01
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        34.27,
+        303.51
+      ],
+      "size": 7.0,
+      "text": "patient is statistically more likely to have two common diagnoses than one unify-"
+    },
+    {
+      "bbox": [
+        34.27,
+        306.01,
+        84.75,
+        313.01
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        34.27,
+        311.51
+      ],
+      "size": 7.0,
+      "text": "ing rare condition."
+    },
+    {
+      "bbox": [
+        34.27,
+        315.89,
+        94.69,
+        322.89
+      ],
+      "font": "GriffithGothic-RegularIt",
+      "origin": [
+        34.27,
+        321.49
+      ],
+      "size": 7.0,
+      "text": "Crabtree’s bludgeon:"
+    },
+    {
+      "bbox": [
+        95.92,
+        315.89,
+        262.05,
+        322.89
+      ],
+      "font": "GriffithGothic-LightItal",
+      "origin": [
+        95.92,
+        321.49
+      ],
+      "size": 7.0,
+      "text": "No set of mutually inconsistent observations can exist for "
+    },
+    {
+      "bbox": [
+        34.27,
+        323.89,
+        262.06,
+        330.89
+      ],
+      "font": "GriffithGothic-LightItal",
+      "origin": [
+        34.27,
+        329.49
+      ],
+      "size": 7.0,
+      "text": "which some human intellect cannot conceive a coherent explanation however "
+    },
+    {
+      "bbox": [
+        34.27,
+        331.89,
+        72.94,
+        338.89
+      ],
+      "font": "GriffithGothic-LightItal",
+      "origin": [
+        34.27,
+        337.49
+      ],
+      "size": 7.0,
+      "text": "complicated. "
+    },
+    {
+      "bbox": [
+        73.06,
+        331.99,
+        262.06,
+        338.99
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        73.06,
+        337.49
+      ],
+      "size": 7.0,
+      "text": "This acts as a reminder that physicians prefer Occam to Hickam: a "
+    },
+    {
+      "bbox": [
+        34.27,
+        339.99,
+        262.04,
+        346.99
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        34.27,
+        345.49
+      ],
+      "size": 7.0,
+      "text": "unifying diagnosis is a much more pleasing thing. Conﬁ rmation bias then ensues "
+    },
+    {
+      "bbox": [
+        34.27,
+        348.0,
+        262.04,
+        355.0
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        34.27,
+        353.49
+      ],
+      "size": 7.0,
+      "text": "as we look for supporting information to ﬁ t with our unifying theory. Remember "
+    },
+    {
+      "bbox": [
+        34.27,
+        356.0,
+        241.53,
+        363.0
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        34.27,
+        361.49
+      ],
+      "size": 7.0,
+      "text": "to test the validity of your diagnosis, no matter how pleasing it may seem. "
+    }
+  ],
+  "sourcePage": 18
+}

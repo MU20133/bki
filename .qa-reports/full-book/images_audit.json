@@ -1,0 +1,41 @@
+{
+  "excluded": [],
+  "failedPages": [],
+  "gate": {
+    "checksumMismatches": [],
+    "contactSheet": "C:/Users/Dr.Mutaz Elibrahim/Desktop/ai-project/bki-booklet/.qa-reports/full-book/sample-sheet.png",
+    "counts": {
+      "ambiguous": 2,
+      "clinical_photo": 0,
+      "diagram_algo": 0,
+      "ecg_waveform": 0,
+      "radiology": 0
+    },
+    "decodeFailures": [],
+    "extraLabels": [],
+    "failedPages": [],
+    "failures": [],
+    "lowDpi": [],
+    "missingCaptions": [],
+    "missingFiles": [],
+    "ok": true,
+    "sampleFailures": [],
+    "samples": [
+      {
+        "classification": "ambiguous",
+        "figureId": "p001-fig-01",
+        "filePath": "assets/processed/p001-fig-01.png",
+        "height": 4332,
+        "width": 3176
+      },
+      {
+        "classification": "ambiguous",
+        "figureId": "p002-fig-01",
+        "filePath": "assets/processed/p002-fig-01.png",
+        "height": 4254,
+        "width": 3176
+      }
+    ],
+    "warnings": []
+  }
+}

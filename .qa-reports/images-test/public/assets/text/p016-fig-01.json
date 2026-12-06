@@ -1,0 +1,546 @@
+{
+  "figureId": "p016-fig-01",
+  "items": [
+    {
+      "bbox": [
+        34.02,
+        176.07,
+        108.63,
+        183.57
+      ],
+      "font": "GriffithGothic-Black",
+      "origin": [
+        34.02,
+        182.12
+      ],
+      "size": 7.5,
+      "text": "Medicine and the stars"
+    },
+    {
+      "bbox": [
+        34.27,
+        186.71,
+        58.31,
+        193.71
+      ],
+      "font": "GriffithGothic-LightItal",
+      "origin": [
+        34.27,
+        192.31
+      ],
+      "size": 7.0,
+      "text": "Decision"
+    },
+    {
+      "bbox": [
+        74.53,
+        186.71,
+        109.33,
+        193.71
+      ],
+      "font": "GriffithGothic-LightItal",
+      "origin": [
+        74.53,
+        192.31
+      ],
+      "size": 7.0,
+      "text": "intervention"
+    },
+    {
+      "bbox": [
+        58.41,
+        186.81,
+        73.46,
+        193.81
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        58.41,
+        192.31
+      ],
+      "size": 7.0,
+      "text": " and "
+    },
+    {
+      "bbox": [
+        109.44,
+        186.81,
+        189.91,
+        193.81
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        109.44,
+        192.31
+      ],
+      "size": 7.0,
+      "text": " are the essence of action, "
+    },
+    {
+      "bbox": [
+        34.27,
+        194.71,
+        61.62,
+        201.71
+      ],
+      "font": "GriffithGothic-LightItal",
+      "origin": [
+        34.27,
+        200.31
+      ],
+      "size": 7.0,
+      "text": "reﬂ ection"
+    },
+    {
+      "bbox": [
+        76.8,
+        194.71,
+        106.93,
+        201.71
+      ],
+      "font": "GriffithGothic-LightItal",
+      "origin": [
+        76.8,
+        200.31
+      ],
+      "size": 7.0,
+      "text": "conjecture"
+    },
+    {
+      "bbox": [
+        61.72,
+        194.81,
+        76.25,
+        201.81
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        61.72,
+        200.31
+      ],
+      "size": 7.0,
+      "text": " and "
+    },
+    {
+      "bbox": [
+        107.04,
+        194.81,
+        189.91,
+        201.81
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        107.04,
+        200.31
+      ],
+      "size": 7.0,
+      "text": " are the essence of thought; "
+    },
+    {
+      "bbox": [
+        34.27,
+        202.82,
+        188.14,
+        209.82
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        34.27,
+        208.31
+      ],
+      "size": 7.0,
+      "text": "the essence of medicine is combining these in the ser-"
+    },
+    {
+      "bbox": [
+        34.27,
+        210.82,
+        189.91,
+        217.82
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        34.27,
+        216.31
+      ],
+      "size": 7.0,
+      "text": "vice of others. We off er our ideals to stimulate thought "
+    },
+    {
+      "bbox": [
+        34.27,
+        218.82,
+        189.92,
+        225.82
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        34.27,
+        224.32
+      ],
+      "size": 7.0,
+      "text": "and action: like the stars, ideals are hard to reach, but "
+    },
+    {
+      "bbox": [
+        137.71,
+        226.72,
+        147.15,
+        233.72
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        137.71,
+        232.32
+      ],
+      "size": 7.0,
+      "text": "ﬁ g "
+    },
+    {
+      "bbox": [
+        149.97,
+        226.71,
+        151.36,
+        233.71
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        149.97,
+        232.31
+      ],
+      "size": 7.0,
+      "text": "."
+    },
+    {
+      "bbox": [
+        34.27,
+        226.82,
+        137.72,
+        233.82
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        34.27,
+        232.32
+      ],
+      "size": 7.0,
+      "text": "they are used for navigation. Orion ("
+    },
+    {
+      "bbox": [
+        154.48,
+        226.81,
+        189.91,
+        233.81
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        154.48,
+        232.31
+      ],
+      "size": 7.0,
+      "text": ") is our star "
+    },
+    {
+      "bbox": [
+        147.48,
+        227.3,
+        149.97,
+        233.56
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        147.48,
+        232.31
+      ],
+      "size": 6.26,
+      "text": "1"
+    },
+    {
+      "bbox": [
+        151.36,
+        227.3,
+        154.48,
+        233.56
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        151.36,
+        232.31
+      ],
+      "size": 6.26,
+      "text": "2"
+    },
+    {
+      "bbox": [
+        34.27,
+        234.81,
+        189.92,
+        241.81
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        34.27,
+        240.31
+      ],
+      "size": 7.0,
+      "text": "of choice. His constellation is visible across the globe "
+    },
+    {
+      "bbox": [
+        34.27,
+        242.82,
+        189.9,
+        249.82
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        34.27,
+        248.31
+      ],
+      "size": 7.0,
+      "text": "so he links our readers everywhere, and he will remain "
+    },
+    {
+      "bbox": [
+        34.27,
+        250.82,
+        188.16,
+        257.82
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        34.27,
+        256.31
+      ],
+      "size": 7.0,
+      "text": "recognizable long after other constellations have dis-"
+    },
+    {
+      "bbox": [
+        34.27,
+        258.82,
+        53.25,
+        265.82
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        34.27,
+        264.32
+      ],
+      "size": 7.0,
+      "text": "torted."
+    },
+    {
+      "bbox": [
+        33.8,
+        278.65,
+        47.11,
+        284.65
+      ],
+      "font": "GriffithGothic-LightItal",
+      "origin": [
+        33.8,
+        283.45
+      ],
+      "size": 6.0,
+      "text": "latrix"
+    },
+    {
+      "bbox": [
+        47.2,
+        278.74,
+        107.74,
+        284.74
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        47.2,
+        283.45
+      ],
+      "size": 6.0,
+      "text": " (the stetho scope’s bell), "
+    },
+    {
+      "bbox": [
+        108.02,
+        278.65,
+        135.11,
+        284.65
+      ],
+      "font": "GriffithGothic-LightItal",
+      "origin": [
+        108.02,
+        283.45
+      ],
+      "size": 6.0,
+      "text": "Betel geuse"
+    },
+    {
+      "bbox": [
+        135.2,
+        278.74,
+        138.88,
+        284.74
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        135.2,
+        283.45
+      ],
+      "size": 6.0,
+      "text": " ("
+    },
+    {
+      "bbox": [
+        141.64,
+        278.74,
+        156.9,
+        284.74
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        141.64,
+        283.45
+      ],
+      "size": 6.0,
+      "text": "), and "
+    },
+    {
+      "bbox": [
+        157.18,
+        278.65,
+        169.57,
+        284.65
+      ],
+      "font": "GriffithGothic-LightItal",
+      "origin": [
+        157.18,
+        283.45
+      ],
+      "size": 6.0,
+      "text": "Rigel"
+    },
+    {
+      "bbox": [
+        169.66,
+        278.74,
+        173.34,
+        284.74
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        169.66,
+        283.45
+      ],
+      "size": 6.0,
+      "text": " ("
+    },
+    {
+      "bbox": [
+        176.06,
+        278.74,
+        191.21,
+        284.74
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        176.06,
+        283.45
+      ],
+      "size": 6.0,
+      "text": "). The "
+    },
+    {
+      "bbox": [
+        138.88,
+        279.73,
+        141.64,
+        284.38
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        138.88,
+        283.45
+      ],
+      "size": 4.65,
+      "text": "B"
+    },
+    {
+      "bbox": [
+        173.34,
+        279.73,
+        176.06,
+        284.38
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        173.34,
+        283.45
+      ],
+      "size": 4.65,
+      "text": "R"
+    },
+    {
+      "bbox": [
+        33.8,
+        285.74,
+        191.22,
+        291.74
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        33.8,
+        290.45
+      ],
+      "size": 6.0,
+      "text": "three stars at the cross over (Orion’s Belt) are Alnitak, Alnilam, and "
+    },
+    {
+      "bbox": [
+        33.8,
+        292.74,
+        54.86,
+        298.74
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        33.8,
+        297.46
+      ],
+      "size": 6.0,
+      "text": "Mint a ka."
+    },
+    {
+      "bbox": [
+        152.37,
+        301.12,
+        189.7,
+        306.62
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        152.37,
+        305.44
+      ],
+      "size": 5.5,
+      "text": " and David Malin."
+    },
+    {
+      "bbox": [
+        141.28,
+        302.04,
+        152.37,
+        306.3
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        141.28,
+        305.44
+      ],
+      "size": 4.26,
+      "text": "©JML"
+    }
+  ],
+  "sourcePage": 16
+}

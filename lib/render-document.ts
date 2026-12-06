@@ -1,4 +1,4 @@
-import { renderVisualBentoHtml } from './visual-bento-renderer'
+
 import {
   clampPageCount,
   DEFAULT_THEME,
@@ -14,6 +14,8 @@ import {
   type ThemeColors,
 } from './types'
 import { buildPieces, paginate, type Piece } from './pagination'
+import { renderBarChartSvg, renderMindMapSvg } from './generated-visuals'
+import { splitCardZones } from './page-layout'
 import { stripReferenceCodes } from './reference-codes'
 import { cleanReferenceLine, isHandbookCitation, PRIMARY_ACADEMIC_REFERENCE, sanitizeReferenceText } from './reference-sources'
 import { cleanPageText, cleanScientificText, isFrontMatterLine, normalizeTypography } from './text'
@@ -294,7 +296,7 @@ export function renderDocumentHtml({
       case 'infographic':
         return glanceHtml(doc, topicTitle, language, dir)
       case 'section':
-        return `<section class="block"><span class="step">${numbers.get(piece)?.section ?? piece.step ?? 1}</span><h2>${text(piece.heading)}</h2>${piece.first ? `<p>${text(piece.first)}</p>` : ''}</section>`
+        return `<section class="block"><span class="step">${numbers.get(piece)?.section ?? piece.step ?? 1}</span><h2>${text(piece.heading)}</h2>${piece.first ? `<p>${text(piece.first)}</p>` : ''}${piece.evidence ? `<p class="evidence-note">Evidence limited/conflicting</p>` : ''}</section>`
       case 'paragraph':
         return `<p>${text(piece.text)}</p>`
       case 'table':
@@ -311,6 +313,17 @@ export function renderDocumentHtml({
         const caption = lifeCycle ? LIFE_CYCLE_TITLE : heading
         return `<figure class="fig${lifeCycle ? ' fig-life-cycle' : ''}" data-figure-id="fig-${n}"><div class="fig-head"><span class="fig-id">Figure ${n}</span><span class="fig-source">${label(shorten(caption, 44))}</span></div><div class="fig-frame fig-frame--diagram">${graphic}</div><figcaption>Figure ${n}: ${text(caption)}</figcaption></figure>`
       }
+      case 'chart': {
+        const n = numbers.get(piece)?.figure ?? 1
+        const chartHeading = stripReferenceCodes(cleanScientificText(piece.heading))
+        return `<figure class="fig" data-figure-id="fig-${n}"><div class="fig-head"><span class="fig-id">Figure ${n}</span><span class="fig-source">${label(shorten(chartHeading, 44))}</span></div><div class="fig-frame">${renderBarChartSvg(piece.series, { title: chartHeading, unit: piece.unit })}</div><figcaption>Figure ${n}: ${text(chartHeading)}</figcaption></figure>`
+      }
+      case 'mindmap': {
+        const n = numbers.get(piece)?.figure ?? 1
+        const mindHeading = stripReferenceCodes(cleanScientificText(piece.heading))
+        return `<figure class="fig" data-figure-id="fig-${n}"><div class="fig-head"><span class="fig-id">Figure ${n}</span><span class="fig-source">${label(shorten(mindHeading, 44))}</span></div><div class="fig-frame fig-frame--diagram">${renderMindMapSvg(piece.root, piece.branches, { title: mindHeading })}</div><figcaption>Figure ${n}: ${text(mindHeading)}</figcaption></figure>`
+      }
+
       case 'figure': {
         const n = numbers.get(piece)?.figure ?? 1
         return `<figure class="fig" data-figure-id="fig-${n}"><div class="fig-head"><span class="fig-id">Figure ${n}</span><span class="fig-source">${label(shorten(stripReferenceCodes(piece.caption || piece.alt), 56))}</span></div><div class="fig-frame"><img src="${esc(src(piece.figure))}" alt="${text(piece.alt)}"/></div><figcaption>${text(piece.caption)}</figcaption></figure>`
@@ -330,7 +343,7 @@ export function renderDocumentHtml({
           .map((row) => `<tr>${row.map((cell) => `<td>${text(cell)}</td>`).join('')}</tr>`)
           .join('')}</tbody></table>`
       case 'mcq':
-        return `<aside class="mcq"><h2>${text(l.mcq)}</h2>${piece.items
+        return `<aside class="mcq">${piece.title ? `<h2>${text(piece.title)}</h2>` : ''}${piece.items
           .map(
             (item, index) =>
               `<article class="mcq-item"><h3>${index + 1}. ${text(item.question)}</h3><ol class="mcq-options">${item.options
@@ -349,11 +362,35 @@ export function renderDocumentHtml({
     }
   }
 
-  const pageHtml = (page: Piece[], index: number) => {
+  function visualKindAttr(piece: Piece): string {
+  switch (piece.kind) {
+    case 'figure': return 'image'
+    case 'infographic': return 'infographic'
+    case 'diagram': return 'infographic'
+    case 'chart': return 'chart'
+    case 'mindmap': return 'mind-map'
+    default: return 'infographic'
+  }
+}
+
+/** Render a visual piece, tagging it with its kind for the single-card layout. */
+function renderVisualPiece(piece: Piece, render: (p: Piece) => string): string {
+  if (piece.kind === 'figure' || piece.kind === 'infographic' || piece.kind === 'diagram' || piece.kind === 'chart' || piece.kind === 'mindmap') {
+    const kind = visualKindAttr(piece)
+    return '<div class="visual-slot" data-visual-kind="' + kind + '">' + render(piece) + '</div>'
+  }
+  return render(piece)
+}
+const pageHtml = (page: Piece[], index: number) => {
     const isLast = index === pageCount - 1
-    return `<section class="page${isLast ? ' last' : ''}" data-page="${index + 1}" data-total="${pageCount}">${
-      index > 0 ? headerHtml : ''
-    }<div class="stack">${page.map(renderPiece).join('')}${isLast ? referencesHtml : ''}</div>${footerHtml(index + 1)}</section>`
+    // Single full-width card per page: the top zone is text only and the bottom
+    // zone holds the visuals (at most one clinical/explanatory image plus the
+    // generated infographic furniture). Nothing floats inside the text block.
+    const split = splitCardZones(page)
+    const top = split.text.map(renderPiece).join('')
+    const bottom = split.visuals.map((piece) => renderVisualPiece(piece, renderPiece)).join('')
+    const bottomHtml = bottom ? '<div class="page-bottom" data-visual-zone="1"><div class="visual-grid">' + bottom + '</div></div>' : ''
+    return '<section class="page' + (isLast ? ' last' : '') + (bottomHtml ? '' : ' no-visuals') + '" data-page="' + (index + 1) + '" data-total="' + pageCount + '">' + (index > 0 ? headerHtml : '') + '<div class="page-card"><div class="page-top">' + top + '</div>' + bottomHtml + '</div>' + footerHtml(index + 1) + '</section>'
   }
 
   return `<!doctype html>
@@ -375,6 +412,31 @@ export function renderDocumentHtml({
   .page-head .head-topic{font-weight:700;min-width:0;white-space:normal;overflow-wrap:break-word;word-wrap:break-word;word-break:break-word;line-height:1.25}
   .page-head .head-class{flex:0 0 auto;text-align:end;opacity:.95}
   .stack{height:100%;min-height:0;display:flex;flex-direction:column;justify-content:space-between;gap:1.4mm;overflow:hidden}
+  /* Single full-width card per page: text-only top zone, visuals-only bottom zone. */
+  .page-card{width:100%;max-width:100%;height:100%;max-height:100%;display:flex;flex-direction:column;gap:2.4mm;min-height:0;overflow:hidden;break-inside:avoid;page-break-inside:avoid}
+  .page-top{width:100%;max-width:100%;min-width:0;flex:0 1 auto;max-height:60%;min-height:0;display:flex;flex-direction:column;gap:1.6mm;overflow:hidden}
+  .page-top figure.fig,.page-top img,.page-top .bento-fig,.page-top .ai-svg-box{display:none !important}
+  .page-bottom{width:100%;max-width:100%;min-width:0;flex:1 1 auto;max-height:60%;min-height:0;display:flex;flex-direction:column;gap:1.6mm;overflow:hidden}
+  /* A page with no visuals gives the whole card to its text. */
+  .page.no-visuals .page-top{max-height:100%;flex:1 1 auto}
+  /* The visual zone can never grow past its share of the sheet: each visual gets
+     an equal slice and scales its artwork to fit instead of pushing into the footer. */
+  .page-bottom>.visual-grid{display:flex;flex-direction:column;gap:1.6mm;min-height:0;height:100%;width:100%;overflow:hidden}
+  .page-bottom .visual-slot{flex:1 1 0;min-height:0;display:flex;flex-direction:column;overflow:hidden;width:100%}
+  .page-bottom .visual-slot>figure.fig,.page-bottom .visual-slot>.flow,.page-bottom .visual-slot>.glance{flex:1 1 auto;min-height:0;width:100%;overflow:hidden}
+  .page-bottom figure.fig{height:100%;min-height:0}
+  .page-bottom .fig-frame{flex:1 1 auto;min-height:0;overflow:hidden}
+  .page-bottom .fig-frame--diagram{overflow:hidden}
+  .page-bottom figure.fig img{max-height:100%;max-width:100%;width:auto;height:auto}
+  .page-bottom .fig-frame svg{max-height:100%;max-width:100%;width:auto;height:auto;display:block;margin:0 auto}
+  .page-bottom figcaption{flex:0 0 auto;max-height:2.6em;overflow:hidden}
+  .page-bottom .page-card{display:none}
+  .page-bottom>*{width:100%;max-width:100%}
+  .page-card>.page-top,.page-card>.page-bottom{width:100%;max-width:100%}
+  .page-card figure.fig,.page-card figure.fig img,.page-card img{max-width:100%}
+  .page-card figure.fig{width:100%;margin:0;max-width:100%}
+  .page-card figure.fig .fig-frame{width:100%;max-width:100%}
+  .page-card .fig-source{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
   .stack>*{flex:0 0 auto;min-width:0}
   .cover{min-height:0;display:flex;flex-direction:column;gap:2mm}
   .cover-banner{flex:0 0 auto;background:var(--bg);color:var(--text);padding:4mm 6mm;display:flex;align-items:center;justify-content:space-between;gap:4mm;border-inline-start:3px solid var(--accent)}
@@ -405,6 +467,7 @@ export function renderDocumentHtml({
   h2{font-family:var(--head);color:var(--text);font-size:15px;font-weight:700;line-height:1.2;margin:0 0 1mm;text-wrap:balance}
   p{margin:0;font-size:11.5px;line-height:1.34;text-wrap:pretty;break-inside:avoid;page-break-inside:avoid}
   .block{position:relative;break-inside:avoid;page-break-inside:avoid;padding-inline-start:9mm}
+  .evidence-note{display:inline-block;margin-top:.6mm;padding:.4mm 1.6mm;border:1px dashed var(--line);background:var(--tint);color:var(--muted);font-size:8.5px;letter-spacing:.04em;font-style:italic}
   .step{position:absolute;top:0;inset-inline-start:0;display:inline-flex;align-items:center;justify-content:center;width:7mm;height:7mm;border:3px solid var(--accent);border-radius:50%;background:var(--bg);color:var(--text);font-weight:700;font-size:10.5px}
   table.cmp{width:100%;table-layout:fixed;border-collapse:collapse;font-size:10px;line-height:1.3;break-inside:avoid;page-break-inside:avoid}
   table.cmp th{background:var(--bg);color:var(--text);text-align:start;padding:1.4mm 2mm;font-weight:700;letter-spacing:.02em;white-space:normal;word-wrap:break-word;overflow-wrap:break-word;word-break:break-word}

@@ -1,0 +1,48 @@
+{
+  "input": {
+    "pdfPath": "Antiarrhythmic_Booklet.pdf",
+    "pages": 15,
+    "subject": "Antiarrhythmic drugs",
+    "targetPages": 6
+  },
+  "qa": {
+    "pass": true,
+    "visuals": 0,
+    "texts": 0,
+    "blockers": []
+  },
+  "imageAudit": {
+    "images": 9,
+    "broken": 0,
+    "failures": []
+  },
+  "pdf": {
+    "filename": "antiarrhythmic-drugs-publication.pdf",
+    "numPages": 6,
+    "bytes": 3379245,
+    "inkMin": 0.088,
+    "inkMax": 0.443
+  },
+  "figures": [],
+  "sectionsWithFigures": [],
+  "bodyChars": [
+    42,
+    44,
+    50,
+    41,
+    40,
+    43,
+    44,
+    50,
+    51,
+    41,
+    41,
+    42,
+    40,
+    43,
+    74,
+    51,
+    131,
+    120
+  ]
+}

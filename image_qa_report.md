@@ -1,0 +1,65 @@
+# Image QA Report
+
+- Total required figures: 68
+- Total manifest entries: 68
+- Total PDF pages: 15
+- Total figures embedded in PDF: 68
+- Placeholder count: 46
+- Real source count: 0
+- Vector illustration count: 22
+- Duplicate visual count: 0
+- Baked-in text count: 0
+- Generic caption count: 0
+- Layout violations: 0
+- Page mapping status: PASS
+- Final status: FAIL
+
+Reason: 46 placeholder assets (clinical photos and radiology) require real licensed source images.
+
+## Figures needing real source files
+- Fig 2.3 | clinical_photo | page 1 | section definition | Licensed clinical photograph required for Fig 2.3 (antiarrhythmic drugs) — source not provided.
+- Fig 2.4 | clinical_photo | page 1 | section definition | Licensed clinical photograph required for Fig 2.4 (antiarrhythmic drugs) — source not provided.
+- Fig 2.5 | clinical_photo | page 1 | section definition | Licensed clinical photograph required for Fig 2.5 (antiarrhythmic drugs) — source not provided.
+- Fig 2.6 | clinical_photo | page 2 | section definition | Licensed clinical photograph required for Fig 2.6 (antiarrhythmic drugs) — source not provided.
+- Fig 2.7 | clinical_photo | page 2 | section definition | Licensed clinical photograph required for Fig 2.7 (antiarrhythmic drugs) — source not provided.
+- Fig 2.8 | clinical_photo | page 2 | section definition | Licensed clinical photograph required for Fig 2.8 (antiarrhythmic drugs) — source not provided.
+- Fig 2.9 | clinical_photo | page 2 | section definition | Licensed clinical photograph required for Fig 2.9 (antiarrhythmic drugs) — source not provided.
+- Fig 2.35 | clinical_photo | page 6 | section etiology-causes | Licensed clinical photograph required for Fig 2.35 (antiarrhythmic drugs) — source not provided.
+- Fig 2.36 | clinical_photo | page 6 | section etiology-causes | Licensed clinical photograph required for Fig 2.36 (antiarrhythmic drugs) — source not provided.
+- Fig 2.37 | clinical_photo | page 6 | section etiology-causes | Licensed clinical photograph required for Fig 2.37 (antiarrhythmic drugs) — source not provided.
+- Fig 2.38 | clinical_photo | page 6 | section etiology-causes | Licensed clinical photograph required for Fig 2.38 (antiarrhythmic drugs) — source not provided.
+- Fig 2.39 | clinical_photo | page 6 | section etiology-causes | Licensed clinical photograph required for Fig 2.39 (antiarrhythmic drugs) — source not provided.
+- Fig 2.40 | clinical_photo | page 7 | section etiology-causes | Licensed clinical photograph required for Fig 2.40 (antiarrhythmic drugs) — source not provided.
+- Fig 2.41 | clinical_photo | page 7 | section etiology-causes | Licensed clinical photograph required for Fig 2.41 (antiarrhythmic drugs) — source not provided.
+- Fig 2.42 | clinical_photo | page 7 | section etiology-causes | Licensed clinical photograph required for Fig 2.42 (antiarrhythmic drugs) — source not provided.
+- Fig 2.43 | clinical_photo | page 7 | section etiology-causes | Licensed clinical photograph required for Fig 2.43 (antiarrhythmic drugs) — source not provided.
+- Fig 2.44 | clinical_photo | page 7 | section etiology-causes | Licensed clinical photograph required for Fig 2.44 (antiarrhythmic drugs) — source not provided.
+- Fig 5.6 | clinical_photo | page 9 | section therapeutic-indications | Licensed clinical photograph required for Fig 5.6 (antiarrhythmic drugs) — source not provided.
+- Fig 5.7 | clinical_photo | page 9 | section therapeutic-indications | Licensed clinical photograph required for Fig 5.7 (antiarrhythmic drugs) — source not provided.
+- Fig 5.8 | clinical_photo | page 10 | section therapeutic-indications | Licensed clinical photograph required for Fig 5.8 (antiarrhythmic drugs) — source not provided.
+- Fig 5.9 | clinical_photo | page 10 | section therapeutic-indications | Licensed clinical photograph required for Fig 5.9 (antiarrhythmic drugs) — source not provided.
+- Fig 8.4 | clinical_photo | page 11 | section adverse-drug-reactions | Licensed clinical photograph required for Fig 8.4 (antiarrhythmic drugs) — source not provided.
+- Fig 8.5 | clinical_photo | page 11 | section adverse-drug-reactions | Licensed clinical photograph required for Fig 8.5 (antiarrhythmic drugs) — source not provided.
+- Fig 8.6 | clinical_photo | page 11 | section adverse-drug-reactions | Licensed clinical photograph required for Fig 8.6 (antiarrhythmic drugs) — source not provided.
+- Fig 8.7 | clinical_photo | page 11 | section adverse-drug-reactions | Licensed clinical photograph required for Fig 8.7 (antiarrhythmic drugs) — source not provided.
+- Fig 8.8 | clinical_photo | page 11 | section adverse-drug-reactions | Licensed clinical photograph required for Fig 8.8 (antiarrhythmic drugs) — source not provided.
+- Fig 8.9 | clinical_photo | page 12 | section adverse-drug-reactions | Licensed clinical photograph required for Fig 8.9 (antiarrhythmic drugs) — source not provided.
+- Fig 8.10 | clinical_photo | page 12 | section adverse-drug-reactions | Licensed clinical photograph required for Fig 8.10 (antiarrhythmic drugs) — source not provided.
+- Fig 8.11 | clinical_photo | page 12 | section adverse-drug-reactions | Licensed clinical photograph required for Fig 8.11 (antiarrhythmic drugs) — source not provided.
+- Fig 8.12 | clinical_photo | page 12 | section adverse-drug-reactions | Licensed clinical photograph required for Fig 8.12 (antiarrhythmic drugs) — source not provided.
+- Fig 8.13 | clinical_photo | page 12 | section adverse-drug-reactions | Licensed clinical photograph required for Fig 8.13 (antiarrhythmic drugs) — source not provided.
+- Fig 8.14 | clinical_photo | page 12 | section adverse-drug-reactions | Licensed clinical photograph required for Fig 8.14 (antiarrhythmic drugs) — source not provided.
+- Fig 8.15 | clinical_photo | page 12 | section adverse-drug-reactions | Licensed clinical photograph required for Fig 8.15 (antiarrhythmic drugs) — source not provided.
+- Fig 8.16 | clinical_photo | page 12 | section adverse-drug-reactions | Licensed clinical photograph required for Fig 8.16 (antiarrhythmic drugs) — source not provided.
+- Fig 8.17 | clinical_photo | page 13 | section adverse-drug-reactions | Licensed clinical photograph required for Fig 8.17 (antiarrhythmic drugs) — source not provided.
+- Fig 8.18 | clinical_photo | page 13 | section adverse-drug-reactions | Licensed clinical photograph required for Fig 8.18 (antiarrhythmic drugs) — source not provided.
+- Fig 3.14 | radiology_gray | page 5 | section life-cycle-physiology | Licensed radiology image required for Fig 3.14 (antiarrhythmic drugs) — source not provided.
+- Fig 3.15 | radiology_gray | page 5 | section life-cycle-physiology | Licensed radiology image required for Fig 3.15 (antiarrhythmic drugs) — source not provided.
+- Fig 3.16 | radiology_gray | page 5 | section life-cycle-physiology | Licensed radiology image required for Fig 3.16 (antiarrhythmic drugs) — source not provided.
+- Fig 3.17 | radiology_gray | page 5 | section life-cycle-physiology | Licensed radiology image required for Fig 3.17 (antiarrhythmic drugs) — source not provided.
+- Fig 3.18 | radiology_gray | page 5 | section life-cycle-physiology | Licensed radiology image required for Fig 3.18 (antiarrhythmic drugs) — source not provided.
+- Fig 4.6 | radiology_gray | page 8 | section drugs-pharmacological-agents | Licensed radiology image required for Fig 4.6 (antiarrhythmic drugs) — source not provided.
+- Fig 4.7 | radiology_gray | page 8 | section drugs-pharmacological-agents | Licensed radiology image required for Fig 4.7 (antiarrhythmic drugs) — source not provided.
+- Fig 4.8 | radiology_gray | page 9 | section drugs-pharmacological-agents | Licensed radiology image required for Fig 4.8 (antiarrhythmic drugs) — source not provided.
+- Fig 5.23 | radiology_gray | page 10 | section therapeutic-indications | Licensed radiology image required for Fig 5.23 (antiarrhythmic drugs) — source not provided.
+- Fig 5.24 | radiology_gray | page 10 | section therapeutic-indications | Licensed radiology image required for Fig 5.24 (antiarrhythmic drugs) — source not provided.

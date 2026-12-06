@@ -1,0 +1,32 @@
+{
+  "pages": 26,
+  "figures": [
+    {
+      "id": "R1-FIG-001-P2",
+      "page": 2,
+      "width": 1024,
+      "height": 1590,
+      "sha256": "39615e56dde045f436de319f1db735b522ba785a1fe3dcd2dae90c28b11e91d2",
+      "caption": "control, post-MI",
+      "topic": "control, post-MI"
+    },
+    {
+      "id": "R1-FIG-002-P11",
+      "page": 11,
+      "width": 1072,
+      "height": 862,
+      "sha256": "c6dc869e1f738b10a097c5ef29dc0987dd9d8be78b9b9e7c0c22aae87ff1ca6b",
+      "caption": "(diltiazem, verapamil); add digoxin; then consider amiodarone exertion; avoid β-blocker + verapamil amiodarone; sotalol 'pill in the pocket' in selected paroxysmal AF ≥3 weeks befo",
+      "topic": "(diltiazem, verapamil); add digoxin; then consider amiodarone exertion; avoid β-blocker + verapamil amiodarone; sotalol 'pill in the pocket' in selected paroxysmal AF ≥3 weeks before elective cardioversion amiodarone if difficult; ablation "
+    },
+    {
+      "id": "R1-FIG-003-P13",
+      "page": 13,
+      "width": 1072,
+      "height": 914,
+      "sha256": "dc3299e17bd8ea4f6d4f69a88f016b3a5f58105e3ceee0d5aef25dcf460e646b",
+      "caption": "a further 12 mg. Warn of chest tightness, flushing. Lower dose if on dipyridamole or after heart transplant (BNF). for AF rate; oral 80–120 mg 8-hourly. Never with β-blocker. cardi",
+      "topic": "a further 12 mg. Warn of chest tightness, flushing. Lower dose if on dipyridamole or after heart transplant (BNF). for AF rate; oral 80–120 mg 8-hourly. Never with β-blocker. cardiac arrest 300 mg after the 3rd shock and 150 mg after the 5t"
+    }
+  ]
+}

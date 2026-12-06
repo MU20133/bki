@@ -1,0 +1,287 @@
+{
+  "input": {
+    "pdfPath": "Antiarrhythmic_Booklet.pdf",
+    "pages": 26,
+    "subject": "Histopathology microscopic and clinical pathology",
+    "targetPages": 15
+  },
+  "figures": [
+    {
+      "id": "EDU-TOPUP-1",
+      "tier": "generated_svg",
+      "sectionId": "definition",
+      "listed": true,
+      "sha256": "2596415a81111698e16c9dd9d63d7b9a5fd7d294f7bf8e2c71bf73ca327fa7d8",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 1,
+      "overlap": 3,
+      "caption": "Definition — Histopathology microscopic and clinical pathology"
+    },
+    {
+      "id": "EDU-TOPUP-2",
+      "tier": "generated_svg",
+      "sectionId": "at-a-glance",
+      "listed": true,
+      "sha256": "b137bc80edc86a778cc0cad79f339400ceb2790b7d7ffa414f16e76cd960310d",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 2,
+      "overlap": 3,
+      "caption": "At a Glance / Visual Infographic — Histopathology microscopic and clinical pathology"
+    },
+    {
+      "id": "EDU-TOPUP-3",
+      "tier": "generated_svg",
+      "sectionId": "life-cycle-physiology",
+      "listed": true,
+      "sha256": "3964a123e05ef769cd17fbc4152f5fd2d73989ae6e91d4bdd9094f7c3a557c9c",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 3,
+      "overlap": 3,
+      "caption": "Life Cycle or Physiology — Histopathology microscopic and clinical pathology"
+    },
+    {
+      "id": "EDU-TOPUP-4",
+      "tier": "generated_svg",
+      "sectionId": "etiology-causes",
+      "listed": true,
+      "sha256": "74521437993f16a44b310c0cf27d1ab8f4d6ae0514a6891899be41d42246b03c",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 4,
+      "overlap": 2,
+      "caption": "Etiology and Causes — Histopathology microscopic and clinical pathology"
+    },
+    {
+      "id": "EDU-TOPUP-5",
+      "tier": "generated_svg",
+      "sectionId": "classification-nomenclature",
+      "listed": true,
+      "sha256": "9de1533671cbadad72c8d1e1e2e62c92cc0a6512e9ff39d2549a28bb1e80b083",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 5,
+      "overlap": 2,
+      "caption": "Classification and Nomenclature — Histopathology microscopic and clinical pathology"
+    },
+    {
+      "id": "EDU-TOPUP-6",
+      "tier": "generated_svg",
+      "sectionId": "mechanism-of-action",
+      "listed": true,
+      "sha256": "7927bdd55175f35ad0d62217caf5d82e5f684987cad70cc2e803756d9667889e",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 6,
+      "overlap": 2,
+      "caption": "Mechanism of Action — Histopathology microscopic and clinical pathology"
+    },
+    {
+      "id": "EDU-TOPUP-7",
+      "tier": "generated_svg",
+      "sectionId": "drugs-pharmacological-agents",
+      "listed": true,
+      "sha256": "741d08d0d55cfb831f57bf0c4f33064c915876026c6bf1241ac6a5b82c30917b",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 7,
+      "overlap": 3,
+      "caption": "Drugs / Pharmacological Agents — Histopathology microscopic and clinical pathology"
+    },
+    {
+      "id": "EDU-TOPUP-8",
+      "tier": "generated_svg",
+      "sectionId": "pharmacokinetics-adme",
+      "listed": true,
+      "sha256": "32783d7cd217cf2895a673a1c4fb77a9a21953b5ea3288627f0ea847ee31f08f",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 8,
+      "overlap": 2,
+      "caption": "Pharmacokinetics (ADME) — Histopathology microscopic and clinical pathology"
+    },
+    {
+      "id": "EDU-TOPUP-9",
+      "tier": "generated_svg",
+      "sectionId": "pharmacodynamics",
+      "listed": true,
+      "sha256": "140d8acfd8784cc201e4899c03860d6fd95779c70ec7079c933b2aec8ff6c220",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 9,
+      "overlap": 1,
+      "caption": "Pharmacodynamics — Histopathology microscopic and clinical pathology"
+    },
+    {
+      "id": "EDU-TOPUP-10",
+      "tier": "generated_svg",
+      "sectionId": "therapeutic-indications",
+      "listed": true,
+      "sha256": "e09e6beb50368ec374920f09903f1a97ac26f0b186e3f950a5cad568ecd27327",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 10,
+      "overlap": 4,
+      "caption": "Therapeutic Indications — Histopathology microscopic and clinical pathology"
+    }
+  ],
+  "sections": [
+    {
+      "id": "definition",
+      "heading": "Definition",
+      "figures": 1,
+      "bodyChars": 42
+    },
+    {
+      "id": "at-a-glance",
+      "heading": "At a Glance / Visual Infographic",
+      "figures": 1,
+      "bodyChars": 44
+    },
+    {
+      "id": "life-cycle-physiology",
+      "heading": "Life Cycle or Physiology",
+      "figures": 1,
+      "bodyChars": 50
+    },
+    {
+      "id": "etiology-causes",
+      "heading": "Etiology and Causes",
+      "figures": 1,
+      "bodyChars": 41
+    },
+    {
+      "id": "classification-nomenclature",
+      "heading": "Classification and Nomenclature",
+      "figures": 1,
+      "bodyChars": 40
+    },
+    {
+      "id": "mechanism-of-action",
+      "heading": "Mechanism of Action",
+      "figures": 1,
+      "bodyChars": 43
+    },
+    {
+      "id": "drugs-pharmacological-agents",
+      "heading": "Drugs / Pharmacological Agents",
+      "figures": 1,
+      "bodyChars": 44
+    },
+    {
+      "id": "pharmacokinetics-adme",
+      "heading": "Pharmacokinetics (ADME)",
+      "figures": 1,
+      "bodyChars": 50
+    },
+    {
+      "id": "pharmacodynamics",
+      "heading": "Pharmacodynamics",
+      "figures": 1,
+      "bodyChars": 51
+    },
+    {
+      "id": "therapeutic-indications",
+      "heading": "Therapeutic Indications",
+      "figures": 1,
+      "bodyChars": 41
+    },
+    {
+      "id": "contraindications-cautions",
+      "heading": "Contraindications and Cautions",
+      "figures": 0,
+      "bodyChars": 41
+    },
+    {
+      "id": "adverse-drug-reactions",
+      "heading": "Adverse Drug Reactions",
+      "figures": 0,
+      "bodyChars": 42
+    },
+    {
+      "id": "drug-interactions",
+      "heading": "Drug Interactions",
+      "figures": 0,
+      "bodyChars": 40
+    },
+    {
+      "id": "therapeutic-monitoring",
+      "heading": "Therapeutic Monitoring",
+      "figures": 0,
+      "bodyChars": 43
+    },
+    {
+      "id": "special-populations",
+      "heading": "Special Populations",
+      "figures": 0,
+      "bodyChars": 74
+    },
+    {
+      "id": "overdose-toxicity",
+      "heading": "Overdose and Toxicity Management",
+      "figures": 0,
+      "bodyChars": 51
+    },
+    {
+      "id": "quick-summary",
+      "heading": "Quick Summary",
+      "figures": 0,
+      "bodyChars": 247
+    },
+    {
+      "id": "self-test-mcq",
+      "heading": "Self-test: 10 MCQs with Answer and Explanation",
+      "figures": 0,
+      "bodyChars": 120
+    }
+  ],
+  "imageAudit": {
+    "images": 28,
+    "broken": 0,
+    "failures": []
+  },
+  "pdfAudit": {
+    "filename": "histopathology-microscopic-and-clinical-pathology-publication.pdf",
+    "bytes": 8016332,
+    "numPages": 15,
+    "ink": [
+      0.441,
+      0.286,
+      0.338,
+      0.224,
+      0.402,
+      0.278,
+      0.291,
+      0.354,
+      0.143,
+      0.172,
+      0.168,
+      0.13,
+      0.188,
+      0.099,
+      0.213
+    ]
+  },
+  "qa": {
+    "pass": true,
+    "visuals": 10,
+    "texts": 26,
+    "blockers": []
+  },
+  "artifacts": {
+    "htmlChars": 89529,
+    "pdfBytes": 8016332
+  }
+}

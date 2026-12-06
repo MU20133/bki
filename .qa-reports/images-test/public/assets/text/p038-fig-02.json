@@ -1,0 +1,1311 @@
+{
+  "figureId": "p038-fig-02",
+  "items": [
+    {
+      "bbox": [
+        34.02,
+        48.55,
+        60.11,
+        55.05
+      ],
+      "font": "GriffithGothic-Black",
+      "origin": [
+        34.02,
+        53.8
+      ],
+      "size": 6.5,
+      "text": "Contents"
+    },
+    {
+      "bbox": [
+        34.02,
+        56.1,
+        77.97,
+        62.6
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        34.02,
+        61.3
+      ],
+      "size": 6.5,
+      "text": "Taking a history "
+    },
+    {
+      "bbox": [
+        79.59,
+        56.6,
+        85.4,
+        62.41
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        79.59,
+        61.3
+      ],
+      "size": 5.81,
+      "text": "26"
+    },
+    {
+      "bbox": [
+        34.02,
+        63.6,
+        64.43,
+        70.1
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        34.02,
+        68.8
+      ],
+      "size": 6.5,
+      "text": "Symptoms "
+    },
+    {
+      "bbox": [
+        66.04,
+        64.1,
+        72.04,
+        69.91
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        66.04,
+        68.8
+      ],
+      "size": 5.81,
+      "text": "28"
+    },
+    {
+      "bbox": [
+        34.02,
+        71.1,
+        81.66,
+        77.6
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        34.02,
+        76.3
+      ],
+      "size": 6.5,
+      "text": "Systemic enquiry "
+    },
+    {
+      "bbox": [
+        83.28,
+        71.6,
+        89.22,
+        77.41
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        83.28,
+        76.3
+      ],
+      "size": 5.81,
+      "text": "30"
+    },
+    {
+      "bbox": [
+        34.02,
+        78.6,
+        91.7,
+        85.1
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        34.02,
+        83.8
+      ],
+      "size": 6.5,
+      "text": "Physical examination "
+    },
+    {
+      "bbox": [
+        93.3,
+        79.1,
+        98.98,
+        84.91
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        93.3,
+        83.8
+      ],
+      "size": 5.81,
+      "text": "32"
+    },
+    {
+      "bbox": [
+        34.02,
+        86.1,
+        50.3,
+        92.6
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        34.02,
+        91.3
+      ],
+      "size": 6.5,
+      "text": "Signs "
+    },
+    {
+      "bbox": [
+        51.91,
+        86.6,
+        57.77,
+        92.41
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        51.91,
+        91.3
+      ],
+      "size": 5.81,
+      "text": "34"
+    },
+    {
+      "bbox": [
+        34.02,
+        96.43,
+        107.62,
+        102.93
+      ],
+      "font": "GriffithGothic-BoldItali",
+      "origin": [
+        34.02,
+        101.63
+      ],
+      "size": 6.5,
+      "text": "The cardiovascular system:"
+    },
+    {
+      "bbox": [
+        34.02,
+        103.93,
+        55.19,
+        110.43
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        34.02,
+        109.13
+      ],
+      "size": 6.5,
+      "text": "History "
+    },
+    {
+      "bbox": [
+        56.79,
+        104.43,
+        62.57,
+        110.25
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        56.79,
+        109.13
+      ],
+      "size": 5.81,
+      "text": "36"
+    },
+    {
+      "bbox": [
+        34.02,
+        111.43,
+        68.95,
+        117.93
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        34.02,
+        116.63
+      ],
+      "size": 6.5,
+      "text": "Examination "
+    },
+    {
+      "bbox": [
+        70.55,
+        111.93,
+        76.41,
+        117.75
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        70.55,
+        116.63
+      ],
+      "size": 5.81,
+      "text": "38"
+    },
+    {
+      "bbox": [
+        78.36,
+        111.93,
+        83.78,
+        117.75
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        78.36,
+        116.63
+      ],
+      "size": 5.81,
+      "text": "41"
+    },
+    {
+      "bbox": [
+        76.41,
+        112.56,
+        78.36,
+        117.6
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        76.41,
+        116.63
+      ],
+      "size": 5.03,
+      "text": "–"
+    },
+    {
+      "bbox": [
+        34.02,
+        118.93,
+        52.55,
+        125.43
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        34.02,
+        124.13
+      ],
+      "size": 6.5,
+      "text": "Pulses "
+    },
+    {
+      "bbox": [
+        54.16,
+        119.43,
+        60.16,
+        125.25
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        54.16,
+        124.13
+      ],
+      "size": 5.81,
+      "text": "42"
+    },
+    {
+      "bbox": [
+        34.02,
+        126.43,
+        111.85,
+        132.93
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        34.02,
+        131.63
+      ],
+      "size": 6.5,
+      "text": "The jugular venous pressure ("
+    },
+    {
+      "bbox": [
+        120.29,
+        126.43,
+        124.07,
+        132.93
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        120.29,
+        131.63
+      ],
+      "size": 6.5,
+      "text": ") "
+    },
+    {
+      "bbox": [
+        125.68,
+        126.93,
+        131.4,
+        132.75
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        125.68,
+        131.63
+      ],
+      "size": 5.81,
+      "text": "43"
+    },
+    {
+      "bbox": [
+        111.85,
+        127.56,
+        120.29,
+        132.6
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        111.85,
+        131.63
+      ],
+      "size": 5.03,
+      "text": "JVP"
+    },
+    {
+      "bbox": [
+        34.02,
+        133.93,
+        81.37,
+        140.43
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        34.02,
+        139.13
+      ],
+      "size": 6.5,
+      "text": "The heart sounds "
+    },
+    {
+      "bbox": [
+        82.98,
+        134.43,
+        89.17,
+        140.25
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        82.98,
+        139.13
+      ],
+      "size": 5.81,
+      "text": "44"
+    },
+    {
+      "bbox": [
+        34.02,
+        141.43,
+        82.08,
+        147.93
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        34.02,
+        146.63
+      ],
+      "size": 6.5,
+      "text": "Cardiac murmurs "
+    },
+    {
+      "bbox": [
+        83.68,
+        141.93,
+        89.78,
+        147.75
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        83.68,
+        146.63
+      ],
+      "size": 5.81,
+      "text": "46"
+    },
+    {
+      "bbox": [
+        34.02,
+        151.77,
+        98.1,
+        158.27
+      ],
+      "font": "GriffithGothic-BoldItali",
+      "origin": [
+        34.02,
+        156.97
+      ],
+      "size": 6.5,
+      "text": "The respiratory system:"
+    },
+    {
+      "bbox": [
+        34.02,
+        159.27,
+        55.19,
+        165.77
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        34.02,
+        164.47
+      ],
+      "size": 6.5,
+      "text": "History "
+    },
+    {
+      "bbox": [
+        56.79,
+        159.77,
+        62.97,
+        165.58
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        56.79,
+        164.47
+      ],
+      "size": 5.81,
+      "text": "48"
+    },
+    {
+      "bbox": [
+        34.02,
+        166.77,
+        68.95,
+        173.27
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        34.02,
+        171.97
+      ],
+      "size": 6.5,
+      "text": "Examination "
+    },
+    {
+      "bbox": [
+        70.55,
+        167.27,
+        76.6,
+        173.08
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        70.55,
+        171.97
+      ],
+      "size": 5.81,
+      "text": "50"
+    },
+    {
+      "bbox": [
+        78.55,
+        167.27,
+        84.21,
+        173.08
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        78.55,
+        171.97
+      ],
+      "size": 5.81,
+      "text": "53"
+    },
+    {
+      "bbox": [
+        76.6,
+        167.9,
+        78.55,
+        172.93
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        76.6,
+        171.97
+      ],
+      "size": 5.03,
+      "text": "–"
+    },
+    {
+      "bbox": [
+        34.02,
+        174.27,
+        101.91,
+        180.77
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        34.02,
+        179.47
+      ],
+      "size": 6.5,
+      "text": "Important presentations "
+    },
+    {
+      "bbox": [
+        103.51,
+        174.77,
+        109.49,
+        180.58
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        103.51,
+        179.47
+      ],
+      "size": 5.81,
+      "text": "54"
+    },
+    {
+      "bbox": [
+        34.02,
+        184.6,
+        110.78,
+        191.1
+      ],
+      "font": "GriffithGothic-BoldItali",
+      "origin": [
+        34.02,
+        189.8
+      ],
+      "size": 6.5,
+      "text": "The gastrointestinal system:"
+    },
+    {
+      "bbox": [
+        34.02,
+        192.1,
+        55.19,
+        198.6
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        34.02,
+        197.3
+      ],
+      "size": 6.5,
+      "text": "History "
+    },
+    {
+      "bbox": [
+        56.79,
+        192.6,
+        62.68,
+        198.42
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        56.79,
+        197.3
+      ],
+      "size": 5.81,
+      "text": "56"
+    },
+    {
+      "bbox": [
+        34.02,
+        199.6,
+        107.65,
+        206.1
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        34.02,
+        204.8
+      ],
+      "size": 6.5,
+      "text": "Gastrointestinal symptoms "
+    },
+    {
+      "bbox": [
+        109.24,
+        200.1,
+        115.22,
+        205.92
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        109.24,
+        204.8
+      ],
+      "size": 5.81,
+      "text": "58"
+    },
+    {
+      "bbox": [
+        34.02,
+        207.1,
+        111.99,
+        213.6
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        34.02,
+        212.3
+      ],
+      "size": 6.5,
+      "text": "Examination of the abdomen "
+    },
+    {
+      "bbox": [
+        113.6,
+        207.6,
+        119.77,
+        213.42
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        113.6,
+        212.3
+      ],
+      "size": 5.81,
+      "text": "60"
+    },
+    {
+      "bbox": [
+        34.02,
+        214.6,
+        144.95,
+        221.1
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        34.02,
+        219.8
+      ],
+      "size": 6.5,
+      "text": "The gastrointestinal system: examination "
+    },
+    {
+      "bbox": [
+        146.54,
+        215.1,
+        152.46,
+        220.92
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        146.54,
+        219.8
+      ],
+      "size": 5.81,
+      "text": "62"
+    },
+    {
+      "bbox": [
+        34.02,
+        224.94,
+        100.8,
+        231.44
+      ],
+      "font": "GriffithGothic-BoldItali",
+      "origin": [
+        34.02,
+        230.14
+      ],
+      "size": 6.5,
+      "text": "The neurological system:"
+    },
+    {
+      "bbox": [
+        34.02,
+        232.44,
+        55.19,
+        238.94
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        34.02,
+        237.64
+      ],
+      "size": 6.5,
+      "text": "History "
+    },
+    {
+      "bbox": [
+        56.79,
+        232.94,
+        62.89,
+        238.75
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        56.79,
+        237.64
+      ],
+      "size": 5.81,
+      "text": "64"
+    },
+    {
+      "bbox": [
+        34.02,
+        239.94,
+        137.29,
+        246.44
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        34.02,
+        245.14
+      ],
+      "size": 6.5,
+      "text": "Neurological examination of the upper "
+    },
+    {
+      "bbox": [
+        39.69,
+        247.44,
+        55.6,
+        253.94
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        39.69,
+        252.64
+      ],
+      "size": 6.5,
+      "text": "limbs "
+    },
+    {
+      "bbox": [
+        57.21,
+        247.94,
+        63.22,
+        253.75
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        57.21,
+        252.64
+      ],
+      "size": 5.81,
+      "text": "66"
+    },
+    {
+      "bbox": [
+        34.02,
+        254.94,
+        136.82,
+        261.44
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        34.02,
+        260.14
+      ],
+      "size": 6.5,
+      "text": "Neurological examination of the lower "
+    },
+    {
+      "bbox": [
+        39.69,
+        262.44,
+        55.6,
+        268.94
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        39.69,
+        267.64
+      ],
+      "size": 6.5,
+      "text": "limbs "
+    },
+    {
+      "bbox": [
+        57.21,
+        262.94,
+        63.3,
+        268.75
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        57.21,
+        267.64
+      ],
+      "size": 5.81,
+      "text": "68"
+    },
+    {
+      "bbox": [
+        34.02,
+        269.94,
+        103.36,
+        276.44
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        34.02,
+        275.14
+      ],
+      "size": 6.5,
+      "text": "Cranial nerve examination"
+    },
+    {
+      "bbox": [
+        103.35,
+        270.44,
+        111.71,
+        276.25
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        103.35,
+        275.14
+      ],
+      "size": 5.81,
+      "text": " 70"
+    },
+    {
+      "bbox": [
+        34.02,
+        277.44,
+        116.02,
+        283.94
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        34.02,
+        282.64
+      ],
+      "size": 6.5,
+      "text": "Cranial nerve lesions of the eye"
+    },
+    {
+      "bbox": [
+        116.02,
+        277.94,
+        124.15,
+        283.75
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        116.02,
+        282.64
+      ],
+      "size": 5.81,
+      "text": " 72"
+    },
+    {
+      "bbox": [
+        34.02,
+        284.94,
+        125.74,
+        291.44
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        34.02,
+        290.14
+      ],
+      "size": 6.5,
+      "text": "Musculoskeletal hand examination"
+    },
+    {
+      "bbox": [
+        125.74,
+        285.44,
+        133.72,
+        291.25
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        125.74,
+        290.14
+      ],
+      "size": 5.81,
+      "text": " 74"
+    },
+    {
+      "bbox": [
+        34.02,
+        295.27,
+        119.97,
+        301.77
+      ],
+      "font": "GriffithGothic-BoldItali",
+      "origin": [
+        34.02,
+        300.47
+      ],
+      "size": 6.5,
+      "text": "The peripheral vascular system:"
+    },
+    {
+      "bbox": [
+        34.02,
+        302.77,
+        68.95,
+        309.27
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        34.02,
+        307.97
+      ],
+      "size": 6.5,
+      "text": "Examination "
+    },
+    {
+      "bbox": [
+        70.55,
+        303.27,
+        76.29,
+        309.09
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        70.55,
+        307.97
+      ],
+      "size": 5.81,
+      "text": "78"
+    },
+    {
+      "bbox": [
+        34.02,
+        310.27,
+        56.67,
+        316.77
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        34.02,
+        315.47
+      ],
+      "size": 6.5,
+      "text": "Arterial "
+    },
+    {
+      "bbox": [
+        58.27,
+        310.77,
+        63.98,
+        316.59
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        58.27,
+        315.47
+      ],
+      "size": 5.81,
+      "text": "79"
+    },
+    {
+      "bbox": [
+        34.02,
+        317.77,
+        54.98,
+        324.27
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        34.02,
+        322.97
+      ],
+      "size": 6.5,
+      "text": "Venous "
+    },
+    {
+      "bbox": [
+        56.58,
+        318.27,
+        62.29,
+        324.09
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        56.58,
+        322.97
+      ],
+      "size": 5.81,
+      "text": "79"
+    },
+    {
+      "bbox": [
+        34.02,
+        328.11,
+        104.53,
+        334.61
+      ],
+      "font": "GriffithGothic-BoldItali",
+      "origin": [
+        34.02,
+        333.31
+      ],
+      "size": 6.5,
+      "text": "The genitourinary system:"
+    },
+    {
+      "bbox": [
+        34.02,
+        335.61,
+        55.19,
+        342.11
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        34.02,
+        340.81
+      ],
+      "size": 6.5,
+      "text": "History "
+    },
+    {
+      "bbox": [
+        56.79,
+        336.11,
+        63.04,
+        341.92
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        56.79,
+        340.81
+      ],
+      "size": 5.81,
+      "text": "80"
+    },
+    {
+      "bbox": [
+        34.02,
+        345.94,
+        64.52,
+        352.44
+      ],
+      "font": "GriffithGothic-BoldItali",
+      "origin": [
+        34.02,
+        351.14
+      ],
+      "size": 6.5,
+      "text": "The breast:"
+    },
+    {
+      "bbox": [
+        34.02,
+        353.44,
+        55.19,
+        359.94
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        34.02,
+        358.64
+      ],
+      "size": 6.5,
+      "text": "History "
+    },
+    {
+      "bbox": [
+        56.79,
+        353.94,
+        62.79,
+        359.75
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        56.79,
+        358.64
+      ],
+      "size": 5.81,
+      "text": "82"
+    },
+    {
+      "bbox": [
+        34.02,
+        360.94,
+        68.95,
+        367.44
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        34.02,
+        366.14
+      ],
+      "size": 6.5,
+      "text": "Examination "
+    },
+    {
+      "bbox": [
+        70.55,
+        361.44,
+        76.3,
+        367.25
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        70.55,
+        366.14
+      ],
+      "size": 5.81,
+      "text": "83"
+    },
+    {
+      "bbox": [
+        34.02,
+        371.28,
+        66.56,
+        377.78
+      ],
+      "font": "GriffithGothic-BoldItali",
+      "origin": [
+        34.02,
+        376.48
+      ],
+      "size": 6.5,
+      "text": "The thyroid:"
+    },
+    {
+      "bbox": [
+        34.02,
+        378.78,
+        68.95,
+        385.28
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        34.02,
+        383.98
+      ],
+      "size": 6.5,
+      "text": "Examination "
+    },
+    {
+      "bbox": [
+        70.55,
+        379.28,
+        76.73,
+        385.09
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        70.55,
+        383.98
+      ],
+      "size": 5.81,
+      "text": "84"
+    },
+    {
+      "bbox": [
+        34.02,
+        386.28,
+        126.84,
+        392.78
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        34.02,
+        391.48
+      ],
+      "size": 6.5,
+      "text": "Speech and higher mental function"
+    },
+    {
+      "bbox": [
+        126.84,
+        386.78,
+        135.53,
+        392.59
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        126.84,
+        391.48
+      ],
+      "size": 5.81,
+      "text": " 86"
+    },
+    {
+      "bbox": [
+        34.02,
+        393.78,
+        88.97,
+        400.28
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        34.02,
+        398.98
+      ],
+      "size": 6.5,
+      "text": "Movement disorders"
+    },
+    {
+      "bbox": [
+        88.96,
+        394.28,
+        97.35,
+        400.09
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        88.96,
+        398.98
+      ],
+      "size": 5.81,
+      "text": " 87"
+    },
+    {
+      "bbox": [
+        34.02,
+        401.28,
+        95.95,
+        407.78
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        34.02,
+        406.48
+      ],
+      "size": 6.5,
+      "text": "Psychiatric assessment"
+    },
+    {
+      "bbox": [
+        95.95,
+        401.78,
+        104.73,
+        407.59
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        95.95,
+        406.48
+      ],
+      "size": 5.81,
+      "text": " 88"
+    },
+    {
+      "bbox": [
+        34.02,
+        408.78,
+        144.3,
+        415.28
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        34.02,
+        413.98
+      ],
+      "size": 6.5,
+      "text": "Method and order for routine examination"
+    },
+    {
+      "bbox": [
+        144.25,
+        409.28,
+        153.02,
+        415.09
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        144.25,
+        413.98
+      ],
+      "size": 5.81,
+      "text": " 90"
+    }
+  ],
+  "sourcePage": 38
+}

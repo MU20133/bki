@@ -1,0 +1,1716 @@
+{
+  "figureId": "p017-fig-01",
+  "items": [
+    {
+      "bbox": [
+        24.1,
+        31.0,
+        254.07,
+        38.0
+      ],
+      "font": "GriffithGothic-LightItal",
+      "origin": [
+        24.1,
+        36.6
+      ],
+      "size": 7.0,
+      "text": "where exact measurement is not easy and the absence of it opens the mind to "
+    },
+    {
+      "bbox": [
+        24.1,
+        39.0,
+        225.46,
+        46.0
+      ],
+      "font": "GriffithGothic-LightItal",
+      "origin": [
+        24.1,
+        44.6
+      ],
+      "size": 7.0,
+      "text": "endless conjecture as to the efﬁ cacy of this or that form of treatment."
+    },
+    {
+      "bbox": [
+        225.56,
+        39.1,
+        226.86,
+        46.1
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        225.56,
+        44.6
+      ],
+      "size": 7.0,
+      "text": "’"
+    },
+    {
+      "bbox": [
+        203.86,
+        48.2,
+        239.75,
+        53.7
+      ],
+      "font": "GriffithGothic-LightItal",
+      "origin": [
+        203.86,
+        52.6
+      ],
+      "size": 5.5,
+      "text": "In Place of Fear"
+    },
+    {
+      "bbox": [
+        169.27,
+        48.28,
+        204.07,
+        53.78
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        169.27,
+        52.6
+      ],
+      "size": 5.5,
+      "text": "Aneurin Bevan, "
+    },
+    {
+      "bbox": [
+        239.83,
+        48.28,
+        242.24,
+        53.78
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        239.83,
+        52.6
+      ],
+      "size": 5.5,
+      "text": ", "
+    },
+    {
+      "bbox": [
+        251.27,
+        48.28,
+        252.29,
+        53.78
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        251.27,
+        52.6
+      ],
+      "size": 5.5,
+      "text": "."
+    },
+    {
+      "bbox": [
+        242.03,
+        48.66,
+        251.27,
+        53.58
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        242.03,
+        52.6
+      ],
+      "size": 4.92,
+      "text": "1952"
+    },
+    {
+      "bbox": [
+        262.42,
+        56.04,
+        272.42,
+        160.98
+      ],
+      "font": "GriffithGothic-Black",
+      "origin": [
+        270.49,
+        160.98
+      ],
+      "size": 10.0,
+      "text": "Thinking about medicine"
+    },
+    {
+      "bbox": [
+        19.85,
+        57.09,
+        26.27,
+        64.09
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        19.85,
+        62.58
+      ],
+      "size": 7.0,
+      "text": "A "
+    },
+    {
+      "bbox": [
+        38.72,
+        57.09,
+        228.57,
+        64.09
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        38.72,
+        62.58
+      ],
+      "size": 7.0,
+      "text": " is a quality-adjusted life year. One year of healthy life expectancy "
+    },
+    {
+      "bbox": [
+        250.99,
+        57.09,
+        254.05,
+        64.09
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        250.99,
+        62.58
+      ],
+      "size": 7.0,
+      "text": ", "
+    },
+    {
+      "bbox": [
+        234.28,
+        57.58,
+        236.78,
+        63.84
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        234.28,
+        62.58
+      ],
+      "size": 6.26,
+      "text": "1"
+    },
+    {
+      "bbox": [
+        228.85,
+        57.67,
+        232.21,
+        63.93
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        228.85,
+        62.58
+      ],
+      "size": 6.26,
+      "text": "="
+    },
+    {
+      "bbox": [
+        26.58,
+        58.25,
+        38.72,
+        63.67
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        26.58,
+        62.58
+      ],
+      "size": 5.42,
+      "text": "QALY"
+    },
+    {
+      "bbox": [
+        238.85,
+        58.25,
+        250.99,
+        63.67
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        238.85,
+        62.58
+      ],
+      "size": 5.42,
+      "text": "QALY"
+    },
+    {
+      "bbox": [
+        19.85,
+        65.09,
+        45.48,
+        72.09
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        19.85,
+        70.58
+      ],
+      "size": 7.0,
+      "text": "whereas "
+    },
+    {
+      "bbox": [
+        47.5,
+        65.09,
+        165.92,
+        72.09
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        47.5,
+        70.58
+      ],
+      "size": 7.0,
+      "text": " year of unhealthy life expectancy is worth "
+    },
+    {
+      "bbox": [
+        184.71,
+        65.09,
+        254.05,
+        72.09
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        184.71,
+        70.58
+      ],
+      "size": 7.0,
+      "text": ", the precise value falling "
+    },
+    {
+      "bbox": [
+        45.0,
+        65.58,
+        47.5,
+        71.84
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        45.0,
+        70.58
+      ],
+      "size": 6.26,
+      "text": "1"
+    },
+    {
+      "bbox": [
+        168.79,
+        65.58,
+        171.29,
+        71.84
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        168.79,
+        70.58
+      ],
+      "size": 6.26,
+      "text": "1"
+    },
+    {
+      "bbox": [
+        165.43,
+        65.67,
+        168.79,
+        71.93
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        165.43,
+        70.58
+      ],
+      "size": 6.26,
+      "text": "<"
+    },
+    {
+      "bbox": [
+        172.57,
+        66.25,
+        184.71,
+        71.67
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        172.57,
+        70.58
+      ],
+      "size": 5.42,
+      "text": "QALY"
+    },
+    {
+      "bbox": [
+        19.85,
+        73.09,
+        254.04,
+        80.09
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        19.85,
+        78.58
+      ],
+      "size": 7.0,
+      "text": "with progressively worsening quality of life. If an intervention means that you are "
+    },
+    {
+      "bbox": [
+        19.85,
+        81.09,
+        65.24,
+        88.09
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        19.85,
+        86.59
+      ],
+      "size": 7.0,
+      "text": "likely to live for "
+    },
+    {
+      "bbox": [
+        68.7,
+        81.09,
+        239.99,
+        88.09
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        68.7,
+        86.58
+      ],
+      "size": 7.0,
+      "text": " years in perfect health then that intervention would have a "
+    },
+    {
+      "bbox": [
+        65.4,
+        81.58,
+        68.7,
+        87.84
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        65.4,
+        86.58
+      ],
+      "size": 6.26,
+      "text": "8"
+    },
+    {
+      "bbox": [
+        240.15,
+        82.25,
+        252.29,
+        87.67
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        240.15,
+        86.58
+      ],
+      "size": 5.42,
+      "text": "QALY"
+    },
+    {
+      "bbox": [
+        19.85,
+        89.09,
+        43.99,
+        96.09
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        19.85,
+        94.58
+      ],
+      "size": 7.0,
+      "text": "value of "
+    },
+    {
+      "bbox": [
+        47.58,
+        89.09,
+        189.75,
+        96.09
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        47.58,
+        94.58
+      ],
+      "size": 7.0,
+      "text": ". If a new drug improves your quality of life from "
+    },
+    {
+      "bbox": [
+        193.4,
+        89.09,
+        194.71,
+        96.09
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        193.4,
+        94.58
+      ],
+      "size": 7.0,
+      "text": "."
+    },
+    {
+      "bbox": [
+        197.78,
+        89.09,
+        207.44,
+        96.09
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        197.78,
+        94.58
+      ],
+      "size": 7.0,
+      "text": " to "
+    },
+    {
+      "bbox": [
+        211.09,
+        89.09,
+        212.39,
+        96.09
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        211.09,
+        94.58
+      ],
+      "size": 7.0,
+      "text": "."
+    },
+    {
+      "bbox": [
+        215.23,
+        89.09,
+        227.26,
+        96.09
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        215.23,
+        94.58
+      ],
+      "size": 7.0,
+      "text": " for "
+    },
+    {
+      "bbox": [
+        233.73,
+        89.09,
+        254.05,
+        96.09
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        233.73,
+        94.58
+      ],
+      "size": 7.0,
+      "text": " years, "
+    },
+    {
+      "bbox": [
+        44.27,
+        89.58,
+        47.58,
+        95.84
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        44.27,
+        94.58
+      ],
+      "size": 6.26,
+      "text": "8"
+    },
+    {
+      "bbox": [
+        190.03,
+        89.58,
+        193.4,
+        95.84
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        190.03,
+        94.58
+      ],
+      "size": 6.26,
+      "text": "0"
+    },
+    {
+      "bbox": [
+        194.71,
+        89.58,
+        197.77,
+        95.84
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        194.71,
+        94.58
+      ],
+      "size": 6.26,
+      "text": "5"
+    },
+    {
+      "bbox": [
+        207.72,
+        89.58,
+        211.09,
+        95.84
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        207.72,
+        94.58
+      ],
+      "size": 6.26,
+      "text": "0"
+    },
+    {
+      "bbox": [
+        212.39,
+        89.58,
+        215.23,
+        95.84
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        212.39,
+        94.58
+      ],
+      "size": 6.26,
+      "text": "7"
+    },
+    {
+      "bbox": [
+        227.54,
+        89.58,
+        233.73,
+        95.84
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        227.54,
+        94.58
+      ],
+      "size": 6.26,
+      "text": "25"
+    },
+    {
+      "bbox": [
+        19.85,
+        97.09,
+        55.58,
+        104.09
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        19.85,
+        102.58
+      ],
+      "size": 7.0,
+      "text": "then it has a "
+    },
+    {
+      "bbox": [
+        67.35,
+        97.09,
+        94.09,
+        104.09
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        67.35,
+        102.58
+      ],
+      "size": 7.0,
+      "text": " value of ("
+    },
+    {
+      "bbox": [
+        97.46,
+        97.09,
+        98.76,
+        104.09
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        97.46,
+        102.58
+      ],
+      "size": 7.0,
+      "text": "."
+    },
+    {
+      "bbox": [
+        110.57,
+        97.09,
+        111.87,
+        104.09
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        110.57,
+        102.58
+      ],
+      "size": 7.0,
+      "text": "."
+    },
+    {
+      "bbox": [
+        114.94,
+        97.09,
+        117.14,
+        104.09
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        114.94,
+        102.58
+      ],
+      "size": 7.0,
+      "text": ")"
+    },
+    {
+      "bbox": [
+        133.11,
+        97.09,
+        254.05,
+        104.09
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        133.11,
+        102.58
+      ],
+      "size": 7.0,
+      "text": ". Based on the price of the intervention, the "
+    },
+    {
+      "bbox": [
+        94.09,
+        97.58,
+        97.46,
+        103.84
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        94.09,
+        102.58
+      ],
+      "size": 6.26,
+      "text": "0"
+    },
+    {
+      "bbox": [
+        98.76,
+        97.58,
+        101.6,
+        103.84
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        98.76,
+        102.58
+      ],
+      "size": 6.26,
+      "text": "7"
+    },
+    {
+      "bbox": [
+        107.2,
+        97.58,
+        110.57,
+        103.84
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        107.2,
+        102.58
+      ],
+      "size": 6.26,
+      "text": "0"
+    },
+    {
+      "bbox": [
+        111.87,
+        97.58,
+        114.94,
+        103.84
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        111.87,
+        102.58
+      ],
+      "size": 6.26,
+      "text": "5"
+    },
+    {
+      "bbox": [
+        120.5,
+        97.58,
+        126.68,
+        103.84
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        120.5,
+        102.58
+      ],
+      "size": 6.26,
+      "text": "25"
+    },
+    {
+      "bbox": [
+        130.04,
+        97.58,
+        133.11,
+        103.84
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        130.04,
+        102.58
+      ],
+      "size": 6.26,
+      "text": "5"
+    },
+    {
+      "bbox": [
+        117.14,
+        97.67,
+        120.5,
+        103.93
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        117.14,
+        102.58
+      ],
+      "size": 6.26,
+      "text": "≈"
+    },
+    {
+      "bbox": [
+        126.68,
+        97.67,
+        130.04,
+        103.93
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        126.68,
+        102.58
+      ],
+      "size": 6.26,
+      "text": "="
+    },
+    {
+      "bbox": [
+        103.0,
+        97.82,
+        107.47,
+        103.88
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        103.0,
+        102.58
+      ],
+      "size": 6.06,
+      "text": "Ω "
+    },
+    {
+      "bbox": [
+        55.21,
+        98.25,
+        67.35,
+        103.67
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        55.21,
+        102.58
+      ],
+      "size": 5.42,
+      "text": "QALY"
+    },
+    {
+      "bbox": [
+        19.84,
+        105.09,
+        40.57,
+        112.09
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        19.84,
+        110.58
+      ],
+      "size": 7.0,
+      "text": "cost of "
+    },
+    {
+      "bbox": [
+        57.48,
+        105.09,
+        106.0,
+        112.09
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        57.48,
+        110.58
+      ],
+      "size": 7.0,
+      "text": "can be calculated"
+    },
+    {
+      "bbox": [
+        107.04,
+        105.09,
+        254.05,
+        112.09
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        107.04,
+        110.58
+      ],
+      "size": 7.0,
+      "text": " Healthcare priorities can then be weighted towards "
+    },
+    {
+      "bbox": [
+        40.28,
+        105.58,
+        42.77,
+        111.84
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        40.28,
+        110.58
+      ],
+      "size": 6.26,
+      "text": "1"
+    },
+    {
+      "bbox": [
+        44.24,
+        106.25,
+        57.71,
+        111.67
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        44.24,
+        110.58
+      ],
+      "size": 5.42,
+      "text": "QALY "
+    },
+    {
+      "bbox": [
+        106.0,
+        106.25,
+        107.04,
+        111.67
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        106.0,
+        110.58
+      ],
+      "size": 5.42,
+      "text": "."
+    },
+    {
+      "bbox": [
+        19.85,
+        113.09,
+        45.45,
+        120.09
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        19.85,
+        118.58
+      ],
+      "size": 7.0,
+      "text": "low cost "
+    },
+    {
+      "bbox": [
+        57.57,
+        113.09,
+        214.15,
+        120.09
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        57.57,
+        118.58
+      ],
+      "size": 7.0,
+      "text": "s. The National Institute for Health and Care Excellence"
+    },
+    {
+      "bbox": [
+        230.36,
+        113.09,
+        252.28,
+        120.09
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        230.36,
+        118.58
+      ],
+      "size": 7.0,
+      "text": " consid-"
+    },
+    {
+      "bbox": [
+        45.43,
+        114.25,
+        57.57,
+        119.67
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        45.43,
+        118.58
+      ],
+      "size": 5.42,
+      "text": "QALY"
+    },
+    {
+      "bbox": [
+        214.14,
+        114.25,
+        230.36,
+        119.67
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        214.14,
+        118.58
+      ],
+      "size": 5.42,
+      "text": " (NICE)"
+    },
+    {
+      "bbox": [
+        19.85,
+        121.09,
+        112.36,
+        128.09
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        19.85,
+        126.58
+      ],
+      "size": 7.0,
+      "text": "ers that interventions for which "
+    },
+    {
+      "bbox": [
+        135.91,
+        121.09,
+        139.9,
+        128.09
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        135.91,
+        126.58
+      ],
+      "size": 7.0,
+      "text": "£"
+    },
+    {
+      "bbox": [
+        157.21,
+        121.09,
+        254.05,
+        128.09
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        157.21,
+        126.58
+      ],
+      "size": 7.0,
+      "text": " are cost-eff ective. However, as a "
+    },
+    {
+      "bbox": [
+        112.67,
+        121.58,
+        115.17,
+        127.84
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        112.67,
+        126.58
+      ],
+      "size": 6.26,
+      "text": "1"
+    },
+    {
+      "bbox": [
+        139.9,
+        121.58,
+        146.22,
+        127.84
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        139.9,
+        126.58
+      ],
+      "size": 6.26,
+      "text": "30"
+    },
+    {
+      "bbox": [
+        147.1,
+        121.58,
+        157.21,
+        127.84
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        147.1,
+        126.58
+      ],
+      "size": 6.26,
+      "text": "000"
+    },
+    {
+      "bbox": [
+        132.55,
+        121.67,
+        135.91,
+        127.93
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        132.55,
+        126.58
+      ],
+      "size": 6.26,
+      "text": "<"
+    },
+    {
+      "bbox": [
+        117.26,
+        122.25,
+        132.55,
+        127.67
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        117.26,
+        126.58
+      ],
+      "size": 5.42,
+      "text": "QALY="
+    },
+    {
+      "bbox": [
+        226.03,
+        128.98,
+        242.44,
+        135.98
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        226.03,
+        134.58
+      ],
+      "size": 7.0,
+      "text": "table "
+    },
+    {
+      "bbox": [
+        244.9,
+        128.98,
+        246.29,
+        135.98
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        244.9,
+        134.58
+      ],
+      "size": 7.0,
+      "text": "."
+    },
+    {
+      "bbox": [
+        19.85,
+        129.09,
+        136.82,
+        136.09
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        19.85,
+        134.58
+      ],
+      "size": 7.0,
+      "text": "practical application of utilitarian theory, "
+    },
+    {
+      "bbox": [
+        148.95,
+        129.09,
+        226.0,
+        136.09
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        148.95,
+        134.58
+      ],
+      "size": 7.0,
+      "text": "s remain open to criticism ("
+    },
+    {
+      "bbox": [
+        248.79,
+        129.09,
+        254.05,
+        136.09
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        248.79,
+        134.58
+      ],
+      "size": 7.0,
+      "text": "). "
+    },
+    {
+      "bbox": [
+        242.41,
+        129.58,
+        244.91,
+        135.84
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        242.41,
+        134.58
+      ],
+      "size": 6.26,
+      "text": "1"
+    },
+    {
+      "bbox": [
+        246.29,
+        129.58,
+        248.79,
+        135.84
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        246.29,
+        134.58
+      ],
+      "size": 6.26,
+      "text": "1"
+    },
+    {
+      "bbox": [
+        136.81,
+        130.25,
+        148.95,
+        135.67
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        136.81,
+        134.58
+      ],
+      "size": 5.42,
+      "text": "QALY"
+    },
+    {
+      "bbox": [
+        19.85,
+        137.09,
+        254.05,
+        144.09
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        19.85,
+        142.58
+      ],
+      "size": 7.0,
+      "text": "Remember that although for a clinician, time is unambiguous and quantiﬁ able, time "
+    },
+    {
+      "bbox": [
+        19.85,
+        145.09,
+        254.07,
+        152.09
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        19.85,
+        150.59
+      ],
+      "size": 7.0,
+      "text": "experienced by patients is more like literature than science: a minute might be a "
+    },
+    {
+      "bbox": [
+        19.85,
+        153.09,
+        112.04,
+        160.09
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        19.85,
+        158.59
+      ],
+      "size": 7.0,
+      "text": "chapter, a year a single sentence."
+    },
+    {
+      "bbox": [
+        112.04,
+        154.82,
+        113.62,
+        161.57
+      ],
+      "font": "OHCMSsymbols-Regular",
+      "origin": [
+        112.04,
+        158.58
+      ],
+      "size": 6.75,
+      "text": "3"
+    },
+    {
+      "bbox": [
+        19.85,
+        162.31,
+        36.04,
+        168.81
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        19.85,
+        167.57
+      ],
+      "size": 6.5,
+      "text": "Table "
+    },
+    {
+      "bbox": [
+        37.96,
+        162.31,
+        39.32,
+        168.81
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        37.96,
+        167.57
+      ],
+      "size": 6.5,
+      "text": "."
+    },
+    {
+      "bbox": [
+        35.63,
+        162.87,
+        37.96,
+        168.68
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        35.63,
+        167.57
+      ],
+      "size": 5.81,
+      "text": "1"
+    },
+    {
+      "bbox": [
+        39.32,
+        162.87,
+        41.65,
+        168.68
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        39.32,
+        167.57
+      ],
+      "size": 5.81,
+      "text": "1"
+    },
+    {
+      "bbox": [
+        41.65,
+        162.86,
+        135.87,
+        168.86
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        41.65,
+        167.57
+      ],
+      "size": 6.0,
+      "text": " The advantages and disadvantages of "
+    },
+    {
+      "bbox": [
+        145.9,
+        162.86,
+        148.34,
+        168.86
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        145.9,
+        167.57
+      ],
+      "size": 6.0,
+      "text": "s"
+    },
+    {
+      "bbox": [
+        135.5,
+        163.85,
+        145.9,
+        168.5
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        135.5,
+        167.57
+      ],
+      "size": 4.65,
+      "text": "QALY"
+    },
+    {
+      "bbox": [
+        21.97,
+        171.63,
+        56.1,
+        178.13
+      ],
+      "font": "GriffithGothic-Black",
+      "origin": [
+        21.97,
+        176.88
+      ],
+      "size": 6.5,
+      "text": "Advantages"
+    },
+    {
+      "bbox": [
+        112.68,
+        171.63,
+        154.61,
+        178.13
+      ],
+      "font": "GriffithGothic-Black",
+      "origin": [
+        112.68,
+        176.88
+      ],
+      "size": 6.5,
+      "text": "Disadvantages"
+    },
+    {
+      "bbox": [
+        21.97,
+        180.98,
+        99.27,
+        187.48
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        21.97,
+        186.08
+      ],
+      "size": 6.5,
+      "text": "Transparent societal decision "
+    },
+    {
+      "bbox": [
+        112.68,
+        180.98,
+        220.84,
+        187.48
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        112.68,
+        186.08
+      ],
+      "size": 6.5,
+      "text": "Focuses on slice (disease), not pie (health)"
+    },
+    {
+      "bbox": [
+        21.97,
+        188.48,
+        41.16,
+        194.98
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        21.97,
+        193.58
+      ],
+      "size": 6.5,
+      "text": "making"
+    },
+    {
+      "bbox": [
+        21.97,
+        197.67,
+        91.55,
+        204.17
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        21.97,
+        202.78
+      ],
+      "size": 6.5,
+      "text": "Common unit for diff erent "
+    },
+    {
+      "bbox": [
+        112.68,
+        197.67,
+        242.75,
+        204.17
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        112.68,
+        202.78
+      ],
+      "size": 6.5,
+      "text": "Based on a value judgement that living longer is a "
+    },
+    {
+      "bbox": [
+        21.97,
+        205.17,
+        57.84,
+        211.67
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        21.97,
+        210.28
+      ],
+      "size": 6.5,
+      "text": "interventions "
+    },
+    {
+      "bbox": [
+        112.68,
+        205.17,
+        162.91,
+        211.67
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        112.68,
+        210.28
+      ],
+      "size": 6.5,
+      "text": "measure of success"
+    },
+    {
+      "bbox": [
+        21.97,
+        214.37,
+        89.83,
+        220.87
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        21.97,
+        219.48
+      ],
+      "size": 6.5,
+      "text": "Allows cost-eff ectiveness "
+    },
+    {
+      "bbox": [
+        112.68,
+        214.37,
+        251.64,
+        220.87
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        112.68,
+        219.48
+      ],
+      "size": 6.5,
+      "text": "Quality of life assessment comes from general public, "
+    },
+    {
+      "bbox": [
+        21.97,
+        221.87,
+        42.64,
+        228.37
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        21.97,
+        226.98
+      ],
+      "size": 6.5,
+      "text": "analysis"
+    },
+    {
+      "bbox": [
+        112.68,
+        221.87,
+        170.93,
+        228.37
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        112.68,
+        226.98
+      ],
+      "size": 6.5,
+      "text": "not those with disease"
+    },
+    {
+      "bbox": [
+        21.97,
+        231.07,
+        106.57,
+        237.57
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        21.97,
+        236.18
+      ],
+      "size": 6.5,
+      "text": "Allows international comparison"
+    },
+    {
+      "bbox": [
+        112.69,
+        231.07,
+        157.88,
+        237.57
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        112.69,
+        236.18
+      ],
+      "size": 6.5,
+      "text": "Potentially ageist"
+    },
+    {
+      "bbox": [
+        162.74,
+        231.08,
+        246.42,
+        237.58
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        162.74,
+        236.18
+      ],
+      "size": 6.5,
+      "text": "the elderly always have less ‘life "
+    },
+    {
+      "bbox": [
+        157.87,
+        231.76,
+        162.74,
+        237.39
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        157.87,
+        236.18
+      ],
+      "size": 5.63,
+      "text": "—"
+    },
+    {
+      "bbox": [
+        112.68,
+        238.58,
+        162.98,
+        245.08
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        112.68,
+        243.69
+      ],
+      "size": 6.5,
+      "text": "expectancy’ to gain"
+    },
+    {
+      "bbox": [
+        112.68,
+        247.78,
+        246.86,
+        254.28
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        112.68,
+        252.88
+      ],
+      "size": 6.5,
+      "text": "Focus on outcomes, not process ie care, compassion"
+    }
+  ],
+  "sourcePage": 17
+}

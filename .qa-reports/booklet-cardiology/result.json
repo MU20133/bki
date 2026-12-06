@@ -1,0 +1,287 @@
+{
+  "input": {
+    "pdfPath": "Antiarrhythmic_Booklet.pdf",
+    "pages": 26,
+    "subject": "Cardiology and ECG interpretation",
+    "targetPages": 15
+  },
+  "figures": [
+    {
+      "id": "EDU-TOPUP-1",
+      "tier": "generated_svg",
+      "sectionId": "definition",
+      "listed": true,
+      "sha256": "784f925c1fc1f42cde15d5b537369aa7a3cd27f6f9652e0d9b268b256eebbfc6",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 1,
+      "overlap": 1,
+      "caption": "Definition — Cardiology and ECG interpretation"
+    },
+    {
+      "id": "EDU-TOPUP-2",
+      "tier": "generated_svg",
+      "sectionId": "at-a-glance",
+      "listed": true,
+      "sha256": "1176d66aa751825dfbda073f93c08790bc24d9c94bd44393573b9f080c9e2d7e",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 2,
+      "overlap": 3,
+      "caption": "At a Glance / Visual Infographic — Cardiology and ECG interpretation"
+    },
+    {
+      "id": "EDU-TOPUP-3",
+      "tier": "generated_svg",
+      "sectionId": "life-cycle-physiology",
+      "listed": true,
+      "sha256": "d4e7fe170b6f1862b1fa413714b51462382d3a656d8d9eeb17eeab857c5a7005",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 3,
+      "overlap": 3,
+      "caption": "Life Cycle or Physiology — Cardiology and ECG interpretation"
+    },
+    {
+      "id": "EDU-TOPUP-4",
+      "tier": "generated_svg",
+      "sectionId": "etiology-causes",
+      "listed": true,
+      "sha256": "f8dbf64c99b90e5249b7560952fded381bd2fce3a28fe7142261ee12b6a377b6",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 4,
+      "overlap": 2,
+      "caption": "Etiology and Causes — Cardiology and ECG interpretation"
+    },
+    {
+      "id": "EDU-TOPUP-5",
+      "tier": "generated_svg",
+      "sectionId": "classification-nomenclature",
+      "listed": true,
+      "sha256": "5b3fb7d0761ae5428ad6545b0c732fd3ae36f7e2ea5332c200ec3e6c3abe36c7",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 5,
+      "overlap": 2,
+      "caption": "Classification and Nomenclature — Cardiology and ECG interpretation"
+    },
+    {
+      "id": "EDU-TOPUP-6",
+      "tier": "generated_svg",
+      "sectionId": "mechanism-of-action",
+      "listed": true,
+      "sha256": "b04eef6831b93e143f1b7fbbb79e9d7d02253c0cffdc902e2e3c845f3374b800",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 6,
+      "overlap": 2,
+      "caption": "Mechanism of Action — Cardiology and ECG interpretation"
+    },
+    {
+      "id": "EDU-TOPUP-7",
+      "tier": "generated_svg",
+      "sectionId": "drugs-pharmacological-agents",
+      "listed": true,
+      "sha256": "eeaebe477af260fb16e3693e4a5928a03957d662075cd33d8e7fbce88a7ef4f2",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 7,
+      "overlap": 3,
+      "caption": "Drugs / Pharmacological Agents — Cardiology and ECG interpretation"
+    },
+    {
+      "id": "EDU-TOPUP-8",
+      "tier": "generated_svg",
+      "sectionId": "pharmacokinetics-adme",
+      "listed": true,
+      "sha256": "85894c1525775210db7f53ee29a29ba7bbfdf562305fb6ac088f91215bf12ac0",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 8,
+      "overlap": 2,
+      "caption": "Pharmacokinetics (ADME) — Cardiology and ECG interpretation"
+    },
+    {
+      "id": "EDU-TOPUP-9",
+      "tier": "generated_svg",
+      "sectionId": "pharmacodynamics",
+      "listed": true,
+      "sha256": "b90b0a02cb24fbcead66c658b44edbf8792692906b3ec37871462a879496ff8b",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 9,
+      "overlap": 1,
+      "caption": "Pharmacodynamics — Cardiology and ECG interpretation"
+    },
+    {
+      "id": "EDU-TOPUP-10",
+      "tier": "generated_svg",
+      "sectionId": "therapeutic-indications",
+      "listed": true,
+      "sha256": "ea98a806ae73ab290e1cc5f7d8f70475dbae57a2537bf3c27808d7fe9496f533",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 10,
+      "overlap": 2,
+      "caption": "Therapeutic Indications — Cardiology and ECG interpretation"
+    }
+  ],
+  "sections": [
+    {
+      "id": "definition",
+      "heading": "Definition",
+      "figures": 1,
+      "bodyChars": 42
+    },
+    {
+      "id": "at-a-glance",
+      "heading": "At a Glance / Visual Infographic",
+      "figures": 1,
+      "bodyChars": 44
+    },
+    {
+      "id": "life-cycle-physiology",
+      "heading": "Life Cycle or Physiology",
+      "figures": 1,
+      "bodyChars": 50
+    },
+    {
+      "id": "etiology-causes",
+      "heading": "Etiology and Causes",
+      "figures": 1,
+      "bodyChars": 41
+    },
+    {
+      "id": "classification-nomenclature",
+      "heading": "Classification and Nomenclature",
+      "figures": 1,
+      "bodyChars": 40
+    },
+    {
+      "id": "mechanism-of-action",
+      "heading": "Mechanism of Action",
+      "figures": 1,
+      "bodyChars": 43
+    },
+    {
+      "id": "drugs-pharmacological-agents",
+      "heading": "Drugs / Pharmacological Agents",
+      "figures": 1,
+      "bodyChars": 44
+    },
+    {
+      "id": "pharmacokinetics-adme",
+      "heading": "Pharmacokinetics (ADME)",
+      "figures": 1,
+      "bodyChars": 50
+    },
+    {
+      "id": "pharmacodynamics",
+      "heading": "Pharmacodynamics",
+      "figures": 1,
+      "bodyChars": 51
+    },
+    {
+      "id": "therapeutic-indications",
+      "heading": "Therapeutic Indications",
+      "figures": 1,
+      "bodyChars": 41
+    },
+    {
+      "id": "contraindications-cautions",
+      "heading": "Contraindications and Cautions",
+      "figures": 0,
+      "bodyChars": 41
+    },
+    {
+      "id": "adverse-drug-reactions",
+      "heading": "Adverse Drug Reactions",
+      "figures": 0,
+      "bodyChars": 42
+    },
+    {
+      "id": "drug-interactions",
+      "heading": "Drug Interactions",
+      "figures": 0,
+      "bodyChars": 40
+    },
+    {
+      "id": "therapeutic-monitoring",
+      "heading": "Therapeutic Monitoring",
+      "figures": 0,
+      "bodyChars": 43
+    },
+    {
+      "id": "special-populations",
+      "heading": "Special Populations",
+      "figures": 0,
+      "bodyChars": 74
+    },
+    {
+      "id": "overdose-toxicity",
+      "heading": "Overdose and Toxicity Management",
+      "figures": 0,
+      "bodyChars": 51
+    },
+    {
+      "id": "quick-summary",
+      "heading": "Quick Summary",
+      "figures": 0,
+      "bodyChars": 183
+    },
+    {
+      "id": "self-test-mcq",
+      "heading": "Self-test: 10 MCQs with Answer and Explanation",
+      "figures": 0,
+      "bodyChars": 120
+    }
+  ],
+  "imageAudit": {
+    "images": 28,
+    "broken": 0,
+    "failures": []
+  },
+  "pdfAudit": {
+    "filename": "cardiology-and-ecg-interpretation-publication.pdf",
+    "bytes": 7894829,
+    "numPages": 15,
+    "ink": [
+      0.434,
+      0.284,
+      0.336,
+      0.222,
+      0.401,
+      0.275,
+      0.289,
+      0.353,
+      0.142,
+      0.171,
+      0.161,
+      0.133,
+      0.184,
+      0.098,
+      0.212
+    ]
+  },
+  "qa": {
+    "pass": true,
+    "visuals": 10,
+    "texts": 26,
+    "blockers": []
+  },
+  "artifacts": {
+    "htmlChars": 88646,
+    "pdfBytes": 7894829
+  }
+}

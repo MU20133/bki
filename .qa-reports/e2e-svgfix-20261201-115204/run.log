@@ -1,0 +1,162 @@
+{
+  "input": {
+    "pdfPath": "Antiarrhythmic_Booklet.pdf",
+    "pages": 26,
+    "subject": "Antiarrhythmic drugs",
+    "targetPages": 15
+  },
+  "qa": {
+    "pass": true,
+    "visuals": 8,
+    "texts": 26,
+    "blockers": []
+  },
+  "imageAudit": {
+    "images": 26,
+    "broken": 0,
+    "failures": []
+  },
+  "pdf": {
+    "filename": "depolarised-ischaemic-tissue-conduction-slowing-esmolol-aten-publication.pdf",
+    "numPages": 15,
+    "bytes": 12489446,
+    "inkMin": 0.089,
+    "inkMax": 0.507
+  },
+  "figures": [
+    {
+      "id": "EDU-TOPUP-1",
+      "tier": "generated_svg",
+      "sectionId": "definition",
+      "listed": true,
+      "sha256": "e8a904f8e8e0c29b7d0fb63733325d2ace9b450268440b2d930d497ed40aa8ef",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 1,
+      "overlap": 3,
+      "caption": "Definition — Antiarrhythmic drugs"
+    },
+    {
+      "id": "EDU-TOPUP-2",
+      "tier": "generated_svg",
+      "sectionId": "at-a-glance",
+      "listed": true,
+      "sha256": "b137bc80edc86a778cc0cad79f339400ceb2790b7d7ffa414f16e76cd960310d",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 2,
+      "overlap": 4,
+      "caption": "At a Glance / Visual Infographic — Antiarrhythmic drugs"
+    },
+    {
+      "id": "EDU-TOPUP-3",
+      "tier": "generated_svg",
+      "sectionId": "life-cycle-physiology",
+      "listed": true,
+      "sha256": "3964a123e05ef769cd17fbc4152f5fd2d73989ae6e91d4bdd9094f7c3a557c9c",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 3,
+      "overlap": 4,
+      "caption": "Life Cycle or Physiology — Antiarrhythmic drugs"
+    },
+    {
+      "id": "EDU-TOPUP-4",
+      "tier": "generated_svg",
+      "sectionId": "etiology-causes",
+      "listed": true,
+      "sha256": "74521437993f16a44b310c0cf27d1ab8f4d6ae0514a6891899be41d42246b03c",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 4,
+      "overlap": 3,
+      "caption": "Etiology and Causes — Antiarrhythmic drugs"
+    },
+    {
+      "id": "EDU-TOPUP-5",
+      "tier": "generated_svg",
+      "sectionId": "classification-nomenclature",
+      "listed": true,
+      "sha256": "9de1533671cbadad72c8d1e1e2e62c92cc0a6512e9ff39d2549a28bb1e80b083",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 5,
+      "overlap": 3,
+      "caption": "Classification and Nomenclature — Antiarrhythmic drugs"
+    },
+    {
+      "id": "EDU-TOPUP-6",
+      "tier": "generated_svg",
+      "sectionId": "mechanism-of-action",
+      "listed": true,
+      "sha256": "6127476efbf24952203eb5d80a6b377394a9f35805ef144f43b9a818b5958797",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 6,
+      "overlap": 3,
+      "caption": "Mechanism of Action — Antiarrhythmic drugs"
+    },
+    {
+      "id": "EDU-TOPUP-7",
+      "tier": "generated_svg",
+      "sectionId": "drugs-pharmacological-agents",
+      "listed": true,
+      "sha256": "f6c898f87dba77702fc260a5a9581b045204abaeb24ecc9cb86d6edb93ab2496",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 7,
+      "overlap": 4,
+      "caption": "Drugs / Pharmacological Agents — Antiarrhythmic drugs"
+    },
+    {
+      "id": "EDU-TOPUP-8",
+      "tier": "generated_svg",
+      "sectionId": "pharmacokinetics-adme",
+      "listed": true,
+      "sha256": "1a79e4fdd4cc103db3c71d62c2d076225f6a2e95574c1910763bb5f5c1891d15",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 8,
+      "overlap": 3,
+      "caption": "Pharmacokinetics (ADME) — Antiarrhythmic drugs"
+    }
+  ],
+  "sectionsWithFigures": [
+    "definition:1",
+    "at-a-glance:1",
+    "life-cycle-physiology:1",
+    "etiology-causes:1",
+    "classification-nomenclature:1",
+    "mechanism-of-action:1",
+    "drugs-pharmacological-agents:1",
+    "pharmacokinetics-adme:1"
+  ],
+  "bodyChars": [
+    1050,
+    980,
+    860,
+    716,
+    737,
+    840,
+    898,
+    860,
+    640,
+    749,
+    850,
+    1024,
+    1007,
+    1025,
+    871,
+    1018,
+    1393,
+    1160
+  ]
+}

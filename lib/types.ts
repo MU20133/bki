@@ -20,6 +20,35 @@ export const TARGET_PAGE_MAX = TARGET_PAGE_COUNTS[TARGET_PAGE_COUNTS.length - 1]
 export const MAX_SOURCE_PAGES = 120
 export const MAX_SOURCE_BYTES = 80 * 1024 * 1024
 
+/**
+ * Booklet-wide image budget. The pipeline approves at most these and the renderers
+ * must never place more than one clinical image per page.
+ */
+export const MAX_BOOKLET_IMAGES = 10
+export const MIN_BOOKLET_IMAGES = 1
+export const MAX_IMAGES_PER_PAGE = 3
+
+/** An approved image bound to the exact section/paragraph it must illustrate. */
+export type FigureBinding = {
+  figureId: string
+  sectionId: string
+  paragraphId: string
+  sectionIndex: number
+  paragraphIndex: number
+  concept: string
+  topicScore: number
+  paragraphScore: number
+  score: number
+  caption: string
+  alt: string
+  /** Topic × paragraph alignment strength, used to rank competing assignments. */
+  paragraphAlignmentScore?: number
+}
+
+/** Highest placement count an individual image may occupy in the booklet. */
+export const figureBindingKey = (binding: { figureId: string; paragraphId: string }) =>
+  `${binding.figureId}|${binding.paragraphId}`
+
 /** A single hard ceiling shared by the composer, renderer and every exporter. */
 export function clampPageCount(value: unknown): number {
   const number = typeof value === 'number' ? value : Number(value)
@@ -36,6 +65,8 @@ export type Language = (typeof LANGUAGES)[number]['value']
 
 export type PageText = {
   page: number
+  /** Source page number before exclusion re-indexing, when the pages were filtered. */
+  originalPage?: number
   text: string
   hasImages: boolean
   foot: string
@@ -120,16 +151,156 @@ export type DesignSpec = {
   fonts?: Record<string, string>
 }
 
+// Visual classification of a figure; mirrors the keys used by
+// figure-render-rules.ts and the retrieval layer.
+export type FigureClass =
+  | 'clinical_photo'
+  | 'ecg_waveform'
+  | 'radiology'
+  | 'diagram_algo'
+  | 'ambiguous'
+
+/** Diagnostic image family of a retrieved figure. */
+export type MedicalFigureType =
+  | 'ecg'
+  | 'echo'
+  | 'xray'
+  | 'ct'
+  | 'mri'
+  | 'ultrasound'
+  | 'pathology'
+      | 'scope'
+  | 'other'
+  // Uppercase manifest/retrieval values.
+  | 'CLINICAL_PHOTO'
+  | 'ECG_DIAGNOSTIC_TRACING'
+  | 'RADIOLOGY'
+  | 'MEDICAL_DIAGRAM'
+  | 'OTHER_MEDICAL'
+  | 'EEG_TRACING'
+  | 'EMG_NCS_TRACING'
+  | 'RESPIRATORY_CURVE'
+  | 'CARDIOVASCULAR_TRACING'
+  | 'ECHOCARDIOGRAM'
+  | 'HEMODYNAMIC_TRACING'
+  | 'XRAY_IMAGE'
+  | 'CT_MRI_SLICE'
+  | 'ULTRASOUND_IMAGE'
+  | 'ANGIOGRAPHY_IMAGE'
+  | 'HISTOPATHOLOGY_SLIDE'
+  | 'CYTOLOGY_IMAGE'
+  | 'GENERAL_MEDICAL_DIAGRAM'
+  | 'ANATOMICAL'
+  | 'INFOGRAPHIC'
+  // Uppercase manifest/retrieval values.
+  | 'CLINICAL_PHOTO'
+  | 'ECG_DIAGNOSTIC_TRACING'
+  | 'RADIOLOGY'
+  | 'MEDICAL_DIAGRAM'
+  | 'OTHER_MEDICAL'
+  | 'EEG_TRACING'
+  | 'EMG_NCS_TRACING'
+  | 'RESPIRATORY_CURVE'
+  | 'CARDIOVASCULAR_TRACING'
+  | 'ECHOCARDIOGRAM'
+  | 'HEMODYNAMIC_TRACING'
+  | 'XRAY_IMAGE'
+  | 'CT_MRI_SLICE'
+  | 'ULTRASOUND_IMAGE'
+  | 'ANGIOGRAPHY_IMAGE'
+  | 'HISTOPATHOLOGY_SLIDE'
+  | 'CYTOLOGY_IMAGE'
+  | 'GENERAL_MEDICAL_DIAGRAM'
+
+/** Wire shape accepted by the reference-image retrieval layer. */
+export type FigureWire = {
+  id: string
+  src: string
+  caption: string
+  topic: string
+  medicalFigureType?: MedicalFigureType
+  visualCategory?: string
+  width?: number
+  height?: number
+  sha256?: string
+  provenance?: {
+    sourceReference?: number
+    sourcePage?: number
+    sourceUrl?: string
+    originalCaption?: string
+    figureId?: string
+    publicationTitle?: string
+    copyright?: string
+    captionSource?: string
+    generator?: string
+  }
+}
+
 export type Figure = {
   id: string
   reference: 1 | 2
   page: number
   dataUrl: string
+  /** Inline SVG markup for generated SVG figures. */
+  svg?: string
   width: number
   height: number
   context: string
+  /** Retrieval tier (e.g. extracted_reference / generated_svg). */
+  tier?: string
+  /** Source file the image came from. */
+  sourceFileId?: string
+  sourceFileVersion?: string
+  /** Source slot inside the document (1..n). */
+  sourceSlot?: number | string
+  source?: string
+  sourceContentHash?: string
+  topic?: string
+  caption?: string
+  figureLabel?: string
+  alt?: string
+  sha256?: string
+  provenance?: FigureWire['provenance']
+  classification?: FigureClass
+  imageClass?: FigureClass
+  classificationConfidence?: number
+  visualCategory?: string
+  medicalFigureType?: MedicalFigureType
+  /** Human-readable licence/rights text exactly as supplied. */
+  license?: string
+  /** True when generated locally as SVG layout furniture. */
+  generatedSvg?: boolean
+  colorMode?: 'color' | 'grayscale'
+  bookletId?: string
+  pdfObjectType?: string
+  ocrText?: string
+  nearbyText?: string
+  visualContent?: string
+  /** 0-1 alignment strength when bound to a specific paragraph. */
+  /** Section anchor the figure was bound to (when applicable). */
+  sectionId?: string
+  /** Explicit renderable source, when the caller used one instead of a data URL. */
+  src?: string
+  /** Generator/model that produced the figure, when known. */
+  generator?: string
+  relevanceScore?: number
 }
 
+/**
+ * Renderable source for a figure. Prefers an explicit `src`, then a data URL.
+ * Never fabricates a URL: returns an empty string when neither exists so callers
+ * can reject the figure instead of silently showing a placeholder.
+ */
+export function figureImageSrc(figure: Partial<Figure> & { src?: string }): string {
+  const explicit = (figure.src ?? '').trim()
+  if (explicit) return explicit
+  return (figure.dataUrl ?? '').trim()
+}
+
+/** Diagnostic image family of a figure, when the source supplied one. */
+export function medicalFigureTypeOf(figure: Pick<Figure, 'medicalFigureType'>): MedicalFigureType | undefined {
+  return figure.medicalFigureType
+}
 export type Passage = {
   reference: 1 | 2
   page: number
@@ -159,10 +330,16 @@ export type Verification = {
 }
 
 export type DocSection = {
+  /** Stable anchor id used by the asset binding engine (e.g. sec-01). */
+  id?: string
   heading: string
   body: string
   sources: { reference: 1 | 2; page: number }[]
   figureIds: string[]
+  /** Paragraph-level placement for the approved figures of this section. */
+  figureBindings?: FigureBinding[]
+  /** Set when the section has no substantive numbered source; rendered once. */
+  evidence?: 'limited' | 'conflicting'
 }
 
 export type LifeCycleStage = {
@@ -187,6 +364,8 @@ export type GeneratedDocument = {
   figureCaptions: { id: string; caption: string; alt: string }[]
   ref2Evidence: { page: number; quote: string }[]
   lifeCycle?: LifeCycleData
+  /** Flat list of every approved, paragraph-bound image in reading order. */
+  imageAssignments?: FigureBinding[]
 }
 
 export type TestStatus = 'pass' | 'warn' | 'fail' | 'na'

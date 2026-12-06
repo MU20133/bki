@@ -1,0 +1,52 @@
+{
+  "excluded": [
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 14.17,
+      "reason": "too-small",
+      "sourcePage": 252,
+      "width": 38.27,
+      "x": -14.17,
+      "y": 226.18
+    }
+  ],
+  "failedPages": [],
+  "gate": {
+    "checksumMismatches": [],
+    "contactSheet": "C:/Users/Dr.Mutaz Elibrahim/Desktop/ai-project/bki-booklet/.qa-reports/images-fixed/sample-sheet.png",
+    "counts": {
+      "ambiguous": 0,
+      "clinical_photo": 2,
+      "diagram_algo": 0,
+      "ecg_waveform": 0,
+      "radiology": 0
+    },
+    "decodeFailures": [],
+    "extraLabels": [],
+    "failedPages": [],
+    "failures": [],
+    "lowDpi": [],
+    "missingCaptions": [],
+    "missingFiles": [],
+    "ok": true,
+    "sampleFailures": [],
+    "samples": [
+      {
+        "classification": "clinical_photo",
+        "figureId": "p012-fig-01",
+        "filePath": "assets/processed/p012-fig-01.png",
+        "height": 1370,
+        "width": 970
+      },
+      {
+        "classification": "clinical_photo",
+        "figureId": "fig-5-28",
+        "filePath": "assets/processed/fig-5-28.png",
+        "height": 1899,
+        "width": 201
+      }
+    ],
+    "warnings": []
+  }
+}

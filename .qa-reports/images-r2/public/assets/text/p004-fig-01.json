@@ -1,0 +1,291 @@
+{
+  "figureId": "p004-fig-01",
+  "items": [
+    {
+      "bbox": [
+        28.35,
+        401.09,
+        47.84,
+        408.59
+      ],
+      "font": "GriffithGothic-Black",
+      "origin": [
+        28.35,
+        407.14
+      ],
+      "size": 7.5,
+      "text": "Drugs"
+    },
+    {
+      "bbox": [
+        199.35,
+        411.57,
+        254.6,
+        418.57
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        199.35,
+        417.17
+      ],
+      "size": 7.0,
+      "text": "non-pregnant adult"
+    },
+    {
+      "bbox": [
+        28.6,
+        411.67,
+        199.89,
+        418.67
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        28.6,
+        417.17
+      ],
+      "size": 7.0,
+      "text": "Except where otherwise stated, recommendations are for the "
+    },
+    {
+      "bbox": [
+        48.18,
+        419.57,
+        100.86,
+        426.57
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        48.18,
+        425.17
+      ],
+      "size": 7.0,
+      "text": "not breastfeeding "
+    },
+    {
+      "bbox": [
+        168.02,
+        419.57,
+        244.44,
+        426.57
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        168.02,
+        425.17
+      ],
+      "size": 7.0,
+      "text": " renal and hepatic function"
+    },
+    {
+      "bbox": [
+        28.6,
+        419.68,
+        48.45,
+        426.68
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        28.6,
+        425.17
+      ],
+      "size": 7.0,
+      "text": "who is "
+    },
+    {
+      "bbox": [
+        100.58,
+        419.68,
+        168.02,
+        426.68
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        100.58,
+        425.17
+      ],
+      "size": 7.0,
+      "text": "and who has reasonable"
+    },
+    {
+      "bbox": [
+        244.44,
+        419.68,
+        245.74,
+        426.68
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        244.44,
+        425.17
+      ],
+      "size": 7.0,
+      "text": "."
+    },
+    {
+      "bbox": [
+        28.6,
+        429.66,
+        256.37,
+        436.66
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        28.6,
+        435.16
+      ],
+      "size": 7.0,
+      "text": "We have made every eff ort to check this text, but it is still possible that drug or "
+    },
+    {
+      "bbox": [
+        28.6,
+        437.66,
+        117.28,
+        444.66
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        28.6,
+        443.16
+      ],
+      "size": 7.0,
+      "text": "other errors have been missed. "
+    },
+    {
+      "bbox": [
+        126.93,
+        437.66,
+        256.37,
+        444.66
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        126.93,
+        443.16
+      ],
+      "size": 7.0,
+      "text": " makes no representation, express or implied, "
+    },
+    {
+      "bbox": [
+        117.34,
+        438.82,
+        126.93,
+        444.24
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        117.34,
+        443.16
+      ],
+      "size": 5.42,
+      "text": "OUP"
+    },
+    {
+      "bbox": [
+        28.6,
+        445.66,
+        254.64,
+        452.66
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        28.6,
+        451.16
+      ],
+      "size": 7.0,
+      "text": "that doses are correct. Readers are urged to check with the most up to date prod-"
+    },
+    {
+      "bbox": [
+        28.6,
+        453.66,
+        256.35,
+        460.66
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        28.6,
+        459.16
+      ],
+      "size": 7.0,
+      "text": "uct information, codes of conduct, and safety regulations. The authors and the "
+    },
+    {
+      "bbox": [
+        28.6,
+        461.66,
+        256.37,
+        468.66
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        28.6,
+        467.16
+      ],
+      "size": 7.0,
+      "text": "publishers do not accept responsibility or legal liability for any errors in the text, "
+    },
+    {
+      "bbox": [
+        28.6,
+        469.66,
+        193.76,
+        476.66
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        28.6,
+        475.16
+      ],
+      "size": 7.0,
+      "text": "or for the misuse or misapplication of material in this work."
+    },
+    {
+      "bbox": [
+        28.6,
+        479.65,
+        99.2,
+        486.65
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        28.6,
+        485.14
+      ],
+      "size": 7.0,
+      "text": "For updates/corrections, "
+    },
+    {
+      "bbox": [
+        99.18,
+        480.75,
+        108.03,
+        486.24
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        99.18,
+        485.14
+      ],
+      "size": 5.49,
+      "text": "see "
+    },
+    {
+      "bbox": [
+        108.01,
+        480.75,
+        237.74,
+        486.24
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        108.01,
+        485.14
+      ],
+      "size": 5.49,
+      "text": "http://www.oup.co.uk/academic/series/oxhmed/updates/"
+    }
+  ],
+  "sourcePage": 4
+}

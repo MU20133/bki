@@ -1,0 +1,69 @@
+{
+  "excluded": [],
+  "failedPages": [],
+  "gate": {
+    "checksumMismatches": [],
+    "contactSheet": "C:/Users/Dr.Mutaz Elibrahim/Desktop/ai-project/bki-booklet/.qa-reports/images-r2-fail/.qa-reports/images/sample-sheet.png",
+    "counts": {
+      "ambiguous": 4,
+      "clinical_photo": 0,
+      "diagram_algo": 1,
+      "ecg_waveform": 0,
+      "radiology": 1
+    },
+    "decodeFailures": [],
+    "extraLabels": [],
+    "failedPages": [],
+    "failures": [],
+    "lowDpi": [],
+    "missingCaptions": [],
+    "missingFiles": [],
+    "ok": true,
+    "sampleFailures": [],
+    "samples": [
+      {
+        "classification": "radiology",
+        "figureId": "p014-fig-02",
+        "filePath": "assets/processed/p014-fig-02.png",
+        "height": 731,
+        "width": 982
+      },
+      {
+        "classification": "diagram_algo",
+        "figureId": "p016-fig-02",
+        "filePath": "assets/processed/p016-fig-02.png",
+        "height": 580,
+        "width": 982
+      },
+      {
+        "classification": "ambiguous",
+        "figureId": "fig-1-1",
+        "filePath": "assets/processed/fig-1-1.png",
+        "height": 64,
+        "width": 40
+      },
+      {
+        "classification": "ambiguous",
+        "figureId": "p014-fig-03",
+        "filePath": "assets/processed/p014-fig-03.png",
+        "height": 72,
+        "width": 107
+      },
+      {
+        "classification": "ambiguous",
+        "figureId": "p016-fig-01",
+        "filePath": "assets/processed/p016-fig-01.png",
+        "height": 72,
+        "width": 107
+      },
+      {
+        "classification": "ambiguous",
+        "figureId": "fig-1-2",
+        "filePath": "assets/processed/fig-1-2.png",
+        "height": 764,
+        "width": 982
+      }
+    ],
+    "warnings": []
+  }
+}

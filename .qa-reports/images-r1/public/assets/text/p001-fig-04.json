@@ -1,0 +1,36 @@
+{
+  "figureId": "p001-fig-04",
+  "items": [
+    {
+      "bbox": [
+        324.26,
+        197.01,
+        426.7,
+        207.49
+      ],
+      "font": "LiberationSans-Bold",
+      "origin": [
+        324.26,
+        205.5
+      ],
+      "size": 9.38,
+      "text": "Clopidogrel, Ticagrelor"
+    },
+    {
+      "bbox": [
+        324.26,
+        210.51,
+        413.13,
+        219.14
+      ],
+      "font": "LiberationSans",
+      "origin": [
+        324.26,
+        217.5
+      ],
+      "size": 7.73,
+      "text": "Block platelet aggregation"
+    }
+  ],
+  "sourcePage": 1
+}

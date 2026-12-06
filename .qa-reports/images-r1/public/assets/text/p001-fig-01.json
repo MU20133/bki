@@ -1,0 +1,396 @@
+{
+  "figureId": "p001-fig-01",
+  "items": [
+    {
+      "bbox": [
+        45.75,
+        95.71,
+        155.55,
+        109.95
+      ],
+      "font": "LiberationSans-Bold",
+      "origin": [
+        45.75,
+        107.25
+      ],
+      "size": 12.75,
+      "text": "Antianginal Drugs"
+    },
+    {
+      "bbox": [
+        316.01,
+        95.71,
+        438.57,
+        109.95
+      ],
+      "font": "LiberationSans-Bold",
+      "origin": [
+        316.01,
+        107.25
+      ],
+      "size": 12.75,
+      "text": "Antiplatelet Therapy"
+    },
+    {
+      "bbox": [
+        45.75,
+        113.14,
+        131.27,
+        120.68
+      ],
+      "font": "LiberationSans-Bold",
+      "origin": [
+        45.75,
+        119.25
+      ],
+      "size": 6.75,
+      "text": "S U P P LY V S D E M A N D"
+    },
+    {
+      "bbox": [
+        316.01,
+        113.14,
+        414.64,
+        120.68
+      ],
+      "font": "LiberationSans-Bold",
+      "origin": [
+        316.01,
+        119.25
+      ],
+      "size": 6.75,
+      "text": "P R E V E N T T H R O M B O S I S"
+    },
+    {
+      "bbox": [
+        45.75,
+        128.55,
+        87.67,
+        136.51
+      ],
+      "font": "LiberationSans-Bold",
+      "origin": [
+        45.75,
+        135.0
+      ],
+      "size": 7.12,
+      "text": "NITRATES"
+    },
+    {
+      "bbox": [
+        316.01,
+        128.55,
+        350.76,
+        136.51
+      ],
+      "font": "LiberationSans-Bold",
+      "origin": [
+        316.01,
+        135.0
+      ],
+      "size": 7.12,
+      "text": "ASPIRIN"
+    },
+    {
+      "bbox": [
+        54.0,
+        144.51,
+        164.45,
+        154.99
+      ],
+      "font": "LiberationSans-Bold",
+      "origin": [
+        54.0,
+        153.0
+      ],
+      "size": 9.38,
+      "text": "Nitroglycerin, Isosorbide"
+    },
+    {
+      "bbox": [
+        324.26,
+        144.51,
+        393.01,
+        154.99
+      ],
+      "font": "LiberationSans-Bold",
+      "origin": [
+        324.26,
+        153.0
+      ],
+      "size": 9.38,
+      "text": "COX-1 Inhibitor"
+    },
+    {
+      "bbox": [
+        54.0,
+        158.01,
+        178.91,
+        166.64
+      ],
+      "font": "LiberationSans",
+      "origin": [
+        54.0,
+        165.0
+      ],
+      "size": 7.73,
+      "text": "Donate NO · vasodilation · tolerance"
+    },
+    {
+      "bbox": [
+        324.26,
+        158.01,
+        443.14,
+        166.64
+      ],
+      "font": "LiberationSans",
+      "origin": [
+        324.26,
+        165.0
+      ],
+      "size": 7.73,
+      "text": "Irreversibly blocks thromboxane A₂"
+    },
+    {
+      "bbox": [
+        316.01,
+        181.05,
+        393.23,
+        189.01
+      ],
+      "font": "LiberationSans-Bold",
+      "origin": [
+        316.01,
+        187.5
+      ],
+      "size": 7.12,
+      "text": "P2Y₁₂ INHIBITORS"
+    },
+    {
+      "bbox": [
+        54.0,
+        181.26,
+        88.89,
+        191.74
+      ],
+      "font": "LiberationSans-Bold",
+      "origin": [
+        54.0,
+        189.75
+      ],
+      "size": 9.38,
+      "text": "Caution"
+    },
+    {
+      "bbox": [
+        54.0,
+        194.76,
+        135.13,
+        203.39
+      ],
+      "font": "LiberationSans",
+      "origin": [
+        54.0,
+        201.75
+      ],
+      "size": 7.73,
+      "text": "No sildenafil within 24 h"
+    },
+    {
+      "bbox": [
+        324.26,
+        197.01,
+        426.7,
+        207.49
+      ],
+      "font": "LiberationSans-Bold",
+      "origin": [
+        324.26,
+        205.5
+      ],
+      "size": 9.38,
+      "text": "Clopidogrel, Ticagrelor"
+    },
+    {
+      "bbox": [
+        324.26,
+        210.51,
+        413.13,
+        219.14
+      ],
+      "font": "LiberationSans",
+      "origin": [
+        324.26,
+        217.5
+      ],
+      "size": 7.73,
+      "text": "Block platelet aggregation"
+    },
+    {
+      "bbox": [
+        45.75,
+        217.05,
+        118.67,
+        225.01
+      ],
+      "font": "LiberationSans-Bold",
+      "origin": [
+        45.75,
+        223.5
+      ],
+      "size": 7.12,
+      "text": "BETA-BLOCKERS"
+    },
+    {
+      "bbox": [
+        316.01,
+        232.8,
+        376.29,
+        240.76
+      ],
+      "font": "LiberationSans-Bold",
+      "origin": [
+        316.01,
+        239.25
+      ],
+      "size": 7.12,
+      "text": "COMBINATION"
+    },
+    {
+      "bbox": [
+        54.0,
+        233.01,
+        96.71,
+        243.49
+      ],
+      "font": "LiberationSans-Bold",
+      "origin": [
+        54.0,
+        241.5
+      ],
+      "size": 9.38,
+      "text": "First-Line"
+    },
+    {
+      "bbox": [
+        54.0,
+        246.51,
+        201.23,
+        255.14
+      ],
+      "font": "LiberationSans",
+      "origin": [
+        54.0,
+        253.5
+      ],
+      "size": 7.73,
+      "text": "↓ rate & contractility · chronic stable angina"
+    },
+    {
+      "bbox": [
+        324.26,
+        248.76,
+        397.88,
+        259.24
+      ],
+      "font": "LiberationSans-Bold",
+      "origin": [
+        324.26,
+        257.25
+      ],
+      "size": 9.38,
+      "text": "Dual Antiplatelet"
+    },
+    {
+      "bbox": [
+        324.26,
+        262.26,
+        429.44,
+        270.89
+      ],
+      "font": "LiberationSans",
+      "origin": [
+        324.26,
+        269.25
+      ],
+      "size": 7.73,
+      "text": "Standard post-stent placement"
+    },
+    {
+      "bbox": [
+        45.75,
+        269.55,
+        179.67,
+        277.51
+      ],
+      "font": "LiberationSans-Bold",
+      "origin": [
+        45.75,
+        276.0
+      ],
+      "size": 7.12,
+      "text": "CALCIUM CHANNEL BLOCKERS"
+    },
+    {
+      "bbox": [
+        54.0,
+        285.51,
+        154.55,
+        295.99
+      ],
+      "font": "LiberationSans-Bold",
+      "origin": [
+        54.0,
+        294.0
+      ],
+      "size": 9.38,
+      "text": "Amlodipine, Verapamil"
+    },
+    {
+      "bbox": [
+        54.0,
+        299.01,
+        171.62,
+        307.64
+      ],
+      "font": "LiberationSans",
+      "origin": [
+        54.0,
+        306.0
+      ],
+      "size": 7.73,
+      "text": "Coronary vasodilation · ↓ afterload"
+    },
+    {
+      "bbox": [
+        48.0,
+        345.78,
+        352.13,
+        355.0
+      ],
+      "font": "LiberationSans-Bold",
+      "origin": [
+        48.0,
+        353.25
+      ],
+      "size": 8.25,
+      "text": "CLINICAL TAKEAWAY — EASE THE HEART, GUARD THE VESSEL"
+    },
+    {
+      "bbox": [
+        48.0,
+        384.51,
+        202.12,
+        393.14
+      ],
+      "font": "LiberationSans",
+      "origin": [
+        48.0,
+        391.5
+      ],
+      "size": 7.73,
+      "text": "antiplatelet therapy is standard after stenting."
+    }
+  ],
+  "sourcePage": 1
+}

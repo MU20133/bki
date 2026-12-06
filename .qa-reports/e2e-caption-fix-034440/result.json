@@ -1,0 +1,261 @@
+{
+  "input": {
+    "pdfPath": "Antiarrhythmic_Booklet.pdf",
+    "pages": 26,
+    "subject": "Antiarrhythmic drugs",
+    "targetPages": 15
+  },
+  "figures": [
+    {
+      "id": "EDU-TOPUP-1",
+      "tier": "generated_svg",
+      "sectionId": "definition",
+      "listed": true,
+      "sha256": "2d39a234e392c3b702f664557550e599e473c34b846d1f78a53cb58bbe967ded",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 1,
+      "overlap": 3,
+      "caption": "Antiarrhythmic drugs - Pharmacological Mechanism and Clinical Pathway"
+    },
+    {
+      "id": "EDU-TOPUP-2",
+      "tier": "generated_svg",
+      "sectionId": "at-a-glance",
+      "listed": true,
+      "sha256": "a8f4db119d70809843e428faf5fd0a188c5f75ea369bdb1b4eac58fce17bc052",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 2,
+      "overlap": 7,
+      "caption": "Mechanism of action: ion channels, nodes and re-entry — Antiarrhythmic drugs"
+    },
+    {
+      "id": "EDU-TOPUP-3",
+      "tier": "generated_svg",
+      "sectionId": "life-cycle-physiology",
+      "listed": true,
+      "sha256": "706aeab0c453c64e19404ba0a9176a311e5c24d0e46370a25b98ca75efffed03",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 3,
+      "overlap": 3,
+      "caption": "Therapeutic indications: matching the drug to the arrhythmia — Antiarrhythmic drugs"
+    },
+    {
+      "id": "EDU-TOPUP-4",
+      "tier": "generated_svg",
+      "sectionId": "etiology-causes",
+      "listed": true,
+      "sha256": "690e3cbd73ade9c6d7beb1afb43d84a594caa2c3a741618ed2b66e140aeb5683",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 4,
+      "overlap": 1,
+      "caption": "Dosage and administration: acute and maintenance regimens — Antiarrhythmic drugs"
+    },
+    {
+      "id": "EDU-TOPUP-5",
+      "tier": "generated_svg",
+      "sectionId": "classification-nomenclature",
+      "listed": true,
+      "sha256": "4bf9d41cbcb3988a0b470e1ff441045a1d1c5f32e42196e8df876d401ff48113",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 5,
+      "overlap": 3,
+      "caption": "Classification: the four Vaughan Williams classes — Antiarrhythmic drugs"
+    },
+    {
+      "id": "EDU-TOPUP-6",
+      "tier": "generated_svg",
+      "sectionId": "mechanism-of-action",
+      "listed": true,
+      "sha256": "7f08c7325afaf8a1db12acb7c72d0f043089ae546d5106d08d7cbf302764fe36",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 6,
+      "overlap": 1,
+      "caption": "Pharmacokinetics: from lidocaine's first pass to amiodarone's months-long — Antiarrhythmic"
+    },
+    {
+      "id": "EDU-TOPUP-7",
+      "tier": "generated_svg",
+      "sectionId": "drugs-pharmacological-agents",
+      "listed": true,
+      "sha256": "586981193a5de2f877f9cbd741709c005a1c85e509b65037434c3bad3f8ea7e2",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 7,
+      "overlap": 3,
+      "caption": "Pharmacodynamics and potency: how each class reshapes — Antiarrhythmic drugs"
+    },
+    {
+      "id": "EDU-TOPUP-8",
+      "tier": "generated_svg",
+      "sectionId": "pharmacokinetics-adme",
+      "listed": true,
+      "sha256": "4033b77833dd9e5eb21e10091dd8426abdbafc29b95faf59f68606ffd1a2fb91",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 8,
+      "overlap": 5,
+      "caption": "Contraindications and cautions: structural disease, WPW, long QT, heart block — Antiarrhyt"
+    }
+  ],
+  "sections": [
+    {
+      "id": "definition",
+      "heading": "Definition",
+      "figures": 1,
+      "bodyChars": 1050
+    },
+    {
+      "id": "at-a-glance",
+      "heading": "At a Glance / Visual Infographic",
+      "figures": 1,
+      "bodyChars": 980
+    },
+    {
+      "id": "life-cycle-physiology",
+      "heading": "Life Cycle or Physiology",
+      "figures": 1,
+      "bodyChars": 860
+    },
+    {
+      "id": "etiology-causes",
+      "heading": "Etiology and Causes",
+      "figures": 1,
+      "bodyChars": 716
+    },
+    {
+      "id": "classification-nomenclature",
+      "heading": "Classification and Nomenclature",
+      "figures": 1,
+      "bodyChars": 737
+    },
+    {
+      "id": "mechanism-of-action",
+      "heading": "Mechanism of Action",
+      "figures": 1,
+      "bodyChars": 840
+    },
+    {
+      "id": "drugs-pharmacological-agents",
+      "heading": "Drugs / Pharmacological Agents",
+      "figures": 1,
+      "bodyChars": 898
+    },
+    {
+      "id": "pharmacokinetics-adme",
+      "heading": "Pharmacokinetics (ADME)",
+      "figures": 1,
+      "bodyChars": 860
+    },
+    {
+      "id": "pharmacodynamics",
+      "heading": "Pharmacodynamics",
+      "figures": 0,
+      "bodyChars": 640
+    },
+    {
+      "id": "therapeutic-indications",
+      "heading": "Therapeutic Indications",
+      "figures": 0,
+      "bodyChars": 749
+    },
+    {
+      "id": "contraindications-cautions",
+      "heading": "Contraindications and Cautions",
+      "figures": 0,
+      "bodyChars": 850
+    },
+    {
+      "id": "adverse-drug-reactions",
+      "heading": "Adverse Drug Reactions",
+      "figures": 0,
+      "bodyChars": 1024
+    },
+    {
+      "id": "drug-interactions",
+      "heading": "Drug Interactions",
+      "figures": 0,
+      "bodyChars": 1007
+    },
+    {
+      "id": "therapeutic-monitoring",
+      "heading": "Therapeutic Monitoring",
+      "figures": 0,
+      "bodyChars": 1025
+    },
+    {
+      "id": "special-populations",
+      "heading": "Special Populations",
+      "figures": 0,
+      "bodyChars": 871
+    },
+    {
+      "id": "overdose-toxicity",
+      "heading": "Overdose and Toxicity Management",
+      "figures": 0,
+      "bodyChars": 1018
+    },
+    {
+      "id": "quick-summary",
+      "heading": "Quick Summary",
+      "figures": 0,
+      "bodyChars": 1393
+    },
+    {
+      "id": "self-test-mcq",
+      "heading": "Self-test: 10 MCQs with Answer and Explanation",
+      "figures": 0,
+      "bodyChars": 1160
+    }
+  ],
+  "imageAudit": {
+    "images": 28,
+    "broken": 0,
+    "failures": []
+  },
+  "pdfAudit": {
+    "filename": "depolarised-ischaemic-tissue-conduction-slowing-esmolol-aten-publication.pdf",
+    "bytes": 12473637,
+    "numPages": 15,
+    "ink": [
+      0.507,
+      0.362,
+      0.409,
+      0.391,
+      0.356,
+      0.328,
+      0.413,
+      0.346,
+      0.289,
+      0.34,
+      0.384,
+      0.354,
+      0.286,
+      0.273,
+      0.089
+    ]
+  },
+  "qa": {
+    "pass": true,
+    "visuals": 8,
+    "texts": 26,
+    "blockers": []
+  },
+  "artifacts": {
+    "htmlChars": 125935,
+    "pdfBytes": 12473637
+  }
+}

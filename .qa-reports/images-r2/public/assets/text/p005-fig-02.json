@@ -1,0 +1,966 @@
+{
+  "figureId": "p005-fig-02",
+  "items": [
+    {
+      "bbox": [
+        26.37,
+        342.5,
+        127.18,
+        351.5
+      ],
+      "font": "GriffithGothic-Black",
+      "origin": [
+        26.37,
+        349.77
+      ],
+      "size": 9.0,
+      "text": "Other biochemical values"
+    },
+    {
+      "bbox": [
+        25.52,
+        354.6,
+        57.19,
+        361.6
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        25.52,
+        360.09
+      ],
+      "size": 7.0,
+      "text": "Cholesterol"
+    },
+    {
+      "bbox": [
+        159.51,
+        354.6,
+        181.59,
+        361.6
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        159.51,
+        360.09
+      ],
+      "size": 7.0,
+      "text": "mmol/L"
+    },
+    {
+      "bbox": [
+        156.44,
+        355.09,
+        159.5,
+        361.35
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        156.44,
+        360.09
+      ],
+      "size": 6.26,
+      "text": "5"
+    },
+    {
+      "bbox": [
+        245.36,
+        355.09,
+        257.96,
+        361.35
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        245.36,
+        360.09
+      ],
+      "size": 6.26,
+      "text": "p690"
+    },
+    {
+      "bbox": [
+        153.08,
+        355.18,
+        156.44,
+        361.44
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        153.08,
+        360.09
+      ],
+      "size": 6.26,
+      "text": "<"
+    },
+    {
+      "bbox": [
+        25.52,
+        364.16,
+        61.48,
+        371.16
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        25.52,
+        369.66
+      ],
+      "size": 7.0,
+      "text": "Triglycerides"
+    },
+    {
+      "bbox": [
+        153.07,
+        364.16,
+        176.71,
+        371.16
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        153.07,
+        369.66
+      ],
+      "size": 7.0,
+      "text": "Fasting: "
+    },
+    {
+      "bbox": [
+        179.81,
+        364.16,
+        181.11,
+        371.16
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        179.81,
+        369.66
+      ],
+      "size": 7.0,
+      "text": "."
+    },
+    {
+      "bbox": [
+        189.92,
+        364.16,
+        191.22,
+        371.16
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        189.92,
+        369.66
+      ],
+      "size": 7.0,
+      "text": "."
+    },
+    {
+      "bbox": [
+        194.17,
+        364.16,
+        216.26,
+        371.16
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        194.17,
+        369.66
+      ],
+      "size": 7.0,
+      "text": "mmol/L"
+    },
+    {
+      "bbox": [
+        176.44,
+        364.65,
+        179.81,
+        370.91
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        176.44,
+        369.66
+      ],
+      "size": 6.26,
+      "text": "0"
+    },
+    {
+      "bbox": [
+        181.11,
+        364.65,
+        184.18,
+        370.91
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        181.11,
+        369.66
+      ],
+      "size": 6.26,
+      "text": "5"
+    },
+    {
+      "bbox": [
+        186.8,
+        364.65,
+        189.92,
+        370.91
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        186.8,
+        369.66
+      ],
+      "size": 6.26,
+      "text": "2"
+    },
+    {
+      "bbox": [
+        191.22,
+        364.65,
+        194.17,
+        370.91
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        191.22,
+        369.66
+      ],
+      "size": 6.26,
+      "text": "3"
+    },
+    {
+      "bbox": [
+        245.36,
+        364.65,
+        257.96,
+        370.91
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        245.36,
+        369.66
+      ],
+      "size": 6.26,
+      "text": "p690"
+    },
+    {
+      "bbox": [
+        184.18,
+        364.9,
+        186.8,
+        370.96
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        184.18,
+        369.66
+      ],
+      "size": 6.06,
+      "text": "–"
+    },
+    {
+      "bbox": [
+        25.52,
+        373.73,
+        49.81,
+        380.73
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        25.52,
+        379.23
+      ],
+      "size": 7.0,
+      "text": "Amylase"
+    },
+    {
+      "bbox": [
+        175.38,
+        373.73,
+        184.75,
+        380.73
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        175.38,
+        379.23
+      ],
+      "size": 7.0,
+      "text": "/dL"
+    },
+    {
+      "bbox": [
+        153.08,
+        374.22,
+        156.45,
+        380.48
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        153.08,
+        379.23
+      ],
+      "size": 6.26,
+      "text": "0"
+    },
+    {
+      "bbox": [
+        159.07,
+        374.22,
+        168.24,
+        380.48
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        159.07,
+        379.23
+      ],
+      "size": 6.26,
+      "text": "180"
+    },
+    {
+      "bbox": [
+        245.84,
+        374.22,
+        257.96,
+        380.48
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        245.84,
+        379.23
+      ],
+      "size": 6.26,
+      "text": "p636"
+    },
+    {
+      "bbox": [
+        156.45,
+        374.47,
+        159.07,
+        380.53
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        156.45,
+        379.23
+      ],
+      "size": 6.06,
+      "text": "–"
+    },
+    {
+      "bbox": [
+        170.0,
+        374.89,
+        175.38,
+        380.31
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        170.0,
+        379.23
+      ],
+      "size": 5.42,
+      "text": "IU"
+    },
+    {
+      "bbox": [
+        28.6,
+        383.3,
+        78.05,
+        390.3
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        28.6,
+        388.8
+      ],
+      "size": 7.0,
+      "text": "-reactive protein, "
+    },
+    {
+      "bbox": [
+        162.31,
+        383.3,
+        177.54,
+        390.3
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        162.31,
+        388.8
+      ],
+      "size": 7.0,
+      "text": "mg/L"
+    },
+    {
+      "bbox": [
+        156.44,
+        383.79,
+        162.3,
+        390.05
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        156.44,
+        388.8
+      ],
+      "size": 6.26,
+      "text": "10"
+    },
+    {
+      "bbox": [
+        245.37,
+        383.79,
+        257.96,
+        390.05
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        245.37,
+        388.8
+      ],
+      "size": 6.26,
+      "text": "p686"
+    },
+    {
+      "bbox": [
+        153.08,
+        383.88,
+        156.44,
+        390.14
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        153.08,
+        388.8
+      ],
+      "size": 6.26,
+      "text": "<"
+    },
+    {
+      "bbox": [
+        25.52,
+        384.46,
+        28.6,
+        389.88
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        25.52,
+        388.8
+      ],
+      "size": 5.42,
+      "text": "C"
+    },
+    {
+      "bbox": [
+        77.78,
+        384.46,
+        87.06,
+        389.88
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        77.78,
+        388.8
+      ],
+      "size": 5.42,
+      "text": "CRP"
+    },
+    {
+      "bbox": [
+        25.52,
+        392.87,
+        76.76,
+        399.87
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        25.52,
+        398.37
+      ],
+      "size": 7.0,
+      "text": "Corrected calcium"
+    },
+    {
+      "bbox": [
+        156.2,
+        392.87,
+        157.5,
+        399.87
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        156.2,
+        398.37
+      ],
+      "size": 7.0,
+      "text": "."
+    },
+    {
+      "bbox": [
+        168.86,
+        392.87,
+        170.16,
+        399.87
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        168.86,
+        398.37
+      ],
+      "size": 7.0,
+      "text": "."
+    },
+    {
+      "bbox": [
+        176.71,
+        392.87,
+        198.8,
+        399.87
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        176.71,
+        398.37
+      ],
+      "size": 7.0,
+      "text": "mmol/L"
+    },
+    {
+      "bbox": [
+        153.08,
+        393.36,
+        156.2,
+        399.62
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        153.08,
+        398.37
+      ],
+      "size": 6.26,
+      "text": "2"
+    },
+    {
+      "bbox": [
+        157.5,
+        393.36,
+        163.11,
+        399.62
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        157.5,
+        398.37
+      ],
+      "size": 6.26,
+      "text": "12"
+    },
+    {
+      "bbox": [
+        165.74,
+        393.36,
+        168.86,
+        399.62
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        165.74,
+        398.37
+      ],
+      "size": 6.26,
+      "text": "2"
+    },
+    {
+      "bbox": [
+        170.16,
+        393.36,
+        176.71,
+        399.62
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        170.16,
+        398.37
+      ],
+      "size": 6.26,
+      "text": "60"
+    },
+    {
+      "bbox": [
+        246.2,
+        393.36,
+        257.96,
+        399.62
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        246.2,
+        398.37
+      ],
+      "size": 6.26,
+      "text": "p676"
+    },
+    {
+      "bbox": [
+        163.11,
+        393.6,
+        165.74,
+        399.67
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        163.11,
+        398.37
+      ],
+      "size": 6.06,
+      "text": "–"
+    },
+    {
+      "bbox": [
+        25.52,
+        402.44,
+        69.75,
+        409.44
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        25.52,
+        407.94
+      ],
+      "size": 7.0,
+      "text": "Glucose, fasting"
+    },
+    {
+      "bbox": [
+        156.02,
+        402.44,
+        157.32,
+        409.44
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        156.02,
+        407.94
+      ],
+      "size": 7.0,
+      "text": "."
+    },
+    {
+      "bbox": [
+        166.09,
+        402.44,
+        167.39,
+        409.44
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        166.09,
+        407.94
+      ],
+      "size": 7.0,
+      "text": "."
+    },
+    {
+      "bbox": [
+        170.46,
+        402.44,
+        192.54,
+        409.44
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        170.46,
+        407.94
+      ],
+      "size": 7.0,
+      "text": "mmol/L"
+    },
+    {
+      "bbox": [
+        153.08,
+        402.93,
+        156.02,
+        409.19
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        153.08,
+        407.94
+      ],
+      "size": 6.26,
+      "text": "3"
+    },
+    {
+      "bbox": [
+        157.32,
+        402.93,
+        160.39,
+        409.19
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        157.32,
+        407.94
+      ],
+      "size": 6.26,
+      "text": "5"
+    },
+    {
+      "bbox": [
+        163.02,
+        402.93,
+        166.09,
+        409.19
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        163.02,
+        407.94
+      ],
+      "size": 6.26,
+      "text": "5"
+    },
+    {
+      "bbox": [
+        167.39,
+        402.93,
+        170.46,
+        409.19
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        167.39,
+        407.94
+      ],
+      "size": 6.26,
+      "text": "5"
+    },
+    {
+      "bbox": [
+        245.46,
+        402.93,
+        257.96,
+        409.19
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        245.46,
+        407.94
+      ],
+      "size": 6.26,
+      "text": "p206"
+    },
+    {
+      "bbox": [
+        160.39,
+        403.17,
+        163.02,
+        409.24
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        160.39,
+        407.94
+      ],
+      "size": 6.06,
+      "text": "–"
+    },
+    {
+      "bbox": [
+        25.52,
+        412.01,
+        109.73,
+        419.01
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        25.52,
+        417.5
+      ],
+      "size": 7.0,
+      "text": "Thyroid stimulating hormone, "
+    },
+    {
+      "bbox": [
+        156.45,
+        412.01,
+        157.75,
+        419.01
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        156.45,
+        417.5
+      ],
+      "size": 7.0,
+      "text": "."
+    },
+    {
+      "bbox": [
+        166.72,
+        412.01,
+        168.02,
+        419.01
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        166.72,
+        417.5
+      ],
+      "size": 7.0,
+      "text": "."
+    },
+    {
+      "bbox": [
+        171.14,
+        412.01,
+        176.57,
+        419.01
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        171.14,
+        417.5
+      ],
+      "size": 7.0,
+      "text": "m"
+    },
+    {
+      "bbox": [
+        179.86,
+        412.01,
+        186.07,
+        419.01
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        179.86,
+        417.5
+      ],
+      "size": 7.0,
+      "text": "/L"
+    },
+    {
+      "bbox": [
+        153.08,
+        412.5,
+        156.45,
+        418.76
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        153.08,
+        417.5
+      ],
+      "size": 6.26,
+      "text": "0"
+    },
+    {
+      "bbox": [
+        157.75,
+        412.5,
+        160.82,
+        418.76
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        157.75,
+        417.5
+      ],
+      "size": 6.26,
+      "text": "5"
+    },
+    {
+      "bbox": [
+        163.44,
+        412.5,
+        166.72,
+        418.76
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        163.44,
+        417.5
+      ],
+      "size": 6.26,
+      "text": "4"
+    },
+    {
+      "bbox": [
+        168.02,
+        412.5,
+        171.14,
+        418.76
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        168.02,
+        417.5
+      ],
+      "size": 6.26,
+      "text": "2"
+    },
+    {
+      "bbox": [
+        246.24,
+        412.5,
+        257.96,
+        418.76
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        246.24,
+        417.5
+      ],
+      "size": 6.26,
+      "text": "p216"
+    },
+    {
+      "bbox": [
+        160.82,
+        412.74,
+        163.44,
+        418.8
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        160.82,
+        417.5
+      ],
+      "size": 6.06,
+      "text": "–"
+    },
+    {
+      "bbox": [
+        109.45,
+        413.17,
+        118.63,
+        418.59
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        109.45,
+        417.5
+      ],
+      "size": 5.42,
+      "text": "TSH"
+    },
+    {
+      "bbox": [
+        176.57,
+        413.17,
+        179.86,
+        418.59
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        176.57,
+        417.5
+      ],
+      "size": 5.42,
+      "text": "U"
+    }
+  ],
+  "sourcePage": 5
+}

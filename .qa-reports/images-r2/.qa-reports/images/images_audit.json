@@ -1,0 +1,178 @@
+{
+  "excluded": [
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 283.46,
+      "reason": "too-small",
+      "sourcePage": 7,
+      "width": 9.92,
+      "x": 62.37,
+      "y": 169.46
+    }
+  ],
+  "failedPages": [],
+  "gate": {
+    "checksumMismatches": [],
+    "contactSheet": "C:/Users/Dr.Mutaz Elibrahim/Desktop/ai-project/bki-booklet/.qa-reports/images-r2/.qa-reports/images/sample-sheet.png",
+    "counts": {
+      "ambiguous": 12,
+      "clinical_photo": 0,
+      "diagram_algo": 8,
+      "ecg_waveform": 2,
+      "radiology": 2
+    },
+    "decodeFailures": [],
+    "extraLabels": [],
+    "failedPages": [],
+    "failures": [],
+    "lowDpi": [],
+    "missingCaptions": [],
+    "missingFiles": [],
+    "ok": true,
+    "sampleFailures": [],
+    "samples": [
+      {
+        "classification": "ecg_waveform",
+        "figureId": "p004-fig-01",
+        "filePath": "assets/processed/p004-fig-01.png",
+        "height": 391,
+        "width": 981
+      },
+      {
+        "classification": "radiology",
+        "figureId": "p003-fig-01",
+        "filePath": "assets/processed/p003-fig-01.png",
+        "height": 401,
+        "width": 682
+      },
+      {
+        "classification": "diagram_algo",
+        "figureId": "p005-fig-01",
+        "filePath": "assets/processed/p005-fig-01.png",
+        "height": 1184,
+        "width": 981
+      },
+      {
+        "classification": "ambiguous",
+        "figureId": "p001-fig-01",
+        "filePath": "assets/processed/p001-fig-01.png",
+        "height": 1417,
+        "width": 788
+      },
+      {
+        "classification": "ecg_waveform",
+        "figureId": "p005-fig-02",
+        "filePath": "assets/processed/p005-fig-02.png",
+        "height": 361,
+        "width": 981
+      },
+      {
+        "classification": "radiology",
+        "figureId": "p014-fig-02",
+        "filePath": "assets/processed/p014-fig-02.png",
+        "height": 731,
+        "width": 982
+      },
+      {
+        "classification": "diagram_algo",
+        "figureId": "p008-fig-01",
+        "filePath": "assets/processed/p008-fig-01.png",
+        "height": 691,
+        "width": 981
+      },
+      {
+        "classification": "ambiguous",
+        "figureId": "p007-fig-01",
+        "filePath": "assets/processed/p007-fig-01.png",
+        "height": 1023,
+        "width": 108
+      },
+      {
+        "classification": "diagram_algo",
+        "figureId": "p015-fig-02",
+        "filePath": "assets/processed/p015-fig-02.png",
+        "height": 841,
+        "width": 982
+      },
+      {
+        "classification": "ambiguous",
+        "figureId": "p007-fig-02",
+        "filePath": "assets/processed/p007-fig-02.png",
+        "height": 197,
+        "width": 108
+      },
+      {
+        "classification": "diagram_algo",
+        "figureId": "p016-fig-02",
+        "filePath": "assets/processed/p016-fig-02.png",
+        "height": 580,
+        "width": 982
+      },
+      {
+        "classification": "ambiguous",
+        "figureId": "p012-fig-01",
+        "filePath": "assets/processed/p012-fig-01.png",
+        "height": 914,
+        "width": 647
+      },
+      {
+        "classification": "diagram_algo",
+        "figureId": "p017-fig-01",
+        "filePath": "assets/processed/p017-fig-01.png",
+        "height": 974,
+        "width": 1106
+      },
+      {
+        "classification": "ambiguous",
+        "figureId": "fig-1-1",
+        "filePath": "assets/processed/fig-1-1.png",
+        "height": 64,
+        "width": 40
+      },
+      {
+        "classification": "diagram_algo",
+        "figureId": "p017-fig-02",
+        "filePath": "assets/processed/p017-fig-02.png",
+        "height": 580,
+        "width": 982
+      },
+      {
+        "classification": "ambiguous",
+        "figureId": "p014-fig-03",
+        "filePath": "assets/processed/p014-fig-03.png",
+        "height": 72,
+        "width": 107
+      },
+      {
+        "classification": "diagram_algo",
+        "figureId": "p018-fig-02",
+        "filePath": "assets/processed/p018-fig-02.png",
+        "height": 600,
+        "width": 982
+      },
+      {
+        "classification": "ambiguous",
+        "figureId": "p015-fig-01",
+        "filePath": "assets/processed/p015-fig-01.png",
+        "height": 669,
+        "width": 108
+      },
+      {
+        "classification": "diagram_algo",
+        "figureId": "p019-fig-02",
+        "filePath": "assets/processed/p019-fig-02.png",
+        "height": 914,
+        "width": 982
+      },
+      {
+        "classification": "ambiguous",
+        "figureId": "p016-fig-01",
+        "filePath": "assets/processed/p016-fig-01.png",
+        "height": 72,
+        "width": 107
+      }
+    ],
+    "warnings": []
+  }
+}

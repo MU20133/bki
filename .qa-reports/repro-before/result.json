@@ -1,0 +1,438 @@
+{
+  "input": {
+    "pdfPath": ".qa-reports/class-fixture/fixture.pdf",
+    "pages": 1,
+    "subject": "Clinical dermatology",
+    "targetPages": 10
+  },
+  "figures": [
+    {
+      "id": "asset-ecg_strip-fig-3-5",
+      "tier": "extracted_reference",
+      "sectionId": "life-cycle-physiology",
+      "listed": true,
+      "sha256": "7a4a241d5d24432885f28e04e4574488e0d12dcfa46bbfa3d0e9ae8d7cdc0244",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 3,
+      "overlap": 4,
+      "caption": "ECG strip illustrating normal sinus rhythm (vector illustration)."
+    },
+    {
+      "id": "asset-ecg_strip-fig-3-7",
+      "tier": "extracted_reference",
+      "sectionId": "life-cycle-physiology",
+      "listed": true,
+      "sha256": "44597cd6ba448a9f9ff3f18cf9416a0faecd195924d3253b5331486e1569faac",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 3,
+      "overlap": 2,
+      "caption": "ECG strip illustrating atrial fibrillation (vector illustration)."
+    },
+    {
+      "id": "asset-ecg_strip-fig-3-8",
+      "tier": "extracted_reference",
+      "sectionId": "life-cycle-physiology",
+      "listed": true,
+      "sha256": "6c8e01c4714864ae95833e6ddeecfd4017bc3ca4294624259d5f020a7ecb1d99",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 3,
+      "overlap": 2,
+      "caption": "ECG strip illustrating ventricular tachycardia (vector illustration)."
+    },
+    {
+      "id": "asset-ecg_strip-fig-3-9",
+      "tier": "extracted_reference",
+      "sectionId": "life-cycle-physiology",
+      "listed": true,
+      "sha256": "7be87741364b5f048f3ac3cbcdab1d01b96bd70a7537af412757195f2ee3d3b3",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 3,
+      "overlap": 2,
+      "caption": "ECG strip illustrating first-degree av block (vector illustration)."
+    },
+    {
+      "id": "asset-ecg_strip-fig-3-10",
+      "tier": "extracted_reference",
+      "sectionId": "life-cycle-physiology",
+      "listed": true,
+      "sha256": "993b24ceb488bab8a5cf759f82296ff975fcba82e899b32eaf961038f9851b5b",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 3,
+      "overlap": 2,
+      "caption": "ECG strip illustrating second-degree av block (mobitz i) (vector illustration)."
+    },
+    {
+      "id": "asset-ecg_strip-fig-3-11",
+      "tier": "extracted_reference",
+      "sectionId": "life-cycle-physiology",
+      "listed": true,
+      "sha256": "e82eca520253ab1bd97c5602e0e1e9f6efbd5708bb14d4486e6e00847ef62cd6",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 3,
+      "overlap": 2,
+      "caption": "ECG strip illustrating third-degree av block (vector illustration)."
+    },
+    {
+      "id": "asset-ecg_strip-fig-3-12",
+      "tier": "extracted_reference",
+      "sectionId": "life-cycle-physiology",
+      "listed": true,
+      "sha256": "179d3bac10dba51ff5ca20588d50ad32cf8648ccfefe05a9db6bdff6132eab89",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 4,
+      "overlap": 2,
+      "caption": "ECG strip illustrating atrial flutter (vector illustration)."
+    },
+    {
+      "id": "asset-ecg_strip-fig-3-13",
+      "tier": "extracted_reference",
+      "sectionId": "life-cycle-physiology",
+      "listed": true,
+      "sha256": "131999db4639b697ebc3dfa60d7ef988966c595e5d58b3d165c70834f5ebdfa0",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 4,
+      "overlap": 2,
+      "caption": "ECG strip illustrating supraventricular tachycardia (vector illustration)."
+    },
+    {
+      "id": "asset-ecg_strip-fig-3-29",
+      "tier": "extracted_reference",
+      "sectionId": "life-cycle-physiology",
+      "listed": true,
+      "sha256": "7299b509264d9b3a180112969ad7abeef64e0c070d9f04923e79adf4cb6c40e8",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 4,
+      "overlap": 2,
+      "caption": "ECG strip illustrating sinus bradycardia (vector illustration)."
+    },
+    {
+      "id": "asset-ecg_strip-fig-3-30",
+      "tier": "extracted_reference",
+      "sectionId": "life-cycle-physiology",
+      "listed": true,
+      "sha256": "716d34edac65b26116710882d7d8d79673e1d6162dad485ba4f14dd145c0f197",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 4,
+      "overlap": 2,
+      "caption": "ECG strip illustrating sinus tachycardia (vector illustration)."
+    },
+    {
+      "id": "asset-ecg_strip-fig-3-31",
+      "tier": "extracted_reference",
+      "sectionId": "life-cycle-physiology",
+      "listed": true,
+      "sha256": "3d276f8e87877b2bc132253233dfdbfa6fe1cea092542912f777ed5d1568df48",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 4,
+      "overlap": 2,
+      "caption": "ECG strip illustrating premature ventricular contraction (vector illustration)."
+    },
+    {
+      "id": "asset-ecg_strip-fig-3-32",
+      "tier": "extracted_reference",
+      "sectionId": "life-cycle-physiology",
+      "listed": true,
+      "sha256": "b9e120cc0b2ca8628f89ecc5ee89fefe75fe79471bf65380cbc6a2d1ad94fee5",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 4,
+      "overlap": 2,
+      "caption": "ECG strip illustrating torsades de pointes (vector illustration)."
+    },
+    {
+      "id": "asset-ecg_strip-fig-3-33",
+      "tier": "extracted_reference",
+      "sectionId": "life-cycle-physiology",
+      "listed": true,
+      "sha256": "265b04f530eccf78a0bd8f063a2311c2e470dfd07a1e48f3c3636c347cf5e530",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 4,
+      "overlap": 4,
+      "caption": "ECG strip illustrating junctional rhythm (vector illustration)."
+    },
+    {
+      "id": "asset-ecg_strip-fig-3-34",
+      "tier": "extracted_reference",
+      "sectionId": "life-cycle-physiology",
+      "listed": true,
+      "sha256": "096d67a2c256ebe80d1cd79aa12c9ed05468e38fa3873609c1245d11948823d1",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 5,
+      "overlap": 4,
+      "caption": "ECG strip illustrating pacemaker rhythm (vector illustration)."
+    },
+    {
+      "id": "asset-ecg_strip-fig-3-35",
+      "tier": "extracted_reference",
+      "sectionId": "life-cycle-physiology",
+      "listed": true,
+      "sha256": "04ac625a7ccb7d4980dd99bdd34994b36fa973561f0b95a6a75fe76fc4238118",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 5,
+      "overlap": 2,
+      "caption": "ECG strip illustrating coarse ventricular fibrillation (vector illustration)."
+    },
+    {
+      "id": "asset-vector_diagram-fig-2-21",
+      "tier": "extracted_reference",
+      "sectionId": "etiology-causes",
+      "listed": true,
+      "sha256": "3e80f778bbc5c2bb29067782d88971d47f0b8b08ed8516a1ad2d6db1341edf68",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 7,
+      "overlap": 2,
+      "caption": "Vector diagram of antiarrhythmic mechanism pathway (vector illustration)."
+    },
+    {
+      "id": "asset-vector_diagram-fig-2-33",
+      "tier": "extracted_reference",
+      "sectionId": "etiology-causes",
+      "listed": true,
+      "sha256": "b42dd09b1062462e719941b01f8cec20fe2b318ef26add06cc5eed36877bcaba",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 7,
+      "overlap": 0,
+      "caption": "Vector diagram of cardiac conduction system (vector illustration)."
+    },
+    {
+      "id": "asset-vector_diagram-fig-5-3",
+      "tier": "extracted_reference",
+      "sectionId": "therapeutic-indications",
+      "listed": true,
+      "sha256": "00fe9c1277dfe236295448d2d67af4c7d87ab92129aa001cce9cc63a9f780873",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 10,
+      "overlap": 0,
+      "caption": "Vector diagram of drug-receptor interaction (vector illustration)."
+    },
+    {
+      "id": "asset-vector_diagram-fig-7-13",
+      "tier": "extracted_reference",
+      "sectionId": "contraindications-cautions",
+      "listed": true,
+      "sha256": "1e8722316e2c6d6a3c6631276141226945e264e406cbb761238e07c7c87469fe",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 11,
+      "overlap": 2,
+      "caption": "Vector diagram of metabolic pathway (vector illustration)."
+    },
+    {
+      "id": "asset-vector_diagram-fig-9-4",
+      "tier": "extracted_reference",
+      "sectionId": "drug-interactions",
+      "listed": true,
+      "sha256": "093399e0468573a668992160564f9985aa926a59be5091786dad3664dce86854",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 13,
+      "overlap": 2,
+      "caption": "Vector diagram of risk stratification algorithm (vector illustration)."
+    },
+    {
+      "id": "asset-vector_diagram-fig-10-2",
+      "tier": "extracted_reference",
+      "sectionId": "special-populations",
+      "listed": true,
+      "sha256": "14f99b81a076ccf505f15ee6f41dfe9978494f58788185c18fffcfb626d49829",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 14,
+      "overlap": 4,
+      "caption": "Vector diagram of treatment decision tree (vector illustration)."
+    },
+    {
+      "id": "asset-infographic-fig-1-1",
+      "tier": "extracted_reference",
+      "sectionId": "at-a-glance",
+      "listed": true,
+      "sha256": "3a1f14d74822b4084d59cf4fb5b7f77f534329ec1708f86016b40b86d69c701b",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 2,
+      "overlap": 2,
+      "caption": "Infographic summarizing antiarrhythmic drug indications, mechanism, dosing, monitoring, an"
+    }
+  ],
+  "sections": [
+    {
+      "id": "definition",
+      "heading": "Definition",
+      "figures": 0,
+      "bodyChars": 214
+    },
+    {
+      "id": "at-a-glance",
+      "heading": "At a Glance / Visual Infographic",
+      "figures": 1,
+      "bodyChars": 216
+    },
+    {
+      "id": "life-cycle-physiology",
+      "heading": "Life Cycle or Physiology",
+      "figures": 15,
+      "bodyChars": 222
+    },
+    {
+      "id": "etiology-causes",
+      "heading": "Etiology and Causes",
+      "figures": 2,
+      "bodyChars": 213
+    },
+    {
+      "id": "classification-nomenclature",
+      "heading": "Classification and Nomenclature",
+      "figures": 0,
+      "bodyChars": 212
+    },
+    {
+      "id": "mechanism-of-action",
+      "heading": "Mechanism of Action",
+      "figures": 0,
+      "bodyChars": 215
+    },
+    {
+      "id": "drugs-pharmacological-agents",
+      "heading": "Drugs / Pharmacological Agents",
+      "figures": 0,
+      "bodyChars": 216
+    },
+    {
+      "id": "pharmacokinetics-adme",
+      "heading": "Pharmacokinetics (ADME)",
+      "figures": 0,
+      "bodyChars": 222
+    },
+    {
+      "id": "pharmacodynamics",
+      "heading": "Pharmacodynamics",
+      "figures": 0,
+      "bodyChars": 223
+    },
+    {
+      "id": "therapeutic-indications",
+      "heading": "Therapeutic Indications",
+      "figures": 1,
+      "bodyChars": 213
+    },
+    {
+      "id": "contraindications-cautions",
+      "heading": "Contraindications and Cautions",
+      "figures": 1,
+      "bodyChars": 213
+    },
+    {
+      "id": "adverse-drug-reactions",
+      "heading": "Adverse Drug Reactions",
+      "figures": 0,
+      "bodyChars": 214
+    },
+    {
+      "id": "drug-interactions",
+      "heading": "Drug Interactions",
+      "figures": 1,
+      "bodyChars": 212
+    },
+    {
+      "id": "therapeutic-monitoring",
+      "heading": "Therapeutic Monitoring",
+      "figures": 0,
+      "bodyChars": 215
+    },
+    {
+      "id": "special-populations",
+      "heading": "Special Populations",
+      "figures": 1,
+      "bodyChars": 246
+    },
+    {
+      "id": "overdose-toxicity",
+      "heading": "Overdose and Toxicity Management",
+      "figures": 0,
+      "bodyChars": 223
+    },
+    {
+      "id": "quick-summary",
+      "heading": "Quick Summary",
+      "figures": 0,
+      "bodyChars": 582
+    },
+    {
+      "id": "self-test-mcq",
+      "heading": "Self-test: 10 MCQs with Answer and Explanation",
+      "figures": 0,
+      "bodyChars": 844
+    }
+  ],
+  "imageAudit": {
+    "images": 37,
+    "broken": 0,
+    "failures": []
+  },
+  "pdfAudit": {
+    "filename": "fig-1-1-clinical-photograph-of-the-lesion-fig-1-2-chest-radi-publication.pdf",
+    "bytes": 6990282,
+    "numPages": 10,
+    "ink": [
+      0.489,
+      0.291,
+      0.292,
+      0.288,
+      0.253,
+      0.295,
+      0.129,
+      0.163,
+      0.179,
+      0.088
+    ]
+  },
+  "qa": {
+    "pass": true,
+    "visuals": 22,
+    "texts": 1,
+    "blockers": []
+  },
+  "artifacts": {
+    "htmlChars": 1093162,
+    "pdfBytes": 6990282
+  }
+}

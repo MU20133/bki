@@ -1,0 +1,261 @@
+{
+  "input": {
+    "pdfPath": "Antiarrhythmic_Booklet.pdf",
+    "pages": 26,
+    "subject": "Antiarrhythmic drugs",
+    "targetPages": 15
+  },
+  "figures": [
+    {
+      "id": "EDU-TOPUP-1",
+      "tier": "generated_svg",
+      "sectionId": "definition",
+      "listed": true,
+      "sha256": "287f22bf4ad3e04c477737a7c0717197ed3d9cea24b2d8bb7a8ae0f41c590174",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 1,
+      "overlap": 3,
+      "caption": "Antiarrhythmic drugs - Pharmacological Mechanism and Clinical Pathway"
+    },
+    {
+      "id": "EDU-TOPUP-2",
+      "tier": "generated_svg",
+      "sectionId": "at-a-glance",
+      "listed": true,
+      "sha256": "de6c060fe6e7b70a6e996cf93f0714b2e907d6b867c68b2081811ecaadd6776a",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 2,
+      "overlap": 1,
+      "caption": "antiarrhythmic — Antiarrhythmic drugs - Pharmacological Mechanism and Clinical Pathway"
+    },
+    {
+      "id": "EDU-TOPUP-3",
+      "tier": "generated_svg",
+      "sectionId": "life-cycle-physiology",
+      "listed": true,
+      "sha256": "482c37779efbfb805f618bac7880fa14c5a62e344a2849050e50ddc780dd9145",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 3,
+      "overlap": 4,
+      "caption": "principal mechanism of action, linking cardiac electrophysiology to drug choice — Antiarrh"
+    },
+    {
+      "id": "EDU-TOPUP-4",
+      "tier": "generated_svg",
+      "sectionId": "etiology-causes",
+      "listed": true,
+      "sha256": "bfa3ca84b0ae3d15167aeeeda94c10a52a82c0fabd3b6e522e0efc89586e65d1",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 4,
+      "overlap": 2,
+      "caption": "Antiarrhythmic drugs - Pharmacological Mechanism and Clinical Pathway"
+    },
+    {
+      "id": "EDU-TOPUP-5",
+      "tier": "generated_svg",
+      "sectionId": "classification-nomenclature",
+      "listed": true,
+      "sha256": "bee16d432d2d5096f8c6b37623c87d54aeb59aa7df3ba0a2c30bb69f6d022de6",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 5,
+      "overlap": 1,
+      "caption": "antiarrhythmic — Antiarrhythmic drugs - Pharmacological Mechanism and Clinical Pathway"
+    },
+    {
+      "id": "EDU-TOPUP-6",
+      "tier": "generated_svg",
+      "sectionId": "mechanism-of-action",
+      "listed": true,
+      "sha256": "a440e31cee01f54b1fb825de2975b8c31510f1df603e94e1df9dd7cbb8c34ec6",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 6,
+      "overlap": 8,
+      "caption": "principal mechanism of action, linking cardiac electrophysiology to drug choice — Antiarrh"
+    },
+    {
+      "id": "EDU-TOPUP-7",
+      "tier": "generated_svg",
+      "sectionId": "drugs-pharmacological-agents",
+      "listed": true,
+      "sha256": "efbe33d7645583afbafe9492496b5b194cd7bf39637b8903bbe98cf8d69cba73",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 7,
+      "overlap": 4,
+      "caption": "Antiarrhythmic drugs - Pharmacological Mechanism and Clinical Pathway"
+    },
+    {
+      "id": "EDU-TOPUP-8",
+      "tier": "generated_svg",
+      "sectionId": "pharmacokinetics-adme",
+      "listed": true,
+      "sha256": "986fec65b242c76697587fe33370a1cbfee6a8c0d82115103320b48902eebe6f",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 8,
+      "overlap": 1,
+      "caption": "antiarrhythmic — Antiarrhythmic drugs - Pharmacological Mechanism and Clinical Pathway"
+    }
+  ],
+  "sections": [
+    {
+      "id": "definition",
+      "heading": "Definition",
+      "figures": 1,
+      "bodyChars": 1050
+    },
+    {
+      "id": "at-a-glance",
+      "heading": "At a Glance / Visual Infographic",
+      "figures": 1,
+      "bodyChars": 980
+    },
+    {
+      "id": "life-cycle-physiology",
+      "heading": "Life Cycle or Physiology",
+      "figures": 1,
+      "bodyChars": 860
+    },
+    {
+      "id": "etiology-causes",
+      "heading": "Etiology and Causes",
+      "figures": 1,
+      "bodyChars": 716
+    },
+    {
+      "id": "classification-nomenclature",
+      "heading": "Classification and Nomenclature",
+      "figures": 1,
+      "bodyChars": 737
+    },
+    {
+      "id": "mechanism-of-action",
+      "heading": "Mechanism of Action",
+      "figures": 1,
+      "bodyChars": 840
+    },
+    {
+      "id": "drugs-pharmacological-agents",
+      "heading": "Drugs / Pharmacological Agents",
+      "figures": 1,
+      "bodyChars": 898
+    },
+    {
+      "id": "pharmacokinetics-adme",
+      "heading": "Pharmacokinetics (ADME)",
+      "figures": 1,
+      "bodyChars": 860
+    },
+    {
+      "id": "pharmacodynamics",
+      "heading": "Pharmacodynamics",
+      "figures": 0,
+      "bodyChars": 640
+    },
+    {
+      "id": "therapeutic-indications",
+      "heading": "Therapeutic Indications",
+      "figures": 0,
+      "bodyChars": 749
+    },
+    {
+      "id": "contraindications-cautions",
+      "heading": "Contraindications and Cautions",
+      "figures": 0,
+      "bodyChars": 850
+    },
+    {
+      "id": "adverse-drug-reactions",
+      "heading": "Adverse Drug Reactions",
+      "figures": 0,
+      "bodyChars": 1024
+    },
+    {
+      "id": "drug-interactions",
+      "heading": "Drug Interactions",
+      "figures": 0,
+      "bodyChars": 1007
+    },
+    {
+      "id": "therapeutic-monitoring",
+      "heading": "Therapeutic Monitoring",
+      "figures": 0,
+      "bodyChars": 1025
+    },
+    {
+      "id": "special-populations",
+      "heading": "Special Populations",
+      "figures": 0,
+      "bodyChars": 871
+    },
+    {
+      "id": "overdose-toxicity",
+      "heading": "Overdose and Toxicity Management",
+      "figures": 0,
+      "bodyChars": 1018
+    },
+    {
+      "id": "quick-summary",
+      "heading": "Quick Summary",
+      "figures": 0,
+      "bodyChars": 1393
+    },
+    {
+      "id": "self-test-mcq",
+      "heading": "Self-test: 10 MCQs with Answer and Explanation",
+      "figures": 0,
+      "bodyChars": 1160
+    }
+  ],
+  "imageAudit": {
+    "images": 26,
+    "broken": 0,
+    "failures": []
+  },
+  "pdfAudit": {
+    "filename": "depolarised-ischaemic-tissue-conduction-slowing-esmolol-aten-publication.pdf",
+    "bytes": 12452875,
+    "numPages": 15,
+    "ink": [
+      0.507,
+      0.362,
+      0.412,
+      0.391,
+      0.356,
+      0.326,
+      0.413,
+      0.346,
+      0.267,
+      0.34,
+      0.299,
+      0.354,
+      0.286,
+      0.273,
+      0.089
+    ]
+  },
+  "qa": {
+    "pass": true,
+    "visuals": 8,
+    "texts": 26,
+    "blockers": []
+  },
+  "artifacts": {
+    "htmlChars": 124084,
+    "pdfBytes": 12452875
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "figureId": "p001-fig-03",
+  "items": [
+    {
+      "bbox": [
+        54.0,
+        181.26,
+        88.89,
+        191.74
+      ],
+      "font": "LiberationSans-Bold",
+      "origin": [
+        54.0,
+        189.75
+      ],
+      "size": 9.38,
+      "text": "Caution"
+    },
+    {
+      "bbox": [
+        54.0,
+        194.76,
+        135.13,
+        203.39
+      ],
+      "font": "LiberationSans",
+      "origin": [
+        54.0,
+        201.75
+      ],
+      "size": 7.73,
+      "text": "No sildenafil within 24 h"
+    }
+  ],
+  "sourcePage": 1
+}

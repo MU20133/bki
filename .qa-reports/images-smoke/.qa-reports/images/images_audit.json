@@ -1,0 +1,136 @@
+{
+  "excluded": [
+    {
+      "hasRaster": true,
+      "hasVector": false,
+      "height": 40.0,
+      "reason": "header-footer-artwork",
+      "sourcePage": 1,
+      "width": 32.0,
+      "x": 505.28,
+      "y": 792.89
+    },
+    {
+      "hasRaster": true,
+      "hasVector": false,
+      "height": 40.0,
+      "reason": "header-footer-artwork",
+      "sourcePage": 2,
+      "width": 32.0,
+      "x": 505.28,
+      "y": 792.89
+    },
+    {
+      "hasRaster": true,
+      "hasVector": false,
+      "height": 40.0,
+      "reason": "header-footer-artwork",
+      "sourcePage": 3,
+      "width": 32.0,
+      "x": 505.28,
+      "y": 792.89
+    },
+    {
+      "hasRaster": true,
+      "hasVector": false,
+      "height": 40.0,
+      "reason": "header-footer-artwork",
+      "sourcePage": 4,
+      "width": 32.0,
+      "x": 505.28,
+      "y": 792.89
+    },
+    {
+      "hasRaster": true,
+      "hasVector": false,
+      "height": 40.0,
+      "reason": "header-footer-artwork",
+      "sourcePage": 5,
+      "width": 32.0,
+      "x": 505.28,
+      "y": 792.89
+    },
+    {
+      "hasRaster": true,
+      "hasVector": false,
+      "height": 40.0,
+      "reason": "header-footer-artwork",
+      "sourcePage": 6,
+      "width": 32.0,
+      "x": 505.28,
+      "y": 792.89
+    },
+    {
+      "hasRaster": true,
+      "hasVector": false,
+      "height": 40.0,
+      "reason": "header-footer-artwork",
+      "sourcePage": 7,
+      "width": 32.0,
+      "x": 505.28,
+      "y": 792.89
+    },
+    {
+      "hasRaster": true,
+      "hasVector": false,
+      "height": 40.0,
+      "reason": "header-footer-artwork",
+      "sourcePage": 8,
+      "width": 32.0,
+      "x": 505.28,
+      "y": 792.89
+    }
+  ],
+  "failedPages": [],
+  "gate": {
+    "checksumMismatches": [],
+    "contactSheet": "C:/Users/Dr.Mutaz Elibrahim/Desktop/ai-project/bki-booklet/.qa-reports/images-smoke/.qa-reports/images/sample-sheet.png",
+    "counts": {
+      "ambiguous": 4,
+      "clinical_photo": 0,
+      "diagram_algo": 0,
+      "ecg_waveform": 0,
+      "radiology": 0
+    },
+    "decodeFailures": [],
+    "extraLabels": [],
+    "failedPages": [],
+    "failures": [],
+    "lowDpi": [],
+    "missingCaptions": [],
+    "missingFiles": [],
+    "ok": true,
+    "sampleFailures": [],
+    "samples": [
+      {
+        "classification": "ambiguous",
+        "figureId": "p003-fig-01",
+        "filePath": "assets/processed/p003-fig-01.png",
+        "height": 673,
+        "width": 1440
+      },
+      {
+        "classification": "ambiguous",
+        "figureId": "p005-fig-01",
+        "filePath": "assets/processed/p005-fig-01.png",
+        "height": 581,
+        "width": 1450
+      },
+      {
+        "classification": "ambiguous",
+        "figureId": "p006-fig-01",
+        "filePath": "assets/processed/p006-fig-01.png",
+        "height": 547,
+        "width": 1447
+      },
+      {
+        "classification": "ambiguous",
+        "figureId": "p007-fig-01",
+        "filePath": "assets/processed/p007-fig-01.png",
+        "height": 598,
+        "width": 1423
+      }
+    ],
+    "warnings": []
+  }
+}

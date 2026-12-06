@@ -1,0 +1,1053 @@
+{
+  "assetRoot": "assets",
+  "captionRegex": "Fig \\d+\\.\\d+",
+  "classifications": [
+    "clinical_photo",
+    "ecg_waveform",
+    "radiology",
+    "diagram_algo",
+    "ambiguous"
+  ],
+  "figures": {
+    "p001-fig-01": {
+      "aspectRatio": 1.677,
+      "caption": "Antianginal Drugs S U P P LY V S D E M A N D NITRATES Nitroglycerin, Isosorbide Donate NO · vasodilation · tolerance Caution No sildenafil within 24 h BETA-BLOCKERS First-Line ↓ ra",
+      "checksum": "308876b52dd3c438f6a355b85d2d004b02b40b1e4d0a83dc38d6494c31e1bbcb",
+      "classification": "diagram_algo",
+      "classificationReason": "mixed-vector-raster-labels",
+      "displayHeightPx": 421,
+      "displayWidthPx": 706,
+      "dpi": 302,
+      "fallback": false,
+      "figureId": "p001-fig-01",
+      "figureLabel": null,
+      "filePath": "assets/processed/p001-fig-01.png",
+      "hasRaster": true,
+      "hasVector": true,
+      "height": 315.75,
+      "heightFraction": 0.3746,
+      "heightPx": 1328,
+      "labelCount": 26,
+      "pageHeight": 842.88,
+      "pageWidth": 595.92,
+      "rasterXrefs": [
+        0
+      ],
+      "sourceChecksum": "76e485eacd93b525a328dc0852b032a14838fd5423bc4f6786d19a32fb1a3fc3",
+      "sourceDpi": 300,
+      "sourceFilePath": "assets/source/p001-fig-01.png",
+      "sourceHeightPx": 0,
+      "sourcePage": 1,
+      "sourceWidthPx": 0,
+      "status": "extracted",
+      "textContentItems": [
+        {
+          "bbox": [
+            45.75,
+            95.71,
+            155.55,
+            109.95
+          ],
+          "font": "LiberationSans-Bold",
+          "origin": [
+            45.75,
+            107.25
+          ],
+          "size": 12.75,
+          "text": "Antianginal Drugs"
+        },
+        {
+          "bbox": [
+            316.01,
+            95.71,
+            438.57,
+            109.95
+          ],
+          "font": "LiberationSans-Bold",
+          "origin": [
+            316.01,
+            107.25
+          ],
+          "size": 12.75,
+          "text": "Antiplatelet Therapy"
+        },
+        {
+          "bbox": [
+            45.75,
+            113.14,
+            131.27,
+            120.68
+          ],
+          "font": "LiberationSans-Bold",
+          "origin": [
+            45.75,
+            119.25
+          ],
+          "size": 6.75,
+          "text": "S U P P LY V S D E M A N D"
+        },
+        {
+          "bbox": [
+            316.01,
+            113.14,
+            414.64,
+            120.68
+          ],
+          "font": "LiberationSans-Bold",
+          "origin": [
+            316.01,
+            119.25
+          ],
+          "size": 6.75,
+          "text": "P R E V E N T T H R O M B O S I S"
+        },
+        {
+          "bbox": [
+            45.75,
+            128.55,
+            87.67,
+            136.51
+          ],
+          "font": "LiberationSans-Bold",
+          "origin": [
+            45.75,
+            135.0
+          ],
+          "size": 7.12,
+          "text": "NITRATES"
+        },
+        {
+          "bbox": [
+            316.01,
+            128.55,
+            350.76,
+            136.51
+          ],
+          "font": "LiberationSans-Bold",
+          "origin": [
+            316.01,
+            135.0
+          ],
+          "size": 7.12,
+          "text": "ASPIRIN"
+        },
+        {
+          "bbox": [
+            54.0,
+            144.51,
+            164.45,
+            154.99
+          ],
+          "font": "LiberationSans-Bold",
+          "origin": [
+            54.0,
+            153.0
+          ],
+          "size": 9.38,
+          "text": "Nitroglycerin, Isosorbide"
+        },
+        {
+          "bbox": [
+            324.26,
+            144.51,
+            393.01,
+            154.99
+          ],
+          "font": "LiberationSans-Bold",
+          "origin": [
+            324.26,
+            153.0
+          ],
+          "size": 9.38,
+          "text": "COX-1 Inhibitor"
+        },
+        {
+          "bbox": [
+            54.0,
+            158.01,
+            178.91,
+            166.64
+          ],
+          "font": "LiberationSans",
+          "origin": [
+            54.0,
+            165.0
+          ],
+          "size": 7.73,
+          "text": "Donate NO · vasodilation · tolerance"
+        },
+        {
+          "bbox": [
+            324.26,
+            158.01,
+            443.14,
+            166.64
+          ],
+          "font": "LiberationSans",
+          "origin": [
+            324.26,
+            165.0
+          ],
+          "size": 7.73,
+          "text": "Irreversibly blocks thromboxane A₂"
+        },
+        {
+          "bbox": [
+            316.01,
+            181.05,
+            393.23,
+            189.01
+          ],
+          "font": "LiberationSans-Bold",
+          "origin": [
+            316.01,
+            187.5
+          ],
+          "size": 7.12,
+          "text": "P2Y₁₂ INHIBITORS"
+        },
+        {
+          "bbox": [
+            54.0,
+            181.26,
+            88.89,
+            191.74
+          ],
+          "font": "LiberationSans-Bold",
+          "origin": [
+            54.0,
+            189.75
+          ],
+          "size": 9.38,
+          "text": "Caution"
+        },
+        {
+          "bbox": [
+            54.0,
+            194.76,
+            135.13,
+            203.39
+          ],
+          "font": "LiberationSans",
+          "origin": [
+            54.0,
+            201.75
+          ],
+          "size": 7.73,
+          "text": "No sildenafil within 24 h"
+        },
+        {
+          "bbox": [
+            324.26,
+            197.01,
+            426.7,
+            207.49
+          ],
+          "font": "LiberationSans-Bold",
+          "origin": [
+            324.26,
+            205.5
+          ],
+          "size": 9.38,
+          "text": "Clopidogrel, Ticagrelor"
+        },
+        {
+          "bbox": [
+            324.26,
+            210.51,
+            413.13,
+            219.14
+          ],
+          "font": "LiberationSans",
+          "origin": [
+            324.26,
+            217.5
+          ],
+          "size": 7.73,
+          "text": "Block platelet aggregation"
+        },
+        {
+          "bbox": [
+            45.75,
+            217.05,
+            118.67,
+            225.01
+          ],
+          "font": "LiberationSans-Bold",
+          "origin": [
+            45.75,
+            223.5
+          ],
+          "size": 7.12,
+          "text": "BETA-BLOCKERS"
+        },
+        {
+          "bbox": [
+            316.01,
+            232.8,
+            376.29,
+            240.76
+          ],
+          "font": "LiberationSans-Bold",
+          "origin": [
+            316.01,
+            239.25
+          ],
+          "size": 7.12,
+          "text": "COMBINATION"
+        },
+        {
+          "bbox": [
+            54.0,
+            233.01,
+            96.71,
+            243.49
+          ],
+          "font": "LiberationSans-Bold",
+          "origin": [
+            54.0,
+            241.5
+          ],
+          "size": 9.38,
+          "text": "First-Line"
+        },
+        {
+          "bbox": [
+            54.0,
+            246.51,
+            201.23,
+            255.14
+          ],
+          "font": "LiberationSans",
+          "origin": [
+            54.0,
+            253.5
+          ],
+          "size": 7.73,
+          "text": "↓ rate & contractility · chronic stable angina"
+        },
+        {
+          "bbox": [
+            324.26,
+            248.76,
+            397.88,
+            259.24
+          ],
+          "font": "LiberationSans-Bold",
+          "origin": [
+            324.26,
+            257.25
+          ],
+          "size": 9.38,
+          "text": "Dual Antiplatelet"
+        },
+        {
+          "bbox": [
+            324.26,
+            262.26,
+            429.44,
+            270.89
+          ],
+          "font": "LiberationSans",
+          "origin": [
+            324.26,
+            269.25
+          ],
+          "size": 7.73,
+          "text": "Standard post-stent placement"
+        },
+        {
+          "bbox": [
+            45.75,
+            269.55,
+            179.67,
+            277.51
+          ],
+          "font": "LiberationSans-Bold",
+          "origin": [
+            45.75,
+            276.0
+          ],
+          "size": 7.12,
+          "text": "CALCIUM CHANNEL BLOCKERS"
+        },
+        {
+          "bbox": [
+            54.0,
+            285.51,
+            154.55,
+            295.99
+          ],
+          "font": "LiberationSans-Bold",
+          "origin": [
+            54.0,
+            294.0
+          ],
+          "size": 9.38,
+          "text": "Amlodipine, Verapamil"
+        },
+        {
+          "bbox": [
+            54.0,
+            299.01,
+            171.62,
+            307.64
+          ],
+          "font": "LiberationSans",
+          "origin": [
+            54.0,
+            306.0
+          ],
+          "size": 7.73,
+          "text": "Coronary vasodilation · ↓ afterload"
+        },
+        {
+          "bbox": [
+            48.0,
+            345.78,
+            352.13,
+            355.0
+          ],
+          "font": "LiberationSans-Bold",
+          "origin": [
+            48.0,
+            353.25
+          ],
+          "size": 8.25,
+          "text": "CLINICAL TAKEAWAY — EASE THE HEART, GUARD THE VESSEL"
+        },
+        {
+          "bbox": [
+            48.0,
+            384.51,
+            202.12,
+            393.14
+          ],
+          "font": "LiberationSans",
+          "origin": [
+            48.0,
+            391.5
+          ],
+          "size": 7.73,
+          "text": "antiplatelet therapy is standard after stenting."
+        }
+      ],
+      "textLayerPath": "assets/text/p001-fig-01.json",
+      "upscaled": false,
+      "width": 529.5,
+      "widthFraction": 0.8885,
+      "widthPx": 2219,
+      "x": 33.0,
+      "y": 86.25
+    },
+    "p001-fig-02": {
+      "aspectRatio": 1.0745,
+      "caption": "Antiplatelet Therapy P R E V E N T T H R O M B O S I S ASPIRIN COX-1 Inhibitor Irreversibly blocks thromboxane A₂ P2Y₁₂ INHIBITORS Clopidogrel, Ticagrelor Block platelet aggregatio",
+      "checksum": "f5ab56679854e78208e8b02b706a561211fb0bcd442c54322124dbe7ca595589",
+      "classification": "diagram_algo",
+      "classificationReason": "mixed-vector-raster-labels",
+      "displayHeightPx": 322,
+      "displayWidthPx": 346,
+      "dpi": 303,
+      "fallback": false,
+      "figureId": "p001-fig-02",
+      "figureLabel": null,
+      "filePath": "assets/processed/p001-fig-02.png",
+      "hasRaster": true,
+      "hasVector": true,
+      "height": 241.5,
+      "heightFraction": 0.2865,
+      "heightPx": 1019,
+      "labelCount": 11,
+      "pageHeight": 842.88,
+      "pageWidth": 595.92,
+      "rasterXrefs": [
+        0
+      ],
+      "sourceChecksum": "ce74ec606541aa6514d74ad03e3fb6febc5efc96701a395b0fc36bee6790d806",
+      "sourceDpi": 300,
+      "sourceFilePath": "assets/source/p001-fig-02.png",
+      "sourceHeightPx": 0,
+      "sourcePage": 1,
+      "sourceWidthPx": 0,
+      "status": "extracted",
+      "textContentItems": [
+        {
+          "bbox": [
+            316.01,
+            95.71,
+            438.57,
+            109.95
+          ],
+          "font": "LiberationSans-Bold",
+          "origin": [
+            316.01,
+            107.25
+          ],
+          "size": 12.75,
+          "text": "Antiplatelet Therapy"
+        },
+        {
+          "bbox": [
+            316.01,
+            113.14,
+            414.64,
+            120.68
+          ],
+          "font": "LiberationSans-Bold",
+          "origin": [
+            316.01,
+            119.25
+          ],
+          "size": 6.75,
+          "text": "P R E V E N T T H R O M B O S I S"
+        },
+        {
+          "bbox": [
+            316.01,
+            128.55,
+            350.76,
+            136.51
+          ],
+          "font": "LiberationSans-Bold",
+          "origin": [
+            316.01,
+            135.0
+          ],
+          "size": 7.12,
+          "text": "ASPIRIN"
+        },
+        {
+          "bbox": [
+            324.26,
+            144.51,
+            393.01,
+            154.99
+          ],
+          "font": "LiberationSans-Bold",
+          "origin": [
+            324.26,
+            153.0
+          ],
+          "size": 9.38,
+          "text": "COX-1 Inhibitor"
+        },
+        {
+          "bbox": [
+            324.26,
+            158.01,
+            443.14,
+            166.64
+          ],
+          "font": "LiberationSans",
+          "origin": [
+            324.26,
+            165.0
+          ],
+          "size": 7.73,
+          "text": "Irreversibly blocks thromboxane A₂"
+        },
+        {
+          "bbox": [
+            316.01,
+            181.05,
+            393.23,
+            189.01
+          ],
+          "font": "LiberationSans-Bold",
+          "origin": [
+            316.01,
+            187.5
+          ],
+          "size": 7.12,
+          "text": "P2Y₁₂ INHIBITORS"
+        },
+        {
+          "bbox": [
+            324.26,
+            197.01,
+            426.7,
+            207.49
+          ],
+          "font": "LiberationSans-Bold",
+          "origin": [
+            324.26,
+            205.5
+          ],
+          "size": 9.38,
+          "text": "Clopidogrel, Ticagrelor"
+        },
+        {
+          "bbox": [
+            324.26,
+            210.51,
+            413.13,
+            219.14
+          ],
+          "font": "LiberationSans",
+          "origin": [
+            324.26,
+            217.5
+          ],
+          "size": 7.73,
+          "text": "Block platelet aggregation"
+        },
+        {
+          "bbox": [
+            316.01,
+            232.8,
+            376.29,
+            240.76
+          ],
+          "font": "LiberationSans-Bold",
+          "origin": [
+            316.01,
+            239.25
+          ],
+          "size": 7.12,
+          "text": "COMBINATION"
+        },
+        {
+          "bbox": [
+            324.26,
+            248.76,
+            397.88,
+            259.24
+          ],
+          "font": "LiberationSans-Bold",
+          "origin": [
+            324.26,
+            257.25
+          ],
+          "size": 9.38,
+          "text": "Dual Antiplatelet"
+        },
+        {
+          "bbox": [
+            324.26,
+            262.26,
+            429.44,
+            270.89
+          ],
+          "font": "LiberationSans",
+          "origin": [
+            324.26,
+            269.25
+          ],
+          "size": 7.73,
+          "text": "Standard post-stent placement"
+        }
+      ],
+      "textLayerPath": "assets/text/p001-fig-02.json",
+      "upscaled": false,
+      "width": 259.5,
+      "widthFraction": 0.4355,
+      "widthPx": 1093,
+      "x": 303.0,
+      "y": 86.25
+    },
+    "p001-fig-03": {
+      "aspectRatio": 6.5066,
+      "caption": "Caution No sildenafil within 24 h",
+      "checksum": "d1ef7d5b6d7be05dd6367ebb08e2bd09e0f0d68b2ac16c179b8e49721a9e55f9",
+      "classification": "ambiguous",
+      "classificationReason": "wf=0.40;ar=6.51;labels=2",
+      "displayHeightPx": 49,
+      "displayWidthPx": 316,
+      "dpi": 308,
+      "fallback": false,
+      "figureId": "p001-fig-03",
+      "figureLabel": null,
+      "filePath": "assets/processed/p001-fig-03.png",
+      "hasRaster": true,
+      "hasVector": false,
+      "height": 36.48,
+      "heightFraction": 0.0433,
+      "heightPx": 178,
+      "labelCount": 2,
+      "pageHeight": 842.88,
+      "pageWidth": 595.92,
+      "rasterXrefs": [
+        0
+      ],
+      "sourceChecksum": "34167ebba3f24497dcc9d985681379932c6da6a67d62ad8f70fb593f91499286",
+      "sourceDpi": 300,
+      "sourceFilePath": "assets/source/p001-fig-03.png",
+      "sourceHeightPx": 0,
+      "sourcePage": 1,
+      "sourceWidthPx": 0,
+      "status": "extracted",
+      "textContentItems": [
+        {
+          "bbox": [
+            54.0,
+            181.26,
+            88.89,
+            191.74
+          ],
+          "font": "LiberationSans-Bold",
+          "origin": [
+            54.0,
+            189.75
+          ],
+          "size": 9.38,
+          "text": "Caution"
+        },
+        {
+          "bbox": [
+            54.0,
+            194.76,
+            135.13,
+            203.39
+          ],
+          "font": "LiberationSans",
+          "origin": [
+            54.0,
+            201.75
+          ],
+          "size": 7.73,
+          "text": "No sildenafil within 24 h"
+        }
+      ],
+      "textLayerPath": "assets/text/p001-fig-03.json",
+      "upscaled": false,
+      "width": 237.36,
+      "widthFraction": 0.3983,
+      "widthPx": 1015,
+      "x": 43.68,
+      "y": 175.68
+    },
+    "p001-fig-04": {
+      "aspectRatio": 6.4902,
+      "caption": "Clopidogrel, Ticagrelor Block platelet aggregation",
+      "checksum": "4d615729088ffa28580df65c78406614ccc8900a33bc0ac95c62eda8a0ce7b10",
+      "classification": "ambiguous",
+      "classificationReason": "wf=0.40;ar=6.49;labels=2",
+      "displayHeightPx": 49,
+      "displayWidthPx": 318,
+      "dpi": 308,
+      "fallback": false,
+      "figureId": "p001-fig-04",
+      "figureLabel": null,
+      "filePath": "assets/processed/p001-fig-04.png",
+      "hasRaster": true,
+      "hasVector": false,
+      "height": 36.72,
+      "heightFraction": 0.0436,
+      "heightPx": 179,
+      "labelCount": 2,
+      "pageHeight": 842.88,
+      "pageWidth": 595.92,
+      "rasterXrefs": [
+        0
+      ],
+      "sourceChecksum": "4d2671bc42516c911d26371cc90f1aeb908616b1f44de7bf7e0fac9f272ea767",
+      "sourceDpi": 300,
+      "sourceFilePath": "assets/source/p001-fig-04.png",
+      "sourceHeightPx": 0,
+      "sourcePage": 1,
+      "sourceWidthPx": 0,
+      "status": "extracted",
+      "textContentItems": [
+        {
+          "bbox": [
+            324.26,
+            197.01,
+            426.7,
+            207.49
+          ],
+          "font": "LiberationSans-Bold",
+          "origin": [
+            324.26,
+            205.5
+          ],
+          "size": 9.38,
+          "text": "Clopidogrel, Ticagrelor"
+        },
+        {
+          "bbox": [
+            324.26,
+            210.51,
+            413.13,
+            219.14
+          ],
+          "font": "LiberationSans",
+          "origin": [
+            324.26,
+            217.5
+          ],
+          "size": 7.73,
+          "text": "Block platelet aggregation"
+        }
+      ],
+      "textLayerPath": "assets/text/p001-fig-04.json",
+      "upscaled": false,
+      "width": 238.32,
+      "widthFraction": 0.3999,
+      "widthPx": 1019,
+      "x": 313.68,
+      "y": 191.28
+    },
+    "p001-fig-05": {
+      "aspectRatio": 6.3397,
+      "caption": "First-Line ↓ rate & contractility · chronic stable angina",
+      "checksum": "7494b640ff64fec90822ab1fa4356b9358504faa865a90043256732be96b47f4",
+      "classification": "ambiguous",
+      "classificationReason": "wf=0.40;ar=6.34;labels=2",
+      "displayHeightPx": 50,
+      "displayWidthPx": 316,
+      "dpi": 308,
+      "fallback": false,
+      "figureId": "p001-fig-05",
+      "figureLabel": null,
+      "filePath": "assets/processed/p001-fig-05.png",
+      "hasRaster": true,
+      "hasVector": false,
+      "height": 37.44,
+      "heightFraction": 0.0444,
+      "heightPx": 182,
+      "labelCount": 2,
+      "pageHeight": 842.88,
+      "pageWidth": 595.92,
+      "rasterXrefs": [
+        0
+      ],
+      "sourceChecksum": "2ae1c84be06899deb6dc02082113925c5453d86be9d0f9d4c9ff6e1db962081a",
+      "sourceDpi": 300,
+      "sourceFilePath": "assets/source/p001-fig-05.png",
+      "sourceHeightPx": 0,
+      "sourcePage": 1,
+      "sourceWidthPx": 0,
+      "status": "extracted",
+      "textContentItems": [
+        {
+          "bbox": [
+            54.0,
+            233.01,
+            96.71,
+            243.49
+          ],
+          "font": "LiberationSans-Bold",
+          "origin": [
+            54.0,
+            241.5
+          ],
+          "size": 9.38,
+          "text": "First-Line"
+        },
+        {
+          "bbox": [
+            54.0,
+            246.51,
+            201.23,
+            255.14
+          ],
+          "font": "LiberationSans",
+          "origin": [
+            54.0,
+            253.5
+          ],
+          "size": 7.73,
+          "text": "↓ rate & contractility · chronic stable angina"
+        }
+      ],
+      "textLayerPath": "assets/text/p001-fig-05.json",
+      "upscaled": false,
+      "width": 237.36,
+      "widthFraction": 0.3983,
+      "widthPx": 1015,
+      "x": 43.68,
+      "y": 227.28
+    },
+    "p001-fig-06": {
+      "aspectRatio": 6.4065,
+      "caption": "Dual Antiplatelet Standard post-stent placement",
+      "checksum": "9f7b10b00c7d7bd998279eecf2c75d3a414307b6ffb1cf7a3ca5d116378d1f33",
+      "classification": "ambiguous",
+      "classificationReason": "wf=0.40;ar=6.41;labels=2",
+      "displayHeightPx": 50,
+      "displayWidthPx": 318,
+      "dpi": 308,
+      "fallback": false,
+      "figureId": "p001-fig-06",
+      "figureLabel": null,
+      "filePath": "assets/processed/p001-fig-06.png",
+      "hasRaster": true,
+      "hasVector": false,
+      "height": 37.2,
+      "heightFraction": 0.0441,
+      "heightPx": 181,
+      "labelCount": 2,
+      "pageHeight": 842.88,
+      "pageWidth": 595.92,
+      "rasterXrefs": [
+        0
+      ],
+      "sourceChecksum": "f5df5daa86625b9f32a170d236f1d4da303a85e661b6e604b10bdcd7e1f9c0e5",
+      "sourceDpi": 300,
+      "sourceFilePath": "assets/source/p001-fig-06.png",
+      "sourceHeightPx": 0,
+      "sourcePage": 1,
+      "sourceWidthPx": 0,
+      "status": "extracted",
+      "textContentItems": [
+        {
+          "bbox": [
+            324.26,
+            248.76,
+            397.88,
+            259.24
+          ],
+          "font": "LiberationSans-Bold",
+          "origin": [
+            324.26,
+            257.25
+          ],
+          "size": 9.38,
+          "text": "Dual Antiplatelet"
+        },
+        {
+          "bbox": [
+            324.26,
+            262.26,
+            429.44,
+            270.89
+          ],
+          "font": "LiberationSans",
+          "origin": [
+            324.26,
+            269.25
+          ],
+          "size": 7.73,
+          "text": "Standard post-stent placement"
+        }
+      ],
+      "textLayerPath": "assets/text/p001-fig-06.json",
+      "upscaled": false,
+      "width": 238.32,
+      "widthFraction": 0.3999,
+      "widthPx": 1019,
+      "x": 313.68,
+      "y": 243.12
+    },
+    "p001-fig-07": {
+      "aspectRatio": 6.5066,
+      "caption": "Amlodipine, Verapamil Coronary vasodilation · ↓ afterload",
+      "checksum": "a100b6652c29dc2e26aa5b001c100018b13180049f44d4f5d5fd0a5d30bd2cfc",
+      "classification": "ambiguous",
+      "classificationReason": "wf=0.40;ar=6.51;labels=2",
+      "displayHeightPx": 49,
+      "displayWidthPx": 316,
+      "dpi": 308,
+      "fallback": false,
+      "figureId": "p001-fig-07",
+      "figureLabel": null,
+      "filePath": "assets/processed/p001-fig-07.png",
+      "hasRaster": true,
+      "hasVector": false,
+      "height": 36.48,
+      "heightFraction": 0.0433,
+      "heightPx": 178,
+      "labelCount": 2,
+      "pageHeight": 842.88,
+      "pageWidth": 595.92,
+      "rasterXrefs": [
+        0
+      ],
+      "sourceChecksum": "929885d76dc78b6c7cbad0829f66e93fcf5e70c77f3014be5b50f917397f81d7",
+      "sourceDpi": 300,
+      "sourceFilePath": "assets/source/p001-fig-07.png",
+      "sourceHeightPx": 0,
+      "sourcePage": 1,
+      "sourceWidthPx": 0,
+      "status": "extracted",
+      "textContentItems": [
+        {
+          "bbox": [
+            54.0,
+            285.51,
+            154.55,
+            295.99
+          ],
+          "font": "LiberationSans-Bold",
+          "origin": [
+            54.0,
+            294.0
+          ],
+          "size": 9.38,
+          "text": "Amlodipine, Verapamil"
+        },
+        {
+          "bbox": [
+            54.0,
+            299.01,
+            171.62,
+            307.64
+          ],
+          "font": "LiberationSans",
+          "origin": [
+            54.0,
+            306.0
+          ],
+          "size": 7.73,
+          "text": "Coronary vasodilation · ↓ afterload"
+        }
+      ],
+      "textLayerPath": "assets/text/p001-fig-07.json",
+      "upscaled": false,
+      "width": 237.36,
+      "widthFraction": 0.3983,
+      "widthPx": 1015,
+      "x": 43.68,
+      "y": 279.84
+    },
+    "p001-fig-08": {
+      "aspectRatio": 0.9959,
+      "caption": "",
+      "checksum": "f90e52fc95179c3b41dfb4db5915b19cfb1147a2277ca41e116f29f55d07b356",
+      "classification": "ambiguous",
+      "classificationReason": "wf=0.10;ar=1.00;labels=0",
+      "displayHeightPx": 78,
+      "displayWidthPx": 77,
+      "dpi": 332,
+      "fallback": false,
+      "figureId": "p001-fig-08",
+      "figureLabel": null,
+      "filePath": "assets/processed/p001-fig-08.png",
+      "hasRaster": true,
+      "hasVector": false,
+      "height": 58.32,
+      "heightFraction": 0.0692,
+      "heightPx": 269,
+      "labelCount": 0,
+      "pageHeight": 842.88,
+      "pageWidth": 595.92,
+      "rasterXrefs": [
+        0,
+        49
+      ],
+      "sourceChecksum": "a7e5901a7e37e6c2144c9ac4f9741f7af54254abb743339176988cc9a583142e",
+      "sourceDpi": 300,
+      "sourceFilePath": "assets/source/p001-fig-08.png",
+      "sourceHeightPx": 0,
+      "sourcePage": 1,
+      "sourceWidthPx": 0,
+      "status": "extracted",
+      "textContentItems": [],
+      "textLayerPath": null,
+      "upscaled": false,
+      "width": 58.08,
+      "widthFraction": 0.0975,
+      "widthPx": 268,
+      "x": 508.8,
+      "y": 777.84
+    }
+  },
+  "minEffectiveDpi": 200,
+  "pageCount": 1,
+  "pagesExtracted": 1,
+  "renderDpi": 300,
+  "schemaVersion": "1.0",
+  "sourcePdf": "R1.pdf",
+  "sourcePdfSha256": "433ea1f682ad9f153437458ebbbea684f26968eba218fb7132137e0ffd1729c9"
+}

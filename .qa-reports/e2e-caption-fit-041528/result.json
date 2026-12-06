@@ -1,0 +1,261 @@
+{
+  "input": {
+    "pdfPath": "Antiarrhythmic_Booklet.pdf",
+    "pages": 26,
+    "subject": "Sodium channel blockade and antiarrhythmic drug classification",
+    "targetPages": 15
+  },
+  "figures": [
+    {
+      "id": "EDU-TOPUP-1",
+      "tier": "generated_svg",
+      "sectionId": "definition",
+      "listed": true,
+      "sha256": "f9e0802b32447a535f78e90e606ef2ff8a45caf0a5787286d6f9d24c158c3240",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 1,
+      "overlap": 5,
+      "caption": "Definition — Sodium channel blockade and antiarrhythmic drug classification"
+    },
+    {
+      "id": "EDU-TOPUP-2",
+      "tier": "generated_svg",
+      "sectionId": "at-a-glance",
+      "listed": true,
+      "sha256": "02f0e0eab01d2bf28fe6938a18da2f71e9fc6bc90de2bd79f87db58186504f5b",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 2,
+      "overlap": 5,
+      "caption": "At a Glance / Visual Infographic — Sodium channel blockade and antiarrhythmic drug classif"
+    },
+    {
+      "id": "EDU-TOPUP-3",
+      "tier": "generated_svg",
+      "sectionId": "life-cycle-physiology",
+      "listed": true,
+      "sha256": "55e718be27576fe7ed44cbd75c5dfea7618b8ea52582eca7059564e3d7366728",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 3,
+      "overlap": 5,
+      "caption": "Life Cycle or Physiology — Sodium channel blockade and antiarrhythmic drug classification"
+    },
+    {
+      "id": "EDU-TOPUP-4",
+      "tier": "generated_svg",
+      "sectionId": "etiology-causes",
+      "listed": true,
+      "sha256": "86c5412d642b375e1b65c0972f70992f45b37bf811e3bd1dcb8780f377871b60",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 4,
+      "overlap": 4,
+      "caption": "Etiology and Causes — Sodium channel blockade and antiarrhythmic drug classification"
+    },
+    {
+      "id": "EDU-TOPUP-5",
+      "tier": "generated_svg",
+      "sectionId": "classification-nomenclature",
+      "listed": true,
+      "sha256": "4aa2792f1f3552f362a95fb5f364e9e4ba134818c1b86c26efabdebc069361c0",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 5,
+      "overlap": 5,
+      "caption": "Classification and Nomenclature — Sodium channel blockade and antiarrhythmic drug classifi"
+    },
+    {
+      "id": "EDU-TOPUP-6",
+      "tier": "generated_svg",
+      "sectionId": "mechanism-of-action",
+      "listed": true,
+      "sha256": "9305d53d3677e1ff706a25a84191601b8ae6161ca9d9ea296f85a8320ac36a35",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 6,
+      "overlap": 4,
+      "caption": "Mechanism of Action — Sodium channel blockade and antiarrhythmic drug classification"
+    },
+    {
+      "id": "EDU-TOPUP-7",
+      "tier": "generated_svg",
+      "sectionId": "drugs-pharmacological-agents",
+      "listed": true,
+      "sha256": "4640150fedf5396e36b156522020e25935936aa6c764862ceb8d6e85ad1976f1",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 7,
+      "overlap": 5,
+      "caption": "Drugs / Pharmacological Agents — Sodium channel blockade and antiarrhythmic drug classific"
+    },
+    {
+      "id": "EDU-TOPUP-8",
+      "tier": "generated_svg",
+      "sectionId": "pharmacokinetics-adme",
+      "listed": true,
+      "sha256": "7ccf742846f97e869d2a83e0e496d5d93c3ac955dd0e3065feb7907cd4a701a0",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 8,
+      "overlap": 4,
+      "caption": "Pharmacokinetics (ADME) — Sodium channel blockade and antiarrhythmic drug classification"
+    }
+  ],
+  "sections": [
+    {
+      "id": "definition",
+      "heading": "Definition",
+      "figures": 1,
+      "bodyChars": 1050
+    },
+    {
+      "id": "at-a-glance",
+      "heading": "At a Glance / Visual Infographic",
+      "figures": 1,
+      "bodyChars": 776
+    },
+    {
+      "id": "life-cycle-physiology",
+      "heading": "Life Cycle or Physiology",
+      "figures": 1,
+      "bodyChars": 1032
+    },
+    {
+      "id": "etiology-causes",
+      "heading": "Etiology and Causes",
+      "figures": 1,
+      "bodyChars": 838
+    },
+    {
+      "id": "classification-nomenclature",
+      "heading": "Classification and Nomenclature",
+      "figures": 1,
+      "bodyChars": 650
+    },
+    {
+      "id": "mechanism-of-action",
+      "heading": "Mechanism of Action",
+      "figures": 1,
+      "bodyChars": 822
+    },
+    {
+      "id": "drugs-pharmacological-agents",
+      "heading": "Drugs / Pharmacological Agents",
+      "figures": 1,
+      "bodyChars": 667
+    },
+    {
+      "id": "pharmacokinetics-adme",
+      "heading": "Pharmacokinetics (ADME)",
+      "figures": 1,
+      "bodyChars": 1032
+    },
+    {
+      "id": "pharmacodynamics",
+      "heading": "Pharmacodynamics",
+      "figures": 0,
+      "bodyChars": 848
+    },
+    {
+      "id": "therapeutic-indications",
+      "heading": "Therapeutic Indications",
+      "figures": 0,
+      "bodyChars": 880
+    },
+    {
+      "id": "contraindications-cautions",
+      "heading": "Contraindications and Cautions",
+      "figures": 0,
+      "bodyChars": 662
+    },
+    {
+      "id": "adverse-drug-reactions",
+      "heading": "Adverse Drug Reactions",
+      "figures": 0,
+      "bodyChars": 750
+    },
+    {
+      "id": "drug-interactions",
+      "heading": "Drug Interactions",
+      "figures": 0,
+      "bodyChars": 818
+    },
+    {
+      "id": "therapeutic-monitoring",
+      "heading": "Therapeutic Monitoring",
+      "figures": 0,
+      "bodyChars": 751
+    },
+    {
+      "id": "special-populations",
+      "heading": "Special Populations",
+      "figures": 0,
+      "bodyChars": 853
+    },
+    {
+      "id": "overdose-toxicity",
+      "heading": "Overdose and Toxicity Management",
+      "figures": 0,
+      "bodyChars": 829
+    },
+    {
+      "id": "quick-summary",
+      "heading": "Quick Summary",
+      "figures": 0,
+      "bodyChars": 1267
+    },
+    {
+      "id": "self-test-mcq",
+      "heading": "Self-test: 10 MCQs with Answer and Explanation",
+      "figures": 0,
+      "bodyChars": 1160
+    }
+  ],
+  "imageAudit": {
+    "images": 26,
+    "broken": 0,
+    "failures": []
+  },
+  "pdfAudit": {
+    "filename": "depolarised-ischaemic-tissue-conduction-slowing-esmolol-aten-publication.pdf",
+    "bytes": 12679582,
+    "numPages": 15,
+    "ink": [
+      0.511,
+      0.362,
+      0.42,
+      0.328,
+      0.374,
+      0.361,
+      0.422,
+      0.293,
+      0.269,
+      0.303,
+      0.328,
+      0.345,
+      0.286,
+      0.277,
+      0.092
+    ]
+  },
+  "qa": {
+    "pass": true,
+    "visuals": 8,
+    "texts": 26,
+    "blockers": []
+  },
+  "artifacts": {
+    "htmlChars": 122745,
+    "pdfBytes": 12679582
+  }
+}

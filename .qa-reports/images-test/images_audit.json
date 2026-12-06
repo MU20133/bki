@@ -1,0 +1,1060 @@
+{
+  "excluded": [
+    {
+      "hasRaster": true,
+      "hasVector": false,
+      "height": 510.24,
+      "reason": "page-background",
+      "sourcePage": 1,
+      "width": 283.44,
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 90.55,
+      "reason": "text-block",
+      "sourcePage": 4,
+      "width": 232.44,
+      "x": 25.52,
+      "y": 399.13
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 277.91,
+      "reason": "table-grid",
+      "sourcePage": 5,
+      "width": 232.44,
+      "x": 25.52,
+      "y": 26.17
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 81.83,
+      "reason": "table-grid",
+      "sourcePage": 5,
+      "width": 232.44,
+      "x": 25.52,
+      "y": 337.64
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 283.46,
+      "reason": "too-small",
+      "sourcePage": 7,
+      "width": 9.92,
+      "x": 62.37,
+      "y": 169.46
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 162.58,
+      "reason": "text-block",
+      "sourcePage": 8,
+      "width": 232.44,
+      "x": 25.52,
+      "y": 327.09
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 9.13,
+      "reason": "too-small",
+      "sourcePage": 14,
+      "width": 3.42,
+      "x": 240.96,
+      "y": 27.2
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 197.02,
+      "reason": "text-block",
+      "sourcePage": 15,
+      "width": 232.44,
+      "x": 19.85,
+      "y": 259.5
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 14.17,
+      "reason": "too-small",
+      "sourcePage": 16,
+      "width": 38.27,
+      "x": -14.17,
+      "y": 169.49
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 227.68,
+      "reason": "text-block",
+      "sourcePage": 17,
+      "width": 277.8,
+      "x": 19.85,
+      "y": 27.76
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 135.94,
+      "reason": "text-block",
+      "sourcePage": 17,
+      "width": 232.44,
+      "x": 19.85,
+      "y": 326.94
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 14.17,
+      "reason": "too-small",
+      "sourcePage": 18,
+      "width": 38.27,
+      "x": -14.17,
+      "y": 169.49
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 139.27,
+      "reason": "text-block",
+      "sourcePage": 18,
+      "width": 232.44,
+      "x": 31.19,
+      "y": 225.18
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 216.14,
+      "reason": "text-block",
+      "sourcePage": 19,
+      "width": 232.44,
+      "x": 19.85,
+      "y": 273.54
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 14.17,
+      "reason": "too-small",
+      "sourcePage": 20,
+      "width": 38.27,
+      "x": -14.17,
+      "y": 169.49
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 83.6,
+      "reason": "table-grid",
+      "sourcePage": 22,
+      "width": 278.04,
+      "x": -14.17,
+      "y": 100.06
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 9.2,
+      "reason": "too-small",
+      "sourcePage": 22,
+      "width": 232.44,
+      "x": 31.31,
+      "y": 100.06
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 125.32,
+      "reason": "text-block",
+      "sourcePage": 22,
+      "width": 232.44,
+      "x": 31.19,
+      "y": 359.38
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 14.17,
+      "reason": "too-small",
+      "sourcePage": 24,
+      "width": 38.27,
+      "x": -14.17,
+      "y": 169.49
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 221.32,
+      "reason": "text-block",
+      "sourcePage": 24,
+      "width": 232.44,
+      "x": 31.19,
+      "y": 268.36
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 153.7,
+      "reason": "text-block",
+      "sourcePage": 26,
+      "width": 277.79,
+      "x": -14.17,
+      "y": 29.96
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 252.52,
+      "reason": "text-block",
+      "sourcePage": 26,
+      "width": 232.44,
+      "x": 31.19,
+      "y": 226.52
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 14.17,
+      "reason": "too-small",
+      "sourcePage": 28,
+      "width": 38.27,
+      "x": -14.17,
+      "y": 169.49
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 11.34,
+      "reason": "too-small",
+      "sourcePage": 28,
+      "width": 232.44,
+      "x": 31.19,
+      "y": 404.86
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 14.17,
+      "reason": "too-small",
+      "sourcePage": 30,
+      "width": 38.27,
+      "x": -14.17,
+      "y": 169.49
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 112.16,
+      "reason": "text-block",
+      "sourcePage": 30,
+      "width": 232.44,
+      "x": 31.19,
+      "y": 278.13
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 209.61,
+      "reason": "table-grid",
+      "sourcePage": 31,
+      "width": 277.8,
+      "x": 19.85,
+      "y": 27.76
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 99.51,
+      "reason": "table-grid",
+      "sourcePage": 31,
+      "width": 232.69,
+      "x": 19.85,
+      "y": 358.53
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 14.17,
+      "reason": "too-small",
+      "sourcePage": 32,
+      "width": 38.27,
+      "x": -14.17,
+      "y": 169.49
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 309.02,
+      "reason": "text-block",
+      "sourcePage": 33,
+      "width": 277.8,
+      "x": 19.85,
+      "y": 27.76
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 14.17,
+      "reason": "too-small",
+      "sourcePage": 34,
+      "width": 38.27,
+      "x": -14.17,
+      "y": 169.49
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 46.01,
+      "reason": "table-grid",
+      "sourcePage": 34,
+      "width": 98.75,
+      "x": 165.44,
+      "y": 78.71
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 119.3,
+      "reason": "text-block",
+      "sourcePage": 34,
+      "width": 232.44,
+      "x": 31.19,
+      "y": 209.27
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 27.6,
+      "reason": "table-grid",
+      "sourcePage": 34,
+      "width": 218.52,
+      "x": 31.19,
+      "y": 461.76
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 449.61,
+      "reason": "text-block",
+      "sourcePage": 35,
+      "width": 277.8,
+      "x": 19.85,
+      "y": 27.76
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 14.17,
+      "reason": "too-small",
+      "sourcePage": 36,
+      "width": 38.27,
+      "x": -14.17,
+      "y": 169.49
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 135.94,
+      "reason": "text-block",
+      "sourcePage": 37,
+      "width": 232.44,
+      "x": 19.85,
+      "y": 340.74
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 10.84,
+      "reason": "too-small",
+      "sourcePage": 38,
+      "width": 14.65,
+      "x": 240.98,
+      "y": 20.47
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 130.13,
+      "reason": "text-block",
+      "sourcePage": 39,
+      "width": 277.8,
+      "x": 19.85,
+      "y": 183.66
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 133.32,
+      "reason": "text-block",
+      "sourcePage": 39,
+      "width": 232.44,
+      "x": 19.85,
+      "y": 320.17
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 14.14,
+      "reason": "too-small",
+      "sourcePage": 40,
+      "width": 38.27,
+      "x": -14.17,
+      "y": 183.66
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 14.14,
+      "reason": "too-small",
+      "sourcePage": 41,
+      "width": 38.27,
+      "x": 259.38,
+      "y": 183.66
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 157.75,
+      "reason": "table-grid",
+      "sourcePage": 42,
+      "width": 277.79,
+      "x": -14.17,
+      "y": 137.14
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 166.37,
+      "reason": "text-block",
+      "sourcePage": 42,
+      "width": 232.44,
+      "x": 31.19,
+      "y": 302.33
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 363.05,
+      "reason": "text-block",
+      "sourcePage": 43,
+      "width": 277.8,
+      "x": 19.85,
+      "y": 76.3
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 14.14,
+      "reason": "too-small",
+      "sourcePage": 44,
+      "width": 38.27,
+      "x": -14.17,
+      "y": 183.66
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 14.14,
+      "reason": "too-small",
+      "sourcePage": 45,
+      "width": 38.27,
+      "x": 259.38,
+      "y": 183.66
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 14.14,
+      "reason": "too-small",
+      "sourcePage": 46,
+      "width": 38.27,
+      "x": -14.17,
+      "y": 183.66
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 250.97,
+      "reason": "table-grid",
+      "sourcePage": 47,
+      "width": 274.71,
+      "x": 22.93,
+      "y": 174.27
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 14.14,
+      "reason": "too-small",
+      "sourcePage": 48,
+      "width": 38.27,
+      "x": -14.17,
+      "y": 183.66
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 14.14,
+      "reason": "too-small",
+      "sourcePage": 49,
+      "width": 38.27,
+      "x": 259.38,
+      "y": 183.66
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 450.92,
+      "reason": "table-grid",
+      "sourcePage": 50,
+      "width": 277.8,
+      "x": -14.17,
+      "y": 38.28
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 16.7,
+      "reason": "too-small",
+      "sourcePage": 50,
+      "width": 232.19,
+      "x": 31.31,
+      "y": 38.28
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 145.38,
+      "reason": "table-grid",
+      "sourcePage": 52,
+      "width": 145.31,
+      "x": 31.31,
+      "y": 209.42
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 74.01,
+      "reason": "table-grid",
+      "sourcePage": 52,
+      "width": 145.12,
+      "x": 31.31,
+      "y": 65.98
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 100.8,
+      "reason": "table-grid",
+      "sourcePage": 52,
+      "width": 145.12,
+      "x": 31.41,
+      "y": 388.88
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 33.84,
+      "reason": "text-block",
+      "sourcePage": 52,
+      "width": 145.31,
+      "x": 31.31,
+      "y": 354.92
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 14.14,
+      "reason": "too-small",
+      "sourcePage": 53,
+      "width": 38.27,
+      "x": 259.38,
+      "y": 183.66
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 421.6,
+      "reason": "text-block",
+      "sourcePage": 53,
+      "width": 149.81,
+      "x": 20.06,
+      "y": 68.08
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 14.14,
+      "reason": "too-small",
+      "sourcePage": 54,
+      "width": 38.27,
+      "x": -14.17,
+      "y": 183.66
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 11.34,
+      "reason": "too-small",
+      "sourcePage": 54,
+      "width": 232.44,
+      "x": 31.19,
+      "y": 436.2
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 198.3,
+      "reason": "text-block",
+      "sourcePage": 55,
+      "width": 277.8,
+      "x": 19.85,
+      "y": 147.16
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 113.47,
+      "reason": "text-block",
+      "sourcePage": 55,
+      "width": 232.44,
+      "x": 19.85,
+      "y": 352.3
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 71.91,
+      "reason": "text-block",
+      "sourcePage": 56,
+      "width": 277.79,
+      "x": -14.17,
+      "y": 183.66
+    },
+    {
+      "hasRaster": true,
+      "hasVector": true,
+      "height": 9.11,
+      "reason": "too-small",
+      "sourcePage": 57,
+      "width": 10.65,
+      "x": 186.35,
+      "y": 108.0
+    },
+    {
+      "hasRaster": true,
+      "hasVector": true,
+      "height": 18.0,
+      "reason": "too-small",
+      "sourcePage": 57,
+      "width": 12.0,
+      "x": 183.0,
+      "y": 114.0
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 14.14,
+      "reason": "too-small",
+      "sourcePage": 57,
+      "width": 38.27,
+      "x": 259.38,
+      "y": 183.66
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 14.14,
+      "reason": "too-small",
+      "sourcePage": 58,
+      "width": 38.27,
+      "x": -14.17,
+      "y": 183.66
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 14.14,
+      "reason": "too-small",
+      "sourcePage": 59,
+      "width": 38.27,
+      "x": 259.38,
+      "y": 183.66
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 14.14,
+      "reason": "too-small",
+      "sourcePage": 60,
+      "width": 38.27,
+      "x": -14.17,
+      "y": 183.66
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 155.9,
+      "reason": "repeated-furniture (8 pages)",
+      "sourcePage": 15,
+      "width": 38.27,
+      "x": 259.38,
+      "y": 27.76
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 155.9,
+      "reason": "repeated-furniture (8 pages)",
+      "sourcePage": 19,
+      "width": 38.27,
+      "x": 259.38,
+      "y": 27.76
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 155.9,
+      "reason": "repeated-furniture (8 pages)",
+      "sourcePage": 21,
+      "width": 38.27,
+      "x": 259.38,
+      "y": 27.76
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 155.9,
+      "reason": "repeated-furniture (8 pages)",
+      "sourcePage": 23,
+      "width": 38.27,
+      "x": 259.38,
+      "y": 27.76
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 155.9,
+      "reason": "repeated-furniture (8 pages)",
+      "sourcePage": 25,
+      "width": 38.27,
+      "x": 259.38,
+      "y": 27.76
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 155.9,
+      "reason": "repeated-furniture (8 pages)",
+      "sourcePage": 27,
+      "width": 38.27,
+      "x": 259.38,
+      "y": 27.76
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 155.9,
+      "reason": "repeated-furniture (8 pages)",
+      "sourcePage": 29,
+      "width": 38.27,
+      "x": 259.38,
+      "y": 27.76
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 155.9,
+      "reason": "repeated-furniture (8 pages)",
+      "sourcePage": 37,
+      "width": 38.27,
+      "x": 259.38,
+      "y": 27.76
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 136.06,
+      "reason": "repeated-furniture (11 pages)",
+      "sourcePage": 39,
+      "width": 38.27,
+      "x": 259.38,
+      "y": 27.76
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 136.06,
+      "reason": "repeated-furniture (11 pages)",
+      "sourcePage": 41,
+      "width": 38.27,
+      "x": 259.38,
+      "y": 27.76
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 136.06,
+      "reason": "repeated-furniture (11 pages)",
+      "sourcePage": 43,
+      "width": 38.27,
+      "x": 259.38,
+      "y": 27.76
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 136.06,
+      "reason": "repeated-furniture (11 pages)",
+      "sourcePage": 45,
+      "width": 38.27,
+      "x": 259.38,
+      "y": 27.76
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 136.06,
+      "reason": "repeated-furniture (11 pages)",
+      "sourcePage": 47,
+      "width": 38.27,
+      "x": 259.38,
+      "y": 27.76
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 136.06,
+      "reason": "repeated-furniture (11 pages)",
+      "sourcePage": 49,
+      "width": 38.27,
+      "x": 259.38,
+      "y": 27.76
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 136.06,
+      "reason": "repeated-furniture (11 pages)",
+      "sourcePage": 51,
+      "width": 38.27,
+      "x": 259.38,
+      "y": 27.76
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 136.06,
+      "reason": "repeated-furniture (11 pages)",
+      "sourcePage": 53,
+      "width": 38.27,
+      "x": 259.38,
+      "y": 27.76
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 136.06,
+      "reason": "repeated-furniture (11 pages)",
+      "sourcePage": 55,
+      "width": 38.27,
+      "x": 259.38,
+      "y": 27.76
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 136.06,
+      "reason": "repeated-furniture (11 pages)",
+      "sourcePage": 57,
+      "width": 38.27,
+      "x": 259.38,
+      "y": 27.76
+    },
+    {
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 136.06,
+      "reason": "repeated-furniture (11 pages)",
+      "sourcePage": 59,
+      "width": 38.27,
+      "x": 259.38,
+      "y": 27.76
+    }
+  ],
+  "failedPages": [],
+  "gate": {
+    "checksumMismatches": [],
+    "contactSheet": "C:/Users/Dr.Mutaz Elibrahim/Desktop/ai-project/bki-booklet/.qa-reports/images-test/sample-sheet.png",
+    "counts": {
+      "ambiguous": 6,
+      "clinical_photo": 10,
+      "diagram_algo": 4,
+      "ecg_waveform": 2,
+      "radiology": 3
+    },
+    "decodeFailures": [],
+    "extraLabels": [],
+    "failedPages": [],
+    "failures": [],
+    "lowDpi": [],
+    "missingCaptions": [],
+    "missingFiles": [],
+    "ok": true,
+    "sampleFailures": [],
+    "samples": [
+      {
+        "classification": "clinical_photo",
+        "figureId": "p012-fig-01",
+        "filePath": "assets/processed/p012-fig-01.png",
+        "height": 914,
+        "width": 647
+      },
+      {
+        "classification": "ecg_waveform",
+        "figureId": "p052-fig-02",
+        "filePath": "assets/processed/p052-fig-02.png",
+        "height": 314,
+        "width": 743
+      },
+      {
+        "classification": "radiology",
+        "figureId": "p003-fig-01",
+        "filePath": "assets/processed/p003-fig-01.png",
+        "height": 401,
+        "width": 682
+      },
+      {
+        "classification": "diagram_algo",
+        "figureId": "p014-fig-02",
+        "filePath": "assets/processed/p014-fig-02.png",
+        "height": 731,
+        "width": 585
+      },
+      {
+        "classification": "ambiguous",
+        "figureId": "p007-fig-01",
+        "filePath": "assets/processed/p007-fig-01.png",
+        "height": 1023,
+        "width": 108
+      },
+      {
+        "classification": "clinical_photo",
+        "figureId": "fig-1-3",
+        "filePath": "assets/processed/fig-1-3.png",
+        "height": 314,
+        "width": 421
+      },
+      {
+        "classification": "ecg_waveform",
+        "figureId": "fig-2-11-2",
+        "filePath": "assets/processed/fig-2-11-2.png",
+        "height": 206,
+        "width": 598
+      },
+      {
+        "classification": "radiology",
+        "figureId": "fig-1-1",
+        "filePath": "assets/processed/fig-1-1.png",
+        "height": 174,
+        "width": 331
+      },
+      {
+        "classification": "diagram_algo",
+        "figureId": "p016-fig-01",
+        "filePath": "assets/processed/p016-fig-01.png",
+        "height": 580,
+        "width": 982
+      },
+      {
+        "classification": "ambiguous",
+        "figureId": "p007-fig-02",
+        "filePath": "assets/processed/p007-fig-02.png",
+        "height": 197,
+        "width": 108
+      },
+      {
+        "classification": "clinical_photo",
+        "figureId": "fig-2-2",
+        "filePath": "assets/processed/fig-2-2.png",
+        "height": 467,
+        "width": 604
+      },
+      {
+        "classification": "radiology",
+        "figureId": "fig-2-10",
+        "filePath": "assets/processed/fig-2-10.png",
+        "height": 557,
+        "width": 386
+      },
+      {
+        "classification": "diagram_algo",
+        "figureId": "p038-fig-02",
+        "filePath": "assets/processed/p038-fig-02.png",
+        "height": 1569,
+        "width": 656
+      },
+      {
+        "classification": "ambiguous",
+        "figureId": "fig-2-1",
+        "filePath": "assets/processed/fig-2-1.png",
+        "height": 374,
+        "width": 285
+      },
+      {
+        "classification": "clinical_photo",
+        "figureId": "fig-2-4",
+        "filePath": "assets/processed/fig-2-4.png",
+        "height": 151,
+        "width": 187
+      },
+      {
+        "classification": "diagram_algo",
+        "figureId": "p051-fig-01",
+        "filePath": "assets/processed/p051-fig-01.png",
+        "height": 242,
+        "width": 1106
+      },
+      {
+        "classification": "ambiguous",
+        "figureId": "fig-2-9",
+        "filePath": "assets/processed/fig-2-9.png",
+        "height": 132,
+        "width": 101
+      },
+      {
+        "classification": "clinical_photo",
+        "figureId": "fig-2-4-2",
+        "filePath": "assets/processed/fig-2-4-2.png",
+        "height": 143,
+        "width": 218
+      },
+      {
+        "classification": "ambiguous",
+        "figureId": "fig-2-9-2",
+        "filePath": "assets/processed/fig-2-9-2.png",
+        "height": 132,
+        "width": 101
+      },
+      {
+        "classification": "clinical_photo",
+        "figureId": "fig-2-5",
+        "filePath": "assets/processed/fig-2-5.png",
+        "height": 163,
+        "width": 215
+      }
+    ],
+    "warnings": [
+      "1 caption(s) are inside already-extracted figures"
+    ]
+  }
+}

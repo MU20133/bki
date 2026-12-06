@@ -1,0 +1,293 @@
+{
+  "url": "http://localhost:3000/e2e?pdf=components/Antiarrhythmia_mini.pdf&subject=Antiarrhythmic%20drugs&pages=8",
+  "input": {
+    "pdfPath": "components/Antiarrhythmia_mini.pdf",
+    "pages": 26,
+    "subject": "Antiarrhythmic drugs",
+    "targetPages": 8
+  },
+  "figures": 19,
+  "imageAudit": {
+    "images": 12,
+    "broken": 0,
+    "failures": []
+  },
+  "imageGate": {
+    "topic": "Antiarrhythmic drugs",
+    "candidates": 19,
+    "valid": 19,
+    "assigned": 2,
+    "slots": 2,
+    "rejected": [
+      {
+        "id": "R1-FIG-003-P3",
+        "reasons": [
+          "unassigned"
+        ],
+        "detail": "a stronger image already covers the matching paragraphs"
+      },
+      {
+        "id": "R1-FIG-016-P5",
+        "reasons": [
+          "unassigned"
+        ],
+        "detail": "a stronger image already covers the matching paragraphs"
+      },
+      {
+        "id": "R1-FIG-008-P17",
+        "reasons": [
+          "unassigned"
+        ],
+        "detail": "a stronger image already covers the matching paragraphs"
+      },
+      {
+        "id": "R1-FIG-009-P6",
+        "reasons": [
+          "unassigned"
+        ],
+        "detail": "a stronger image already covers the matching paragraphs"
+      },
+      {
+        "id": "R1-FIG-002-P1",
+        "reasons": [
+          "unassigned"
+        ],
+        "detail": "a stronger image already covers the matching paragraphs"
+      },
+      {
+        "id": "R1-FIG-004-P16",
+        "reasons": [
+          "unassigned"
+        ],
+        "detail": "a stronger image already covers the matching paragraphs"
+      },
+      {
+        "id": "R1-FIG-005-P18",
+        "reasons": [
+          "unassigned"
+        ],
+        "detail": "a stronger image already covers the matching paragraphs"
+      },
+      {
+        "id": "R1-FIG-006-P10",
+        "reasons": [
+          "unassigned"
+        ],
+        "detail": "a stronger image already covers the matching paragraphs"
+      },
+      {
+        "id": "R1-FIG-007-P11",
+        "reasons": [
+          "unassigned"
+        ],
+        "detail": "a stronger image already covers the matching paragraphs"
+      },
+      {
+        "id": "R1-FIG-010-P7",
+        "reasons": [
+          "unassigned"
+        ],
+        "detail": "a stronger image already covers the matching paragraphs"
+      },
+      {
+        "id": "R1-FIG-011-P14",
+        "reasons": [
+          "unassigned"
+        ],
+        "detail": "a stronger image already covers the matching paragraphs"
+      },
+      {
+        "id": "R1-FIG-012-P15",
+        "reasons": [
+          "unassigned"
+        ],
+        "detail": "a stronger image already covers the matching paragraphs"
+      },
+      {
+        "id": "R1-FIG-013-P9",
+        "reasons": [
+          "unassigned"
+        ],
+        "detail": "a stronger image already covers the matching paragraphs"
+      },
+      {
+        "id": "R1-FIG-014-P12",
+        "reasons": [
+          "unassigned"
+        ],
+        "detail": "a stronger image already covers the matching paragraphs"
+      },
+      {
+        "id": "R1-FIG-015-P13",
+        "reasons": [
+          "unassigned"
+        ],
+        "detail": "a stronger image already covers the matching paragraphs"
+      },
+      {
+        "id": "R1-FIG-018-P19",
+        "reasons": [
+          "unassigned"
+        ],
+        "detail": "a stronger image already covers the matching paragraphs"
+      },
+      {
+        "id": "R1-FIG-019-P2",
+        "reasons": [
+          "unassigned"
+        ],
+        "detail": "a stronger image already covers the matching paragraphs"
+      }
+    ]
+  },
+  "pdfAudit": {
+    "numPages": 8,
+    "bytes": 5568543,
+    "inkMin": 0.016,
+    "inkMax": 0.141
+  },
+  "sectionsWithFigures": [
+    "sec-01:1",
+    "sec-15:1"
+  ],
+  "geometry": {
+    "pages": [
+      {
+        "pageNo": 1,
+        "total": 8,
+        "footerNumber": "1",
+        "bottomZone": true,
+        "visuals": 2,
+        "images": 0,
+        "topZoneImages": 0,
+        "brokenImages": 0,
+        "overflow": 0,
+        "clipped": 0,
+        "overlaps": 0,
+        "bottomBottom": 1024.3,
+        "footerTop": 1046.9,
+        "figures": 2
+      },
+      {
+        "pageNo": 2,
+        "total": 8,
+        "footerNumber": "2",
+        "bottomZone": true,
+        "visuals": 1,
+        "images": 0,
+        "topZoneImages": 0,
+        "brokenImages": 0,
+        "overflow": 0,
+        "clipped": 0,
+        "overlaps": 0,
+        "bottomBottom": 1024.3,
+        "footerTop": 1046.9,
+        "figures": 1
+      },
+      {
+        "pageNo": 3,
+        "total": 8,
+        "footerNumber": "3",
+        "bottomZone": true,
+        "visuals": 4,
+        "images": 1,
+        "topZoneImages": 0,
+        "brokenImages": 0,
+        "overflow": 0,
+        "clipped": 0,
+        "overlaps": 0,
+        "bottomBottom": 1024.3,
+        "footerTop": 1046.9,
+        "figures": 4
+      },
+      {
+        "pageNo": 4,
+        "total": 8,
+        "footerNumber": "4",
+        "bottomZone": true,
+        "visuals": 4,
+        "images": 0,
+        "topZoneImages": 0,
+        "brokenImages": 0,
+        "overflow": 0,
+        "clipped": 0,
+        "overlaps": 0,
+        "bottomBottom": 1024.3,
+        "footerTop": 1046.9,
+        "figures": 4
+      },
+      {
+        "pageNo": 5,
+        "total": 8,
+        "footerNumber": "5",
+        "bottomZone": true,
+        "visuals": 2,
+        "images": 1,
+        "topZoneImages": 0,
+        "brokenImages": 0,
+        "overflow": 0,
+        "clipped": 0,
+        "overlaps": 0,
+        "bottomBottom": 1024.3,
+        "footerTop": 1046.9,
+        "figures": 2
+      },
+      {
+        "pageNo": 6,
+        "total": 8,
+        "footerNumber": "6",
+        "bottomZone": true,
+        "visuals": 2,
+        "images": 0,
+        "topZoneImages": 0,
+        "brokenImages": 0,
+        "overflow": 0,
+        "clipped": 0,
+        "overlaps": 0,
+        "bottomBottom": 1024.3,
+        "footerTop": 1046.9,
+        "figures": 2
+      },
+      {
+        "pageNo": 7,
+        "total": 8,
+        "footerNumber": "7",
+        "bottomZone": false,
+        "visuals": 0,
+        "images": 0,
+        "topZoneImages": 0,
+        "brokenImages": 0,
+        "overflow": 0,
+        "clipped": 0,
+        "overlaps": 0,
+        "bottomBottom": null,
+        "footerTop": 1046.9,
+        "figures": 0
+      },
+      {
+        "pageNo": 8,
+        "total": 8,
+        "footerNumber": "8",
+        "bottomZone": false,
+        "visuals": 0,
+        "images": 0,
+        "topZoneImages": 0,
+        "brokenImages": 0,
+        "overflow": 0,
+        "clipped": 0,
+        "overlaps": 0,
+        "bottomBottom": null,
+        "footerTop": 1046.9,
+        "figures": 0
+      }
+    ],
+    "problems": [],
+    "imageCount": 2,
+    "figureCount": 15,
+    "overlapping": 0,
+    "clipped": 0
+  },
+  "errors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+}

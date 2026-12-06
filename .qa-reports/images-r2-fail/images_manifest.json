@@ -1,0 +1,1604 @@
+{
+  "assetRoot": "assets",
+  "captionRegex": "Fig \\d+\\.\\d+",
+  "classifications": [
+    "clinical_photo",
+    "ecg_waveform",
+    "radiology",
+    "diagram_algo",
+    "ambiguous"
+  ],
+  "figures": {
+    "fig-1-1": {
+      "aspectRatio": 0.375,
+      "caption": "Fig 1.1 Asclepius, the god of healing and his three",
+      "checksum": "cd291043ea50a572d484b219ec6cde0c5dc8a0e660860304d429dea7e5074cc7",
+      "classification": "ambiguous",
+      "classificationReason": "no-raster;wf=0.01;ar=0.37;labels=0",
+      "displayHeightPx": 12,
+      "displayWidthPx": 5,
+      "dpi": 842,
+      "fallback": false,
+      "figureId": "fig-1-1",
+      "figureLabel": "Fig 1.1",
+      "filePath": "assets/processed/fig-1-1.png",
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 9.13,
+      "heightFraction": 0.0179,
+      "heightPx": 64,
+      "labelCount": 0,
+      "pageHeight": 510.22,
+      "pageWidth": 283.48,
+      "rasterXrefs": [],
+      "sourceChecksum": "54b77b31ce7ad17deb34d9adadeba61b204ef961302f62ed4a6a07b571a17200",
+      "sourceDpi": 0,
+      "sourceFilePath": "assets/source/fig-1-1.png",
+      "sourceHeightPx": 0,
+      "sourcePage": 14,
+      "sourceWidthPx": 0,
+      "status": "extracted",
+      "textContentItems": [],
+      "textLayerPath": null,
+      "upscaled": false,
+      "width": 3.42,
+      "widthFraction": 0.0121,
+      "widthPx": 40,
+      "x": 240.96,
+      "y": 27.2
+    },
+    "fig-1-2": {
+      "aspectRatio": 1.2481,
+      "caption": "Fig 1.2 The const ellation of Orion has three superb stars: Bel-",
+      "checksum": "aee85c8746a7dddd1d3685fdca6fa25a98d90a7d5a0e48dbe724d1a1c754cf38",
+      "classification": "ambiguous",
+      "classificationReason": "caption-only-fallback",
+      "displayHeightPx": 266,
+      "displayWidthPx": 333,
+      "dpi": 283,
+      "fallback": true,
+      "figureId": "fig-1-2",
+      "figureLabel": "Fig 1.2",
+      "filePath": "assets/processed/fig-1-2.png",
+      "hasRaster": false,
+      "hasVector": false,
+      "height": 199.87,
+      "heightFraction": 0.3917,
+      "heightPx": 764,
+      "labelCount": 0,
+      "pageHeight": 510.22,
+      "pageWidth": 283.48,
+      "rasterXrefs": [],
+      "sourceChecksum": "774bc300d1b386f4d020b0eb556e5444b36ac908f7f93806149ffa53ab214e46",
+      "sourceDpi": 300,
+      "sourceFilePath": "assets/source/fig-1-2.png",
+      "sourceHeightPx": 0,
+      "sourcePage": 16,
+      "sourceWidthPx": 0,
+      "status": "extracted",
+      "textContentItems": [],
+      "textLayerPath": null,
+      "upscaled": false,
+      "width": 249.46,
+      "widthFraction": 0.88,
+      "widthPx": 982,
+      "x": 17.01,
+      "y": 279.74
+    },
+    "p014-fig-02": {
+      "aspectRatio": 1.3495,
+      "caption": "Contents The Hippocratic oath  1 Medical care  2 Compassion  3 The diagnostic puzzle  4 Being wrong  5 Duty of candour  5 Bedside manner and communication  skills  6 Prescribing dr",
+      "checksum": "83e2094c85806beae2fec1ed447e3f7f14616b138d79fb53f10996d19ec55ed8",
+      "classification": "radiology",
+      "classificationReason": "grayscale-raster",
+      "displayHeightPx": 230,
+      "displayWidthPx": 310,
+      "dpi": 304,
+      "fallback": false,
+      "figureId": "p014-fig-02",
+      "figureLabel": null,
+      "filePath": "assets/processed/p014-fig-02.png",
+      "hasRaster": true,
+      "hasVector": true,
+      "height": 172.44,
+      "heightFraction": 0.338,
+      "heightPx": 731,
+      "labelCount": 54,
+      "pageHeight": 510.22,
+      "pageWidth": 283.48,
+      "rasterXrefs": [
+        1069
+      ],
+      "sourceChecksum": "b9078551cfa5ff119c20f480a49f060fc40cb7d43a1ae62efdeadc04c79454ce",
+      "sourceDpi": 77,
+      "sourceFilePath": "assets/source/p014-fig-02.png",
+      "sourceHeightPx": 130,
+      "sourcePage": 14,
+      "sourceWidthPx": 248,
+      "status": "extracted",
+      "textContentItems": [
+        {
+          "bbox": [
+            34.02,
+            48.55,
+            60.11,
+            55.05
+          ],
+          "font": "GriffithGothic-Black",
+          "origin": [
+            34.02,
+            53.8
+          ],
+          "size": 6.5,
+          "text": "Contents"
+        },
+        {
+          "bbox": [
+            34.02,
+            56.1,
+            91.36,
+            62.6
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            61.3
+          ],
+          "size": 6.5,
+          "text": "The Hippocratic oath "
+        },
+        {
+          "bbox": [
+            92.97,
+            56.6,
+            95.3,
+            62.41
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            92.97,
+            61.3
+          ],
+          "size": 5.81,
+          "text": "1"
+        },
+        {
+          "bbox": [
+            34.02,
+            63.6,
+            69.83,
+            70.1
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            68.8
+          ],
+          "size": 6.5,
+          "text": "Medical care "
+        },
+        {
+          "bbox": [
+            71.43,
+            64.1,
+            74.35,
+            69.91
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            71.43,
+            68.8
+          ],
+          "size": 5.81,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            34.02,
+            71.1,
+            67.98,
+            77.6
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            76.3
+          ],
+          "size": 6.5,
+          "text": "Compassion "
+        },
+        {
+          "bbox": [
+            69.58,
+            71.6,
+            72.35,
+            77.41
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            69.58,
+            76.3
+          ],
+          "size": 5.81,
+          "text": "3"
+        },
+        {
+          "bbox": [
+            34.02,
+            78.6,
+            92.73,
+            85.1
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            83.8
+          ],
+          "size": 6.5,
+          "text": "The diagnostic puzzle "
+        },
+        {
+          "bbox": [
+            94.33,
+            79.1,
+            97.42,
+            84.91
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            94.33,
+            83.8
+          ],
+          "size": 5.81,
+          "text": "4"
+        },
+        {
+          "bbox": [
+            34.02,
+            86.1,
+            69.63,
+            92.6
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            91.3
+          ],
+          "size": 6.5,
+          "text": "Being wrong "
+        },
+        {
+          "bbox": [
+            71.23,
+            86.6,
+            74.12,
+            92.41
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            71.23,
+            91.3
+          ],
+          "size": 5.81,
+          "text": "5"
+        },
+        {
+          "bbox": [
+            34.02,
+            93.6,
+            78.52,
+            100.1
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            98.8
+          ],
+          "size": 6.5,
+          "text": "Duty of candour "
+        },
+        {
+          "bbox": [
+            80.12,
+            94.1,
+            83.01,
+            99.91
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            80.12,
+            98.8
+          ],
+          "size": 5.81,
+          "text": "5"
+        },
+        {
+          "bbox": [
+            34.02,
+            101.1,
+            132.52,
+            107.6
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            106.3
+          ],
+          "size": 6.5,
+          "text": "Bedside manner and communication "
+        },
+        {
+          "bbox": [
+            39.69,
+            108.6,
+            54.43,
+            115.1
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            39.69,
+            113.8
+          ],
+          "size": 6.5,
+          "text": "skills "
+        },
+        {
+          "bbox": [
+            56.04,
+            109.1,
+            59.04,
+            114.91
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            56.04,
+            113.8
+          ],
+          "size": 5.81,
+          "text": "6"
+        },
+        {
+          "bbox": [
+            34.02,
+            116.1,
+            82.67,
+            122.6
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            121.3
+          ],
+          "size": 6.5,
+          "text": "Prescribing drugs "
+        },
+        {
+          "bbox": [
+            84.27,
+            116.6,
+            87.36,
+            122.41
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            84.27,
+            121.3
+          ],
+          "size": 5.81,
+          "text": "8"
+        },
+        {
+          "bbox": [
+            144.9,
+            117.73,
+            263.63,
+            123.73
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            144.9,
+            122.45
+          ],
+          "size": 6.0,
+          "text": "daughters, Meditrina (medicine), Hygieia (hy-"
+        },
+        {
+          "bbox": [
+            34.02,
+            123.6,
+            106.74,
+            130.1
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            128.8
+          ],
+          "size": 6.5,
+          "text": "Surviving life on the wards "
+        },
+        {
+          "bbox": [
+            108.34,
+            124.1,
+            113.83,
+            129.91
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            108.34,
+            128.8
+          ],
+          "size": 5.81,
+          "text": "10"
+        },
+        {
+          "bbox": [
+            144.9,
+            124.73,
+            265.14,
+            130.73
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            144.9,
+            129.45
+          ],
+          "size": 6.0,
+          "text": "giene), and Panacea (healing). The staff  and single "
+        },
+        {
+          "bbox": [
+            34.02,
+            131.1,
+            51.66,
+            137.6
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            136.3
+          ],
+          "size": 6.5,
+          "text": "Death "
+        },
+        {
+          "bbox": [
+            53.26,
+            131.6,
+            58.5,
+            137.41
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            53.26,
+            136.3
+          ],
+          "size": 5.81,
+          "text": "12"
+        },
+        {
+          "bbox": [
+            144.9,
+            131.74,
+            265.14,
+            137.74
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            144.9,
+            136.45
+          ],
+          "size": 6.0,
+          "text": "snake of Asclepius should not be confused with "
+        },
+        {
+          "bbox": [
+            34.02,
+            138.6,
+            74.12,
+            145.1
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            143.8
+          ],
+          "size": 6.5,
+          "text": "Medical ethics "
+        },
+        {
+          "bbox": [
+            144.9,
+            138.74,
+            263.63,
+            144.74
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            144.9,
+            143.45
+          ],
+          "size": 6.0,
+          "text": "the twin snakes and caduceus of Hermes, the dei-"
+        },
+        {
+          "bbox": [
+            75.72,
+            139.1,
+            80.99,
+            144.91
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            75.72,
+            143.8
+          ],
+          "size": 5.81,
+          "text": "14"
+        },
+        {
+          "bbox": [
+            144.9,
+            145.74,
+            265.14,
+            151.74
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            144.9,
+            150.45
+          ],
+          "size": 6.0,
+          "text": "ﬁ ed trickster and god of commerce, who is viewed "
+        },
+        {
+          "bbox": [
+            34.02,
+            146.1,
+            127.63,
+            152.6
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            151.3
+          ],
+          "size": 6.5,
+          "text": "Psychiatry on medical and surgical "
+        },
+        {
+          "bbox": [
+            144.9,
+            152.74,
+            176.78,
+            158.74
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            144.9,
+            157.46
+          ],
+          "size": 6.0,
+          "text": "with disdain. "
+        },
+        {
+          "bbox": [
+            39.69,
+            153.6,
+            57.88,
+            160.1
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            39.69,
+            158.8
+          ],
+          "size": 6.5,
+          "text": "wards "
+        },
+        {
+          "bbox": [
+            59.49,
+            154.1,
+            64.7,
+            159.91
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            59.49,
+            158.8
+          ],
+          "size": 5.81,
+          "text": "15"
+        },
+        {
+          "bbox": [
+            202.14,
+            161.03,
+            250.63,
+            166.53
+          ],
+          "font": "GriffithGothic-LightItal",
+          "origin": [
+            202.14,
+            165.44
+          ],
+          "size": 5.5,
+          "text": "Galerie Mythologique"
+        },
+        {
+          "bbox": [
+            34.02,
+            161.1,
+            80.16,
+            167.6
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            166.3
+          ],
+          "size": 6.5,
+          "text": "The older person "
+        },
+        {
+          "bbox": [
+            145.78,
+            161.12,
+            202.48,
+            166.62
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            145.78,
+            165.44
+          ],
+          "size": 5.5,
+          "text": "Plate from Aubin L Millin, "
+        },
+        {
+          "bbox": [
+            250.71,
+            161.12,
+            253.48,
+            166.62
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            250.71,
+            165.44
+          ],
+          "size": 5.5,
+          "text": " ("
+        },
+        {
+          "bbox": [
+            261.9,
+            161.12,
+            263.63,
+            166.62
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            261.9,
+            165.44
+          ],
+          "size": 5.5,
+          "text": ")"
+        },
+        {
+          "bbox": [
+            81.76,
+            161.6,
+            87.1,
+            167.41
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            81.76,
+            166.3
+          ],
+          "size": 5.81,
+          "text": "16"
+        },
+        {
+          "bbox": [
+            253.47,
+            161.57,
+            261.9,
+            166.49
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            253.47,
+            165.44
+          ],
+          "size": 4.92,
+          "text": "1811"
+        },
+        {
+          "bbox": [
+            34.02,
+            168.6,
+            92.51,
+            175.1
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            173.8
+          ],
+          "size": 6.5,
+          "text": "The pregnant woman "
+        },
+        {
+          "bbox": [
+            94.11,
+            169.1,
+            99.09,
+            174.91
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            94.11,
+            173.8
+          ],
+          "size": 5.81,
+          "text": "17"
+        },
+        {
+          "bbox": [
+            34.02,
+            176.1,
+            71.83,
+            182.6
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            181.3
+          ],
+          "size": 6.5,
+          "text": "Epidemiology "
+        },
+        {
+          "bbox": [
+            73.44,
+            176.6,
+            78.85,
+            182.41
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            73.44,
+            181.3
+          ],
+          "size": 5.81,
+          "text": "18"
+        },
+        {
+          "bbox": [
+            34.02,
+            183.6,
+            112.16,
+            190.1
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            188.8
+          ],
+          "size": 6.5,
+          "text": "Randomized controlled trials "
+        },
+        {
+          "bbox": [
+            113.76,
+            184.1,
+            118.99,
+            189.91
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            113.76,
+            188.8
+          ],
+          "size": 5.81,
+          "text": "19"
+        },
+        {
+          "bbox": [
+            34.02,
+            191.1,
+            93.17,
+            197.6
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            196.3
+          ],
+          "size": 6.5,
+          "text": "Medical mathematics "
+        },
+        {
+          "bbox": [
+            94.78,
+            191.6,
+            100.77,
+            197.41
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            94.78,
+            196.3
+          ],
+          "size": 5.81,
+          "text": "20"
+        },
+        {
+          "bbox": [
+            34.02,
+            198.6,
+            104.48,
+            205.1
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            203.8
+          ],
+          "size": 6.5,
+          "text": "Evidence-based medicine ("
+        },
+        {
+          "bbox": [
+            114.31,
+            198.6,
+            118.09,
+            205.1
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            114.31,
+            203.8
+          ],
+          "size": 6.5,
+          "text": ") "
+        },
+        {
+          "bbox": [
+            119.7,
+            199.1,
+            125.47,
+            204.91
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            119.7,
+            203.8
+          ],
+          "size": 5.81,
+          "text": "22"
+        },
+        {
+          "bbox": [
+            104.48,
+            199.77,
+            114.31,
+            204.81
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            104.48,
+            203.8
+          ],
+          "size": 5.03,
+          "text": "EBM"
+        },
+        {
+          "bbox": [
+            34.02,
+            206.1,
+            74.76,
+            212.6
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            211.3
+          ],
+          "size": 6.5,
+          "text": "Medicalization "
+        },
+        {
+          "bbox": [
+            76.36,
+            206.6,
+            81.99,
+            212.41
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            76.36,
+            211.3
+          ],
+          "size": 5.81,
+          "text": "23"
+        }
+      ],
+      "textLayerPath": "assets/text/p014-fig-02.json",
+      "upscaled": false,
+      "width": 232.7,
+      "widthFraction": 0.8209,
+      "widthPx": 982,
+      "x": 31.19,
+      "y": 44.67
+    },
+    "p014-fig-03": {
+      "aspectRatio": 2.7001,
+      "caption": "",
+      "checksum": "83abf3b42994b03839def12ee7096c6a9d227a8419af12dddd0c5cd39501e752",
+      "classification": "ambiguous",
+      "classificationReason": "no-raster;wf=0.13;ar=2.70;labels=0",
+      "displayHeightPx": 19,
+      "displayWidthPx": 51,
+      "dpi": 201,
+      "fallback": false,
+      "figureId": "p014-fig-03",
+      "figureLabel": null,
+      "filePath": "assets/processed/p014-fig-03.png",
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 14.17,
+      "heightFraction": 0.0278,
+      "heightPx": 72,
+      "labelCount": 0,
+      "pageHeight": 510.22,
+      "pageWidth": 283.48,
+      "rasterXrefs": [],
+      "sourceChecksum": "de1952a10c54f8ebf5c67f95eeddc0ef6f91188d13f9e5623e23f3012b8744b4",
+      "sourceDpi": 0,
+      "sourceFilePath": "assets/source/p014-fig-03.png",
+      "sourceHeightPx": 0,
+      "sourcePage": 14,
+      "sourceWidthPx": 0,
+      "status": "extracted",
+      "textContentItems": [],
+      "textLayerPath": null,
+      "upscaled": false,
+      "width": 38.27,
+      "widthFraction": 0.135,
+      "widthPx": 107,
+      "x": -14.17,
+      "y": 169.49
+    },
+    "p016-fig-01": {
+      "aspectRatio": 2.7001,
+      "caption": "",
+      "checksum": "83abf3b42994b03839def12ee7096c6a9d227a8419af12dddd0c5cd39501e752",
+      "classification": "ambiguous",
+      "classificationReason": "no-raster;wf=0.13;ar=2.70;labels=0",
+      "displayHeightPx": 19,
+      "displayWidthPx": 51,
+      "dpi": 201,
+      "fallback": false,
+      "figureId": "p016-fig-01",
+      "figureLabel": null,
+      "filePath": "assets/processed/p016-fig-01.png",
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 14.17,
+      "heightFraction": 0.0278,
+      "heightPx": 72,
+      "labelCount": 0,
+      "pageHeight": 510.22,
+      "pageWidth": 283.48,
+      "rasterXrefs": [],
+      "sourceChecksum": "de1952a10c54f8ebf5c67f95eeddc0ef6f91188d13f9e5623e23f3012b8744b4",
+      "sourceDpi": 0,
+      "sourceFilePath": "assets/source/p016-fig-01.png",
+      "sourceHeightPx": 0,
+      "sourcePage": 16,
+      "sourceWidthPx": 0,
+      "status": "extracted",
+      "textContentItems": [],
+      "textLayerPath": null,
+      "upscaled": false,
+      "width": 38.27,
+      "widthFraction": 0.135,
+      "widthPx": 107,
+      "x": -14.17,
+      "y": 169.49
+    },
+    "p016-fig-02": {
+      "aspectRatio": 1.7099,
+      "caption": "Decision  and  intervention  are the essence of action,  reﬂ ection  and  conjecture  are the essence of thought;  the essence of medicine is combining these in the ser- vice of ot",
+      "checksum": "db8fab71a1e5f0309a2ad3a90ab36ed94e1e5d296a0864b1010be7464797ec88",
+      "classification": "diagram_algo",
+      "classificationReason": "mixed-vector-raster-labels",
+      "displayHeightPx": 181,
+      "displayWidthPx": 310,
+      "dpi": 304,
+      "fallback": false,
+      "figureId": "p016-fig-02",
+      "figureLabel": null,
+      "filePath": "assets/processed/p016-fig-02.png",
+      "hasRaster": true,
+      "hasVector": true,
+      "height": 135.94,
+      "heightFraction": 0.2664,
+      "heightPx": 580,
+      "labelCount": 36,
+      "pageHeight": 510.22,
+      "pageWidth": 283.48,
+      "rasterXrefs": [
+        1086
+      ],
+      "sourceChecksum": "daf94ffd4c1e0e9e2099022bf1d14ec96a5e9b4f2de934c5ce18e3e5eb201107",
+      "sourceDpi": 45,
+      "sourceFilePath": "assets/source/p016-fig-02.png",
+      "sourceHeightPx": 247,
+      "sourcePage": 16,
+      "sourceWidthPx": 145,
+      "status": "extracted",
+      "textContentItems": [
+        {
+          "bbox": [
+            34.02,
+            176.07,
+            108.63,
+            183.57
+          ],
+          "font": "GriffithGothic-Black",
+          "origin": [
+            34.02,
+            182.12
+          ],
+          "size": 7.5,
+          "text": "Medicine and the stars"
+        },
+        {
+          "bbox": [
+            34.27,
+            186.71,
+            58.31,
+            193.71
+          ],
+          "font": "GriffithGothic-LightItal",
+          "origin": [
+            34.27,
+            192.31
+          ],
+          "size": 7.0,
+          "text": "Decision"
+        },
+        {
+          "bbox": [
+            74.53,
+            186.71,
+            109.33,
+            193.71
+          ],
+          "font": "GriffithGothic-LightItal",
+          "origin": [
+            74.53,
+            192.31
+          ],
+          "size": 7.0,
+          "text": "intervention"
+        },
+        {
+          "bbox": [
+            58.41,
+            186.81,
+            73.46,
+            193.81
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            58.41,
+            192.31
+          ],
+          "size": 7.0,
+          "text": " and "
+        },
+        {
+          "bbox": [
+            109.44,
+            186.81,
+            189.91,
+            193.81
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            109.44,
+            192.31
+          ],
+          "size": 7.0,
+          "text": " are the essence of action, "
+        },
+        {
+          "bbox": [
+            34.27,
+            194.71,
+            61.62,
+            201.71
+          ],
+          "font": "GriffithGothic-LightItal",
+          "origin": [
+            34.27,
+            200.31
+          ],
+          "size": 7.0,
+          "text": "reﬂ ection"
+        },
+        {
+          "bbox": [
+            76.8,
+            194.71,
+            106.93,
+            201.71
+          ],
+          "font": "GriffithGothic-LightItal",
+          "origin": [
+            76.8,
+            200.31
+          ],
+          "size": 7.0,
+          "text": "conjecture"
+        },
+        {
+          "bbox": [
+            61.72,
+            194.81,
+            76.25,
+            201.81
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            61.72,
+            200.31
+          ],
+          "size": 7.0,
+          "text": " and "
+        },
+        {
+          "bbox": [
+            107.04,
+            194.81,
+            189.91,
+            201.81
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            107.04,
+            200.31
+          ],
+          "size": 7.0,
+          "text": " are the essence of thought; "
+        },
+        {
+          "bbox": [
+            34.27,
+            202.82,
+            188.14,
+            209.82
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            34.27,
+            208.31
+          ],
+          "size": 7.0,
+          "text": "the essence of medicine is combining these in the ser-"
+        },
+        {
+          "bbox": [
+            34.27,
+            210.82,
+            189.91,
+            217.82
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            34.27,
+            216.31
+          ],
+          "size": 7.0,
+          "text": "vice of others. We off er our ideals to stimulate thought "
+        },
+        {
+          "bbox": [
+            34.27,
+            218.82,
+            189.92,
+            225.82
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            34.27,
+            224.32
+          ],
+          "size": 7.0,
+          "text": "and action: like the stars, ideals are hard to reach, but "
+        },
+        {
+          "bbox": [
+            137.71,
+            226.72,
+            147.15,
+            233.72
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            137.71,
+            232.32
+          ],
+          "size": 7.0,
+          "text": "ﬁ g "
+        },
+        {
+          "bbox": [
+            149.97,
+            226.71,
+            151.36,
+            233.71
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            149.97,
+            232.31
+          ],
+          "size": 7.0,
+          "text": "."
+        },
+        {
+          "bbox": [
+            34.27,
+            226.82,
+            137.72,
+            233.82
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            34.27,
+            232.32
+          ],
+          "size": 7.0,
+          "text": "they are used for navigation. Orion ("
+        },
+        {
+          "bbox": [
+            154.48,
+            226.81,
+            189.91,
+            233.81
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            154.48,
+            232.31
+          ],
+          "size": 7.0,
+          "text": ") is our star "
+        },
+        {
+          "bbox": [
+            147.48,
+            227.3,
+            149.97,
+            233.56
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            147.48,
+            232.31
+          ],
+          "size": 6.26,
+          "text": "1"
+        },
+        {
+          "bbox": [
+            151.36,
+            227.3,
+            154.48,
+            233.56
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            151.36,
+            232.31
+          ],
+          "size": 6.26,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            34.27,
+            234.81,
+            189.92,
+            241.81
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            34.27,
+            240.31
+          ],
+          "size": 7.0,
+          "text": "of choice. His constellation is visible across the globe "
+        },
+        {
+          "bbox": [
+            34.27,
+            242.82,
+            189.9,
+            249.82
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            34.27,
+            248.31
+          ],
+          "size": 7.0,
+          "text": "so he links our readers everywhere, and he will remain "
+        },
+        {
+          "bbox": [
+            34.27,
+            250.82,
+            188.16,
+            257.82
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            34.27,
+            256.31
+          ],
+          "size": 7.0,
+          "text": "recognizable long after other constellations have dis-"
+        },
+        {
+          "bbox": [
+            34.27,
+            258.82,
+            53.25,
+            265.82
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            34.27,
+            264.32
+          ],
+          "size": 7.0,
+          "text": "torted."
+        },
+        {
+          "bbox": [
+            33.8,
+            278.65,
+            47.11,
+            284.65
+          ],
+          "font": "GriffithGothic-LightItal",
+          "origin": [
+            33.8,
+            283.45
+          ],
+          "size": 6.0,
+          "text": "latrix"
+        },
+        {
+          "bbox": [
+            47.2,
+            278.74,
+            107.74,
+            284.74
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            47.2,
+            283.45
+          ],
+          "size": 6.0,
+          "text": " (the stetho scope’s bell), "
+        },
+        {
+          "bbox": [
+            108.02,
+            278.65,
+            135.11,
+            284.65
+          ],
+          "font": "GriffithGothic-LightItal",
+          "origin": [
+            108.02,
+            283.45
+          ],
+          "size": 6.0,
+          "text": "Betel geuse"
+        },
+        {
+          "bbox": [
+            135.2,
+            278.74,
+            138.88,
+            284.74
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            135.2,
+            283.45
+          ],
+          "size": 6.0,
+          "text": " ("
+        },
+        {
+          "bbox": [
+            141.64,
+            278.74,
+            156.9,
+            284.74
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            141.64,
+            283.45
+          ],
+          "size": 6.0,
+          "text": "), and "
+        },
+        {
+          "bbox": [
+            157.18,
+            278.65,
+            169.57,
+            284.65
+          ],
+          "font": "GriffithGothic-LightItal",
+          "origin": [
+            157.18,
+            283.45
+          ],
+          "size": 6.0,
+          "text": "Rigel"
+        },
+        {
+          "bbox": [
+            169.66,
+            278.74,
+            173.34,
+            284.74
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            169.66,
+            283.45
+          ],
+          "size": 6.0,
+          "text": " ("
+        },
+        {
+          "bbox": [
+            176.06,
+            278.74,
+            191.21,
+            284.74
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            176.06,
+            283.45
+          ],
+          "size": 6.0,
+          "text": "). The "
+        },
+        {
+          "bbox": [
+            138.88,
+            279.73,
+            141.64,
+            284.38
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            138.88,
+            283.45
+          ],
+          "size": 4.65,
+          "text": "B"
+        },
+        {
+          "bbox": [
+            173.34,
+            279.73,
+            176.06,
+            284.38
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            173.34,
+            283.45
+          ],
+          "size": 4.65,
+          "text": "R"
+        },
+        {
+          "bbox": [
+            33.8,
+            285.74,
+            191.22,
+            291.74
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            33.8,
+            290.45
+          ],
+          "size": 6.0,
+          "text": "three stars at the cross over (Orion’s Belt) are Alnitak, Alnilam, and "
+        },
+        {
+          "bbox": [
+            33.8,
+            292.74,
+            54.86,
+            298.74
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            33.8,
+            297.46
+          ],
+          "size": 6.0,
+          "text": "Mint a ka."
+        },
+        {
+          "bbox": [
+            152.37,
+            301.12,
+            189.7,
+            306.62
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            152.37,
+            305.44
+          ],
+          "size": 5.5,
+          "text": " and David Malin."
+        },
+        {
+          "bbox": [
+            141.28,
+            302.04,
+            152.37,
+            306.3
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            141.28,
+            305.44
+          ],
+          "size": 4.26,
+          "text": "©JML"
+        }
+      ],
+      "textLayerPath": "assets/text/p016-fig-02.json",
+      "upscaled": false,
+      "width": 232.44,
+      "widthFraction": 0.82,
+      "widthPx": 982,
+      "x": 31.19,
+      "y": 173.96
+    }
+  },
+  "minEffectiveDpi": 200,
+  "pageCount": 911,
+  "pagesExtracted": 2,
+  "renderDpi": 300,
+  "schemaVersion": "1.0",
+  "sourcePdf": "R2.pdf",
+  "sourcePdfSha256": "5bc478bfb967645a50a308b992f3af4e60fe887df4adb010b8f3f8861a098457"
+}

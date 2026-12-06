@@ -1,0 +1,306 @@
+{
+  "figureId": "p008-fig-01",
+  "items": [
+    {
+      "bbox": [
+        28.35,
+        327.92,
+        134.95,
+        336.92
+      ],
+      "font": "GriffithGothic-Black",
+      "origin": [
+        28.35,
+        335.19
+      ],
+      "size": 9.0,
+      "text": "Preface to the ﬁ rst edition"
+    },
+    {
+      "bbox": [
+        28.6,
+        339.1,
+        256.37,
+        346.1
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        28.6,
+        344.6
+      ],
+      "size": 7.0,
+      "text": "We wrote this book not because we know so much, but because we know we "
+    },
+    {
+      "bbox": [
+        28.6,
+        347.1,
+        256.36,
+        354.1
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        28.6,
+        352.6
+      ],
+      "size": 7.0,
+      "text": "remember so little…the problem is not simply the quantity of information, but the "
+    },
+    {
+      "bbox": [
+        28.6,
+        355.1,
+        256.32,
+        362.1
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        28.6,
+        360.6
+      ],
+      "size": 7.0,
+      "text": "diversity of places from which it is dispensed. Trailing eagerly behind the surgeon, "
+    },
+    {
+      "bbox": [
+        28.6,
+        363.1,
+        254.61,
+        370.1
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        28.6,
+        368.6
+      ],
+      "size": 7.0,
+      "text": "the student is admonished never to forget alcohol withdrawal as a cause of post-"
+    },
+    {
+      "bbox": [
+        28.6,
+        371.11,
+        256.36,
+        378.11
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        28.6,
+        376.6
+      ],
+      "size": 7.0,
+      "text": "operative confusion. The scrap of paper on which this is written spends a month "
+    },
+    {
+      "bbox": [
+        28.6,
+        379.11,
+        256.36,
+        386.11
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        28.6,
+        384.61
+      ],
+      "size": 7.0,
+      "text": "in the pocket before being lost for ever in the laundry. At diff erent times, and in "
+    },
+    {
+      "bbox": [
+        28.6,
+        387.11,
+        256.34,
+        394.11
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        28.6,
+        392.61
+      ],
+      "size": 7.0,
+      "text": "inconvenient places, a number of other causes may be presented to the student. "
+    },
+    {
+      "bbox": [
+        28.6,
+        395.11,
+        256.34,
+        402.11
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        28.6,
+        400.61
+      ],
+      "size": 7.0,
+      "text": "Not only are these causes and aphorisms never brought together, but when, as a "
+    },
+    {
+      "bbox": [
+        28.6,
+        403.11,
+        254.62,
+        410.11
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        28.6,
+        408.61
+      ],
+      "size": 7.0,
+      "text": "surgical house offi  cer, the former student faces a confused patient, none is to hand."
+    },
+    {
+      "bbox": [
+        28.6,
+        413.09,
+        256.36,
+        420.09
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        28.6,
+        418.59
+      ],
+      "size": 7.0,
+      "text": "We aim to encourage the doctor to enjoy his patients: in doing so we believe he "
+    },
+    {
+      "bbox": [
+        28.6,
+        421.09,
+        256.36,
+        428.09
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        28.6,
+        426.59
+      ],
+      "size": 7.0,
+      "text": "will prosper in the practice of medicine. For a long time now, house offi  cers have "
+    },
+    {
+      "bbox": [
+        28.6,
+        429.09,
+        256.35,
+        436.09
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        28.6,
+        434.59
+      ],
+      "size": 7.0,
+      "text": "been encouraged to adopt monstrous proportions in order to straddle the diverse "
+    },
+    {
+      "bbox": [
+        28.6,
+        437.09,
+        256.34,
+        444.09
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        28.6,
+        442.59
+      ],
+      "size": 7.0,
+      "text": "pinnacles of clinical science and clinical experience. We hope that this book will "
+    },
+    {
+      "bbox": [
+        28.6,
+        445.1,
+        256.36,
+        452.1
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        28.6,
+        450.59
+      ],
+      "size": 7.0,
+      "text": "make this endeavour a little easier by moving a cumulative memory burden from "
+    },
+    {
+      "bbox": [
+        28.6,
+        453.1,
+        256.41,
+        460.1
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        28.6,
+        458.6
+      ],
+      "size": 7.0,
+      "text": "the mind into the pocket, and by removing some of the fears that are naturally felt "
+    },
+    {
+      "bbox": [
+        28.6,
+        461.1,
+        256.38,
+        468.1
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        28.6,
+        466.6
+      ],
+      "size": 7.0,
+      "text": "when starting a career in medicine, thereby freely allowing the doctor’s clinical "
+    },
+    {
+      "bbox": [
+        28.6,
+        469.1,
+        223.85,
+        476.1
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        28.6,
+        474.6
+      ],
+      "size": 7.0,
+      "text": "acumen to grow by the slow accretion of many, many days and nights."
+    },
+    {
+      "bbox": [
+        162.45,
+        479.08,
+        242.93,
+        486.08
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        162.45,
+        484.58
+      ],
+      "size": 7.0,
+      "text": "RA Hope and JM Longmore, "
+    },
+    {
+      "bbox": [
+        242.66,
+        479.56,
+        254.6,
+        485.82
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        242.66,
+        484.57
+      ],
+      "size": 6.26,
+      "text": "1985"
+    }
+  ],
+  "sourcePage": 8
+}

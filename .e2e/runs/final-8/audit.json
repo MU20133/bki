@@ -1,0 +1,410 @@
+{
+  "url": "http://localhost:3000/e2e?pdf=components/Antiarrhythmia_mini.pdf&subject=Antiarrhythmic%20drug%20therapy%3A%20flecainide%20and%20amiodarone&pages=8",
+  "input": {
+    "pdfPath": "components/Antiarrhythmia_mini.pdf",
+    "pages": 26,
+    "subject": "Antiarrhythmic drug therapy: flecainide and amiodarone",
+    "targetPages": 8
+  },
+  "figures": 19,
+  "imageAudit": {
+    "images": 12,
+    "broken": 0,
+    "failures": []
+  },
+  "imageGate": {
+    "topic": "Antiarrhythmic drug therapy: flecainide and amiodarone",
+    "candidates": 19,
+    "valid": 19,
+    "assigned": 2,
+    "slots": 2,
+    "paragraphs": 18,
+    "slotReasons": {
+      "explanatory-image-beneficial": 2,
+      "paragraph-too-short": 15,
+      "question-or-reference-block": 1
+    },
+    "needsSample": [
+      {
+        "id": "sec-01-p-01",
+        "reason": "explanatory-image-beneficial",
+        "terms": [
+          "definition",
+          "scope",
+          "vaughan",
+          "william",
+          "pharmacology"
+        ],
+        "chars": 2369
+      },
+      {
+        "id": "sec-02-p-01",
+        "reason": "paragraph-too-short",
+        "terms": [
+          "essential",
+          "fact",
+          "glanc"
+        ],
+        "chars": 44
+      },
+      {
+        "id": "sec-03-p-01",
+        "reason": "paragraph-too-short",
+        "terms": [
+          "underly",
+          "life",
+          "cycle",
+          "physiological",
+          "pathway"
+        ],
+        "chars": 50
+      },
+      {
+        "id": "sec-04-p-01",
+        "reason": "paragraph-too-short",
+        "terms": [
+          "etiology",
+          "caus",
+          "predispos",
+          "factor"
+        ],
+        "chars": 41
+      },
+      {
+        "id": "sec-05-p-01",
+        "reason": "paragraph-too-short",
+        "terms": [
+          "classific",
+          "accept",
+          "nomenclatur"
+        ],
+        "chars": 40
+      },
+      {
+        "id": "sec-06-p-01",
+        "reason": "paragraph-too-short",
+        "terms": [
+          "proces",
+          "produc"
+        ],
+        "chars": 43
+      },
+      {
+        "id": "sec-07-p-01",
+        "reason": "paragraph-too-short",
+        "terms": [
+          "pharmacological",
+          "agent",
+          "relevant"
+        ],
+        "chars": 44
+      },
+      {
+        "id": "sec-08-p-01",
+        "reason": "paragraph-too-short",
+        "terms": [
+          "absorption",
+          "distribution",
+          "metabolism",
+          "excretion"
+        ],
+        "chars": 50
+      }
+    ],
+    "rejected": [
+      {
+        "id": "R1-FIG-006-P17",
+        "reasons": [
+          "unassigned"
+        ],
+        "detail": "a stronger image already covers the matching paragraphs"
+      },
+      {
+        "id": "R1-FIG-002-P4",
+        "reasons": [
+          "unassigned"
+        ],
+        "detail": "a stronger image already covers the matching paragraphs"
+      },
+      {
+        "id": "R1-FIG-008-P3",
+        "reasons": [
+          "unassigned"
+        ],
+        "detail": "a stronger image already covers the matching paragraphs"
+      },
+      {
+        "id": "R1-FIG-018-P5",
+        "reasons": [
+          "unassigned"
+        ],
+        "detail": "a stronger image already covers the matching paragraphs"
+      },
+      {
+        "id": "R1-FIG-017-P6",
+        "reasons": [
+          "unassigned"
+        ],
+        "detail": "a stronger image already covers the matching paragraphs"
+      },
+      {
+        "id": "R1-FIG-003-P7",
+        "reasons": [
+          "unassigned"
+        ],
+        "detail": "a stronger image already covers the matching paragraphs"
+      },
+      {
+        "id": "R1-FIG-004-P18",
+        "reasons": [
+          "unassigned"
+        ],
+        "detail": "a stronger image already covers the matching paragraphs"
+      },
+      {
+        "id": "R1-FIG-005-P14",
+        "reasons": [
+          "unassigned"
+        ],
+        "detail": "a stronger image already covers the matching paragraphs"
+      },
+      {
+        "id": "R1-FIG-007-P1",
+        "reasons": [
+          "unassigned"
+        ],
+        "detail": "a stronger image already covers the matching paragraphs"
+      },
+      {
+        "id": "R1-FIG-009-P12",
+        "reasons": [
+          "unassigned"
+        ],
+        "detail": "a stronger image already covers the matching paragraphs"
+      },
+      {
+        "id": "R1-FIG-011-P10",
+        "reasons": [
+          "unassigned"
+        ],
+        "detail": "a stronger image already covers the matching paragraphs"
+      },
+      {
+        "id": "R1-FIG-012-P15",
+        "reasons": [
+          "unassigned"
+        ],
+        "detail": "a stronger image already covers the matching paragraphs"
+      },
+      {
+        "id": "R1-FIG-013-P13",
+        "reasons": [
+          "unassigned"
+        ],
+        "detail": "a stronger image already covers the matching paragraphs"
+      },
+      {
+        "id": "R1-FIG-014-P16",
+        "reasons": [
+          "unassigned"
+        ],
+        "detail": "a stronger image already covers the matching paragraphs"
+      },
+      {
+        "id": "R1-FIG-015-P19",
+        "reasons": [
+          "unassigned"
+        ],
+        "detail": "a stronger image already covers the matching paragraphs"
+      },
+      {
+        "id": "R1-FIG-016-P2",
+        "reasons": [
+          "unassigned"
+        ],
+        "detail": "a stronger image already covers the matching paragraphs"
+      },
+      {
+        "id": "R1-FIG-019-P9",
+        "reasons": [
+          "unassigned"
+        ],
+        "detail": "a stronger image already covers the matching paragraphs"
+      }
+    ]
+  },
+  "exclusions": [
+    {
+      "name": "Antiarrhythmia_mini.pdf",
+      "originalPages": 26,
+      "keptPages": 19,
+      "removed": [
+        "page 16: page-range",
+        "page 17: page-range",
+        "page 18: page-range",
+        "page 19: page-range",
+        "page 20: page-range",
+        "page 21: page-range",
+        "page 22: page-range"
+      ]
+    }
+  ],
+  "pdfAudit": {
+    "numPages": 8,
+    "bytes": 6133490,
+    "inkMin": 0.071,
+    "inkMax": 0.148
+  },
+  "sectionsWithFigures": [
+    "sec-01:1",
+    "sec-15:1"
+  ],
+  "geometry": {
+    "pages": [
+      {
+        "pageNo": 1,
+        "total": 8,
+        "footerNumber": "1",
+        "bottomZone": true,
+        "visuals": 2,
+        "images": 0,
+        "topZoneImages": 0,
+        "brokenImages": 0,
+        "overflow": 0,
+        "clipped": 0,
+        "overlaps": 0,
+        "bottomBottom": 1024.3,
+        "footerTop": 1046.9,
+        "textOverflow": 0,
+        "figures": 2
+      },
+      {
+        "pageNo": 2,
+        "total": 8,
+        "footerNumber": "2",
+        "bottomZone": true,
+        "visuals": 1,
+        "images": 0,
+        "topZoneImages": 0,
+        "brokenImages": 0,
+        "overflow": 0,
+        "clipped": 0,
+        "overlaps": 0,
+        "bottomBottom": 1024.3,
+        "footerTop": 1046.9,
+        "textOverflow": 0,
+        "figures": 1
+      },
+      {
+        "pageNo": 3,
+        "total": 8,
+        "footerNumber": "3",
+        "bottomZone": true,
+        "visuals": 4,
+        "images": 1,
+        "topZoneImages": 0,
+        "brokenImages": 0,
+        "overflow": 0,
+        "clipped": 0,
+        "overlaps": 0,
+        "bottomBottom": 1005.8,
+        "footerTop": 1046.9,
+        "textOverflow": 0,
+        "figures": 4
+      },
+      {
+        "pageNo": 4,
+        "total": 8,
+        "footerNumber": "4",
+        "bottomZone": true,
+        "visuals": 4,
+        "images": 0,
+        "topZoneImages": 0,
+        "brokenImages": 0,
+        "overflow": 0,
+        "clipped": 0,
+        "overlaps": 0,
+        "bottomBottom": 1024.3,
+        "footerTop": 1046.9,
+        "textOverflow": 0,
+        "figures": 4
+      },
+      {
+        "pageNo": 5,
+        "total": 8,
+        "footerNumber": "5",
+        "bottomZone": true,
+        "visuals": 2,
+        "images": 1,
+        "topZoneImages": 0,
+        "brokenImages": 0,
+        "overflow": 0,
+        "clipped": 0,
+        "overlaps": 0,
+        "bottomBottom": 1024.3,
+        "footerTop": 1046.9,
+        "textOverflow": 0,
+        "figures": 2
+      },
+      {
+        "pageNo": 6,
+        "total": 8,
+        "footerNumber": "6",
+        "bottomZone": true,
+        "visuals": 2,
+        "images": 0,
+        "topZoneImages": 0,
+        "brokenImages": 0,
+        "overflow": 0,
+        "clipped": 0,
+        "overlaps": 0,
+        "bottomBottom": 1024.3,
+        "footerTop": 1046.9,
+        "textOverflow": 0,
+        "figures": 2
+      },
+      {
+        "pageNo": 7,
+        "total": 8,
+        "footerNumber": "7",
+        "bottomZone": false,
+        "visuals": 0,
+        "images": 0,
+        "topZoneImages": 0,
+        "brokenImages": 0,
+        "overflow": 0,
+        "clipped": 0,
+        "overlaps": 0,
+        "bottomBottom": null,
+        "footerTop": 1046.9,
+        "textOverflow": 0,
+        "figures": 0
+      },
+      {
+        "pageNo": 8,
+        "total": 8,
+        "footerNumber": "8",
+        "bottomZone": false,
+        "visuals": 0,
+        "images": 0,
+        "topZoneImages": 0,
+        "brokenImages": 0,
+        "overflow": 0,
+        "clipped": 0,
+        "overlaps": 0,
+        "bottomBottom": null,
+        "footerTop": 1046.9,
+        "textOverflow": 0,
+        "figures": 0
+      }
+    ],
+    "problems": [],
+    "imageCount": 2,
+    "figureCount": 15,
+    "overlapping": 0,
+    "clipped": 0
+  },
+  "errors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ]
+}

@@ -1,0 +1,15 @@
+info: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+log: [HMR] connected
+log: %c ____  _   _ _____ _____ ____       _ ____  
+|  _ \| | | |_   _| ____|  _ \     | / ___| 
+| |_) | | | | | | |  _| | |_) | _  | \___ \ 
+|  __/| |_| | | | | |___|  _ < | |_| |___) |
+|_|    \___/  |_| |_____|_| \_(_)___/|____/  color: #000fd8; font-weight: bold; font-size: 14px; font-family: monospace;
+log: %cSubmit this app to the Puter App Store:
+%chttps://apps.puter.com/ color: rgb(0, 57, 137); font-size: 18px; font-weight: bold; color: #3b82f6; font-size: 18px; font-weight: bold; text-decoration: underline;
+log: %cTo disable this message: %cputer.quiet = true color: #94a3b8; font-size: 11px; color: #94a3b8; font-size: 11px; font-style: italic;
+error: Failed to load resource: the server responded with a status of 404 (Not Found)
+log: [r1-lines-debug] {"pageNumber":11,"linesProvided":true,"lineCount":18,"longest":110,"sample":["(diltiazem, verapamil); add digoxin; then consider","amiodarone","exertion; avoid β-blocker + verapamil"],"captionLine":"","headingLine":""}
+log: [r1-lines-debug] {"pageNumber":13,"linesProvided":true,"lineCount":14,"longest":109,"sample":["a further 12 mg. Warn of chest tightness, flushing. Lower dose if on d","after heart transplant (BNF).","for AF rate; oral 80–120 mg 8-hourly. Never with β-blocker."],"captionLine":"","headingLine":""}
+log: [r1-figure-debug] {"id":"R1-FIG-001-P11","caption":"Clinical & Anatomical Visual — Reference 1, Page 11","topic":"Clinical & Anatomical Visual — Reference 1, Page 11","relevanceScore":0,"hasPayload":true,"sha256":"c6dc869e1f738b10a097c5ef29dc0987dd9d8be78b9b9e7c0c22aae87ff1ca6b"}
+log: [r1-figure-debug] {"id":"R1-FIG-002-P13","caption":"Clinical & Anatomical Visual — Reference 1, Page 13","topic":"Clinical & Anatomical Visual — Reference 1, Page 13","relevanceScore":0,"hasPayload":true,"sha256":"dc3299e17bd8ea4f6d4f69a88f016b3a5f58105e3ceee0d5aef25dcf460e646b"}

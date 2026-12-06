@@ -1,0 +1,51 @@
+{
+  "figureId": "p007-fig-02",
+  "items": [
+    {
+      "bbox": [
+        262.79,
+        415.23,
+        272.13,
+        421.5
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        262.79,
+        420.3
+      ],
+      "size": 6.26,
+      "text": "758"
+    },
+    {
+      "bbox": [
+        262.94,
+        429.41,
+        272.13,
+        435.67
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        262.94,
+        434.47
+      ],
+      "size": 6.26,
+      "text": "778"
+    },
+    {
+      "bbox": [
+        262.56,
+        443.58,
+        272.13,
+        449.84
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        262.56,
+        448.64
+      ],
+      "size": 6.26,
+      "text": "852"
+    }
+  ],
+  "sourcePage": 7
+}

@@ -1,0 +1,336 @@
+{
+  "figureId": "p052-fig-02",
+  "items": [
+    {
+      "bbox": [
+        94.19,
+        142.61,
+        116.69,
+        149.61
+      ],
+      "font": "GriffithGothic-Black",
+      "origin": [
+        94.19,
+        148.26
+      ],
+      "size": 7.0,
+      "text": " Hands"
+    },
+    {
+      "bbox": [
+        91.01,
+        143.21,
+        94.19,
+        149.47
+      ],
+      "font": "GriffithGothic-Black",
+      "origin": [
+        91.01,
+        148.26
+      ],
+      "size": 6.26,
+      "text": "2"
+    },
+    {
+      "bbox": [
+        32.85,
+        150.61,
+        35.85,
+        157.61
+      ],
+      "font": "GriffithGothic-Black",
+      "origin": [
+        32.85,
+        156.26
+      ],
+      "size": 7.0,
+      "text": "•"
+    },
+    {
+      "bbox": [
+        35.85,
+        150.66,
+        76.68,
+        157.66
+      ],
+      "font": "GriffithGothic-RegularIt",
+      "origin": [
+        35.85,
+        156.26
+      ],
+      "size": 7.0,
+      "text": " Temperature:"
+    },
+    {
+      "bbox": [
+        78.39,
+        150.77,
+        131.74,
+        157.77
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        78.39,
+        156.26
+      ],
+      "size": 7.0,
+      "text": "Capillary reﬁ ll time"
+    },
+    {
+      "bbox": [
+        32.86,
+        158.61,
+        35.85,
+        165.61
+      ],
+      "font": "GriffithGothic-Black",
+      "origin": [
+        32.86,
+        164.26
+      ],
+      "size": 7.0,
+      "text": "•"
+    },
+    {
+      "bbox": [
+        35.85,
+        158.66,
+        61.14,
+        165.66
+      ],
+      "font": "GriffithGothic-RegularIt",
+      "origin": [
+        35.85,
+        164.26
+      ],
+      "size": 7.0,
+      "text": " Inspect:"
+    },
+    {
+      "bbox": [
+        38.53,
+        166.77,
+        158.31,
+        173.77
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        38.53,
+        172.27
+      ],
+      "size": 7.0,
+      "text": "Skin: tobacco staining, peripheral cyanosis "
+    },
+    {
+      "bbox": [
+        40.72,
+        174.67,
+        50.17,
+        181.67
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        40.72,
+        180.27
+      ],
+      "size": 7.0,
+      "text": "ﬁ g "
+    },
+    {
+      "bbox": [
+        53.02,
+        174.66,
+        54.4,
+        181.66
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        53.02,
+        180.26
+      ],
+      "size": 7.0,
+      "text": "."
+    },
+    {
+      "bbox": [
+        120.65,
+        174.66,
+        167.78,
+        181.66
+      ],
+      "font": "GriffithGothic-LightItal",
+      "origin": [
+        120.65,
+        180.26
+      ],
+      "size": 7.0,
+      "text": "Janeway lesions"
+    },
+    {
+      "bbox": [
+        38.53,
+        174.77,
+        40.72,
+        181.77
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        38.53,
+        180.27
+      ],
+      "size": 7.0,
+      "text": "("
+    },
+    {
+      "bbox": [
+        57.68,
+        174.77,
+        120.92,
+        181.77
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        57.68,
+        180.26
+      ],
+      "size": 7.0,
+      "text": "), tendon xanthomata, "
+    },
+    {
+      "bbox": [
+        167.87,
+        174.77,
+        170.94,
+        181.77
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        167.87,
+        180.26
+      ],
+      "size": 7.0,
+      "text": ", "
+    },
+    {
+      "bbox": [
+        49.9,
+        175.26,
+        53.02,
+        181.52
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        49.9,
+        180.26
+      ],
+      "size": 6.26,
+      "text": "2"
+    },
+    {
+      "bbox": [
+        54.4,
+        175.26,
+        57.68,
+        181.52
+      ],
+      "font": "GriffithGothic-Regular",
+      "origin": [
+        54.4,
+        180.26
+      ],
+      "size": 6.26,
+      "text": "4"
+    },
+    {
+      "bbox": [
+        38.53,
+        182.66,
+        76.31,
+        189.66
+      ],
+      "font": "GriffithGothic-LightItal",
+      "origin": [
+        38.53,
+        188.26
+      ],
+      "size": 7.0,
+      "text": "Osler's nodes"
+    },
+    {
+      "bbox": [
+        76.41,
+        182.77,
+        165.43,
+        189.77
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        76.41,
+        188.26
+      ],
+      "size": 7.0,
+      "text": " (signs of infective endocarditis)"
+    },
+    {
+      "bbox": [
+        38.53,
+        190.77,
+        171.93,
+        197.77
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        38.53,
+        196.27
+      ],
+      "size": 7.0,
+      "text": "Nails: clubbing, splinter haemorrhages, nail bed "
+    },
+    {
+      "bbox": [
+        68.01,
+        198.67,
+        108.5,
+        205.67
+      ],
+      "font": "GriffithGothic-LightItal",
+      "origin": [
+        68.01,
+        204.27
+      ],
+      "size": 7.0,
+      "text": "Quincke's sign"
+    },
+    {
+      "bbox": [
+        38.53,
+        198.77,
+        68.02,
+        205.77
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        38.53,
+        204.27
+      ],
+      "size": 7.0,
+      "text": "pulsation ("
+    },
+    {
+      "bbox": [
+        108.61,
+        198.77,
+        174.69,
+        205.77
+      ],
+      "font": "GriffithGothic-Light",
+      "origin": [
+        108.61,
+        204.27
+      ],
+      "size": 7.0,
+      "text": " of aortic regurgitation)"
+    }
+  ],
+  "sourcePage": 52
+}

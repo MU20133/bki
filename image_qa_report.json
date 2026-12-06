@@ -1,0 +1,1416 @@
+{
+  "generated_at": "2026-12-01T22:24:38.007Z",
+  "total_required_figures": 68,
+  "total_manifest_entries": 68,
+  "total_pdf_pages": 15,
+  "total_figures_embedded": 68,
+  "figures_per_page": [
+    {
+      "page": 1,
+      "figures": 3
+    },
+    {
+      "page": 2,
+      "figures": 5
+    },
+    {
+      "page": 3,
+      "figures": 6
+    },
+    {
+      "page": 4,
+      "figures": 7
+    },
+    {
+      "page": 5,
+      "figures": 7
+    },
+    {
+      "page": 6,
+      "figures": 5
+    },
+    {
+      "page": 7,
+      "figures": 7
+    },
+    {
+      "page": 8,
+      "figures": 2
+    },
+    {
+      "page": 9,
+      "figures": 3
+    },
+    {
+      "page": 10,
+      "figures": 5
+    },
+    {
+      "page": 11,
+      "figures": 6
+    },
+    {
+      "page": 12,
+      "figures": 8
+    },
+    {
+      "page": 13,
+      "figures": 3
+    },
+    {
+      "page": 14,
+      "figures": 1
+    }
+  ],
+  "page_mapping_status": "PASS",
+  "placeholder_count": 46,
+  "real_source_count": 0,
+  "vector_illustration_count": 22,
+  "duplicate_visual_count": 0,
+  "baked_in_text_count": 0,
+  "generic_caption_count": 0,
+  "layout_violations": 0,
+  "missing_figures": [],
+  "duplicate_figures": [],
+  "wrong_topic_figures": [],
+  "wrong_page_figures": [],
+  "low_resolution_figures": [],
+  "blurred_or_upscaled_figures": [],
+  "aspect_ratio_failures": [],
+  "color_failures": [],
+  "vector_text_failures": [],
+  "render_failures": [],
+  "per_figure_status": [
+    {
+      "asset_id": "asset-clinical_photo-fig-2-3",
+      "figure_label": "Fig 2.3",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-4",
+      "figure_label": "Fig 2.4",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-5",
+      "figure_label": "Fig 2.5",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-6",
+      "figure_label": "Fig 2.6",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-7",
+      "figure_label": "Fig 2.7",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-8",
+      "figure_label": "Fig 2.8",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-9",
+      "figure_label": "Fig 2.9",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-35",
+      "figure_label": "Fig 2.35",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-36",
+      "figure_label": "Fig 2.36",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-37",
+      "figure_label": "Fig 2.37",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-38",
+      "figure_label": "Fig 2.38",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-39",
+      "figure_label": "Fig 2.39",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-40",
+      "figure_label": "Fig 2.40",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-41",
+      "figure_label": "Fig 2.41",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-42",
+      "figure_label": "Fig 2.42",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-43",
+      "figure_label": "Fig 2.43",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-44",
+      "figure_label": "Fig 2.44",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-5-6",
+      "figure_label": "Fig 5.6",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-5-7",
+      "figure_label": "Fig 5.7",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-5-8",
+      "figure_label": "Fig 5.8",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-5-9",
+      "figure_label": "Fig 5.9",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-8-4",
+      "figure_label": "Fig 8.4",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-8-5",
+      "figure_label": "Fig 8.5",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-8-6",
+      "figure_label": "Fig 8.6",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-8-7",
+      "figure_label": "Fig 8.7",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-8-8",
+      "figure_label": "Fig 8.8",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-8-9",
+      "figure_label": "Fig 8.9",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-8-10",
+      "figure_label": "Fig 8.10",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-8-11",
+      "figure_label": "Fig 8.11",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-8-12",
+      "figure_label": "Fig 8.12",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-8-13",
+      "figure_label": "Fig 8.13",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-8-14",
+      "figure_label": "Fig 8.14",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-8-15",
+      "figure_label": "Fig 8.15",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-8-16",
+      "figure_label": "Fig 8.16",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-8-17",
+      "figure_label": "Fig 8.17",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-8-18",
+      "figure_label": "Fig 8.18",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-ecg_strip-fig-3-5",
+      "figure_label": "Fig 3.5",
+      "status": "PASS",
+      "reason": ""
+    },
+    {
+      "asset_id": "asset-ecg_strip-fig-3-7",
+      "figure_label": "Fig 3.7",
+      "status": "PASS",
+      "reason": ""
+    },
+    {
+      "asset_id": "asset-ecg_strip-fig-3-8",
+      "figure_label": "Fig 3.8",
+      "status": "PASS",
+      "reason": ""
+    },
+    {
+      "asset_id": "asset-ecg_strip-fig-3-9",
+      "figure_label": "Fig 3.9",
+      "status": "PASS",
+      "reason": ""
+    },
+    {
+      "asset_id": "asset-ecg_strip-fig-3-10",
+      "figure_label": "Fig 3.10",
+      "status": "PASS",
+      "reason": ""
+    },
+    {
+      "asset_id": "asset-ecg_strip-fig-3-11",
+      "figure_label": "Fig 3.11",
+      "status": "PASS",
+      "reason": ""
+    },
+    {
+      "asset_id": "asset-ecg_strip-fig-3-12",
+      "figure_label": "Fig 3.12",
+      "status": "PASS",
+      "reason": ""
+    },
+    {
+      "asset_id": "asset-ecg_strip-fig-3-13",
+      "figure_label": "Fig 3.13",
+      "status": "PASS",
+      "reason": ""
+    },
+    {
+      "asset_id": "asset-ecg_strip-fig-3-29",
+      "figure_label": "Fig 3.29",
+      "status": "PASS",
+      "reason": ""
+    },
+    {
+      "asset_id": "asset-ecg_strip-fig-3-30",
+      "figure_label": "Fig 3.30",
+      "status": "PASS",
+      "reason": ""
+    },
+    {
+      "asset_id": "asset-ecg_strip-fig-3-31",
+      "figure_label": "Fig 3.31",
+      "status": "PASS",
+      "reason": ""
+    },
+    {
+      "asset_id": "asset-ecg_strip-fig-3-32",
+      "figure_label": "Fig 3.32",
+      "status": "PASS",
+      "reason": ""
+    },
+    {
+      "asset_id": "asset-ecg_strip-fig-3-33",
+      "figure_label": "Fig 3.33",
+      "status": "PASS",
+      "reason": ""
+    },
+    {
+      "asset_id": "asset-ecg_strip-fig-3-34",
+      "figure_label": "Fig 3.34",
+      "status": "PASS",
+      "reason": ""
+    },
+    {
+      "asset_id": "asset-ecg_strip-fig-3-35",
+      "figure_label": "Fig 3.35",
+      "status": "PASS",
+      "reason": ""
+    },
+    {
+      "asset_id": "asset-radiology_gray-fig-3-14",
+      "figure_label": "Fig 3.14",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-radiology_gray-fig-3-15",
+      "figure_label": "Fig 3.15",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-radiology_gray-fig-3-16",
+      "figure_label": "Fig 3.16",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-radiology_gray-fig-3-17",
+      "figure_label": "Fig 3.17",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-radiology_gray-fig-3-18",
+      "figure_label": "Fig 3.18",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-radiology_gray-fig-4-6",
+      "figure_label": "Fig 4.6",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-radiology_gray-fig-4-7",
+      "figure_label": "Fig 4.7",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-radiology_gray-fig-4-8",
+      "figure_label": "Fig 4.8",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-radiology_gray-fig-5-23",
+      "figure_label": "Fig 5.23",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-radiology_gray-fig-5-24",
+      "figure_label": "Fig 5.24",
+      "status": "FAIL",
+      "reason": "PLACEHOLDER asset requires real licensed source image"
+    },
+    {
+      "asset_id": "asset-vector_diagram-fig-2-21",
+      "figure_label": "Fig 2.21",
+      "status": "PASS",
+      "reason": ""
+    },
+    {
+      "asset_id": "asset-vector_diagram-fig-2-33",
+      "figure_label": "Fig 2.33",
+      "status": "PASS",
+      "reason": ""
+    },
+    {
+      "asset_id": "asset-vector_diagram-fig-5-3",
+      "figure_label": "Fig 5.3",
+      "status": "PASS",
+      "reason": ""
+    },
+    {
+      "asset_id": "asset-vector_diagram-fig-7-13",
+      "figure_label": "Fig 7.13",
+      "status": "PASS",
+      "reason": ""
+    },
+    {
+      "asset_id": "asset-vector_diagram-fig-9-4",
+      "figure_label": "Fig 9.4",
+      "status": "PASS",
+      "reason": ""
+    },
+    {
+      "asset_id": "asset-vector_diagram-fig-10-2",
+      "figure_label": "Fig 10.2",
+      "status": "PASS",
+      "reason": ""
+    },
+    {
+      "asset_id": "asset-infographic-fig-1-1",
+      "figure_label": "Fig 1.1",
+      "status": "PASS",
+      "reason": ""
+    }
+  ],
+  "figures_needing_real_sources": [
+    {
+      "asset_id": "asset-clinical_photo-fig-2-3",
+      "figure_label": "Fig 2.3",
+      "media_type": "clinical_photo",
+      "page": 1,
+      "section_id": "definition",
+      "caption": "Licensed clinical photograph required for Fig 2.3 (antiarrhythmic drugs) — source not provided."
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-4",
+      "figure_label": "Fig 2.4",
+      "media_type": "clinical_photo",
+      "page": 1,
+      "section_id": "definition",
+      "caption": "Licensed clinical photograph required for Fig 2.4 (antiarrhythmic drugs) — source not provided."
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-5",
+      "figure_label": "Fig 2.5",
+      "media_type": "clinical_photo",
+      "page": 1,
+      "section_id": "definition",
+      "caption": "Licensed clinical photograph required for Fig 2.5 (antiarrhythmic drugs) — source not provided."
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-6",
+      "figure_label": "Fig 2.6",
+      "media_type": "clinical_photo",
+      "page": 2,
+      "section_id": "definition",
+      "caption": "Licensed clinical photograph required for Fig 2.6 (antiarrhythmic drugs) — source not provided."
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-7",
+      "figure_label": "Fig 2.7",
+      "media_type": "clinical_photo",
+      "page": 2,
+      "section_id": "definition",
+      "caption": "Licensed clinical photograph required for Fig 2.7 (antiarrhythmic drugs) — source not provided."
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-8",
+      "figure_label": "Fig 2.8",
+      "media_type": "clinical_photo",
+      "page": 2,
+      "section_id": "definition",
+      "caption": "Licensed clinical photograph required for Fig 2.8 (antiarrhythmic drugs) — source not provided."
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-9",
+      "figure_label": "Fig 2.9",
+      "media_type": "clinical_photo",
+      "page": 2,
+      "section_id": "definition",
+      "caption": "Licensed clinical photograph required for Fig 2.9 (antiarrhythmic drugs) — source not provided."
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-35",
+      "figure_label": "Fig 2.35",
+      "media_type": "clinical_photo",
+      "page": 6,
+      "section_id": "etiology-causes",
+      "caption": "Licensed clinical photograph required for Fig 2.35 (antiarrhythmic drugs) — source not provided."
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-36",
+      "figure_label": "Fig 2.36",
+      "media_type": "clinical_photo",
+      "page": 6,
+      "section_id": "etiology-causes",
+      "caption": "Licensed clinical photograph required for Fig 2.36 (antiarrhythmic drugs) — source not provided."
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-37",
+      "figure_label": "Fig 2.37",
+      "media_type": "clinical_photo",
+      "page": 6,
+      "section_id": "etiology-causes",
+      "caption": "Licensed clinical photograph required for Fig 2.37 (antiarrhythmic drugs) — source not provided."
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-38",
+      "figure_label": "Fig 2.38",
+      "media_type": "clinical_photo",
+      "page": 6,
+      "section_id": "etiology-causes",
+      "caption": "Licensed clinical photograph required for Fig 2.38 (antiarrhythmic drugs) — source not provided."
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-39",
+      "figure_label": "Fig 2.39",
+      "media_type": "clinical_photo",
+      "page": 6,
+      "section_id": "etiology-causes",
+      "caption": "Licensed clinical photograph required for Fig 2.39 (antiarrhythmic drugs) — source not provided."
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-40",
+      "figure_label": "Fig 2.40",
+      "media_type": "clinical_photo",
+      "page": 7,
+      "section_id": "etiology-causes",
+      "caption": "Licensed clinical photograph required for Fig 2.40 (antiarrhythmic drugs) — source not provided."
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-41",
+      "figure_label": "Fig 2.41",
+      "media_type": "clinical_photo",
+      "page": 7,
+      "section_id": "etiology-causes",
+      "caption": "Licensed clinical photograph required for Fig 2.41 (antiarrhythmic drugs) — source not provided."
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-42",
+      "figure_label": "Fig 2.42",
+      "media_type": "clinical_photo",
+      "page": 7,
+      "section_id": "etiology-causes",
+      "caption": "Licensed clinical photograph required for Fig 2.42 (antiarrhythmic drugs) — source not provided."
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-43",
+      "figure_label": "Fig 2.43",
+      "media_type": "clinical_photo",
+      "page": 7,
+      "section_id": "etiology-causes",
+      "caption": "Licensed clinical photograph required for Fig 2.43 (antiarrhythmic drugs) — source not provided."
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-44",
+      "figure_label": "Fig 2.44",
+      "media_type": "clinical_photo",
+      "page": 7,
+      "section_id": "etiology-causes",
+      "caption": "Licensed clinical photograph required for Fig 2.44 (antiarrhythmic drugs) — source not provided."
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-5-6",
+      "figure_label": "Fig 5.6",
+      "media_type": "clinical_photo",
+      "page": 9,
+      "section_id": "therapeutic-indications",
+      "caption": "Licensed clinical photograph required for Fig 5.6 (antiarrhythmic drugs) — source not provided."
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-5-7",
+      "figure_label": "Fig 5.7",
+      "media_type": "clinical_photo",
+      "page": 9,
+      "section_id": "therapeutic-indications",
+      "caption": "Licensed clinical photograph required for Fig 5.7 (antiarrhythmic drugs) — source not provided."
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-5-8",
+      "figure_label": "Fig 5.8",
+      "media_type": "clinical_photo",
+      "page": 10,
+      "section_id": "therapeutic-indications",
+      "caption": "Licensed clinical photograph required for Fig 5.8 (antiarrhythmic drugs) — source not provided."
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-5-9",
+      "figure_label": "Fig 5.9",
+      "media_type": "clinical_photo",
+      "page": 10,
+      "section_id": "therapeutic-indications",
+      "caption": "Licensed clinical photograph required for Fig 5.9 (antiarrhythmic drugs) — source not provided."
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-8-4",
+      "figure_label": "Fig 8.4",
+      "media_type": "clinical_photo",
+      "page": 11,
+      "section_id": "adverse-drug-reactions",
+      "caption": "Licensed clinical photograph required for Fig 8.4 (antiarrhythmic drugs) — source not provided."
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-8-5",
+      "figure_label": "Fig 8.5",
+      "media_type": "clinical_photo",
+      "page": 11,
+      "section_id": "adverse-drug-reactions",
+      "caption": "Licensed clinical photograph required for Fig 8.5 (antiarrhythmic drugs) — source not provided."
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-8-6",
+      "figure_label": "Fig 8.6",
+      "media_type": "clinical_photo",
+      "page": 11,
+      "section_id": "adverse-drug-reactions",
+      "caption": "Licensed clinical photograph required for Fig 8.6 (antiarrhythmic drugs) — source not provided."
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-8-7",
+      "figure_label": "Fig 8.7",
+      "media_type": "clinical_photo",
+      "page": 11,
+      "section_id": "adverse-drug-reactions",
+      "caption": "Licensed clinical photograph required for Fig 8.7 (antiarrhythmic drugs) — source not provided."
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-8-8",
+      "figure_label": "Fig 8.8",
+      "media_type": "clinical_photo",
+      "page": 11,
+      "section_id": "adverse-drug-reactions",
+      "caption": "Licensed clinical photograph required for Fig 8.8 (antiarrhythmic drugs) — source not provided."
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-8-9",
+      "figure_label": "Fig 8.9",
+      "media_type": "clinical_photo",
+      "page": 12,
+      "section_id": "adverse-drug-reactions",
+      "caption": "Licensed clinical photograph required for Fig 8.9 (antiarrhythmic drugs) — source not provided."
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-8-10",
+      "figure_label": "Fig 8.10",
+      "media_type": "clinical_photo",
+      "page": 12,
+      "section_id": "adverse-drug-reactions",
+      "caption": "Licensed clinical photograph required for Fig 8.10 (antiarrhythmic drugs) — source not provided."
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-8-11",
+      "figure_label": "Fig 8.11",
+      "media_type": "clinical_photo",
+      "page": 12,
+      "section_id": "adverse-drug-reactions",
+      "caption": "Licensed clinical photograph required for Fig 8.11 (antiarrhythmic drugs) — source not provided."
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-8-12",
+      "figure_label": "Fig 8.12",
+      "media_type": "clinical_photo",
+      "page": 12,
+      "section_id": "adverse-drug-reactions",
+      "caption": "Licensed clinical photograph required for Fig 8.12 (antiarrhythmic drugs) — source not provided."
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-8-13",
+      "figure_label": "Fig 8.13",
+      "media_type": "clinical_photo",
+      "page": 12,
+      "section_id": "adverse-drug-reactions",
+      "caption": "Licensed clinical photograph required for Fig 8.13 (antiarrhythmic drugs) — source not provided."
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-8-14",
+      "figure_label": "Fig 8.14",
+      "media_type": "clinical_photo",
+      "page": 12,
+      "section_id": "adverse-drug-reactions",
+      "caption": "Licensed clinical photograph required for Fig 8.14 (antiarrhythmic drugs) — source not provided."
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-8-15",
+      "figure_label": "Fig 8.15",
+      "media_type": "clinical_photo",
+      "page": 12,
+      "section_id": "adverse-drug-reactions",
+      "caption": "Licensed clinical photograph required for Fig 8.15 (antiarrhythmic drugs) — source not provided."
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-8-16",
+      "figure_label": "Fig 8.16",
+      "media_type": "clinical_photo",
+      "page": 12,
+      "section_id": "adverse-drug-reactions",
+      "caption": "Licensed clinical photograph required for Fig 8.16 (antiarrhythmic drugs) — source not provided."
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-8-17",
+      "figure_label": "Fig 8.17",
+      "media_type": "clinical_photo",
+      "page": 13,
+      "section_id": "adverse-drug-reactions",
+      "caption": "Licensed clinical photograph required for Fig 8.17 (antiarrhythmic drugs) — source not provided."
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-8-18",
+      "figure_label": "Fig 8.18",
+      "media_type": "clinical_photo",
+      "page": 13,
+      "section_id": "adverse-drug-reactions",
+      "caption": "Licensed clinical photograph required for Fig 8.18 (antiarrhythmic drugs) — source not provided."
+    },
+    {
+      "asset_id": "asset-radiology_gray-fig-3-14",
+      "figure_label": "Fig 3.14",
+      "media_type": "radiology_gray",
+      "page": 5,
+      "section_id": "life-cycle-physiology",
+      "caption": "Licensed radiology image required for Fig 3.14 (antiarrhythmic drugs) — source not provided."
+    },
+    {
+      "asset_id": "asset-radiology_gray-fig-3-15",
+      "figure_label": "Fig 3.15",
+      "media_type": "radiology_gray",
+      "page": 5,
+      "section_id": "life-cycle-physiology",
+      "caption": "Licensed radiology image required for Fig 3.15 (antiarrhythmic drugs) — source not provided."
+    },
+    {
+      "asset_id": "asset-radiology_gray-fig-3-16",
+      "figure_label": "Fig 3.16",
+      "media_type": "radiology_gray",
+      "page": 5,
+      "section_id": "life-cycle-physiology",
+      "caption": "Licensed radiology image required for Fig 3.16 (antiarrhythmic drugs) — source not provided."
+    },
+    {
+      "asset_id": "asset-radiology_gray-fig-3-17",
+      "figure_label": "Fig 3.17",
+      "media_type": "radiology_gray",
+      "page": 5,
+      "section_id": "life-cycle-physiology",
+      "caption": "Licensed radiology image required for Fig 3.17 (antiarrhythmic drugs) — source not provided."
+    },
+    {
+      "asset_id": "asset-radiology_gray-fig-3-18",
+      "figure_label": "Fig 3.18",
+      "media_type": "radiology_gray",
+      "page": 5,
+      "section_id": "life-cycle-physiology",
+      "caption": "Licensed radiology image required for Fig 3.18 (antiarrhythmic drugs) — source not provided."
+    },
+    {
+      "asset_id": "asset-radiology_gray-fig-4-6",
+      "figure_label": "Fig 4.6",
+      "media_type": "radiology_gray",
+      "page": 8,
+      "section_id": "drugs-pharmacological-agents",
+      "caption": "Licensed radiology image required for Fig 4.6 (antiarrhythmic drugs) — source not provided."
+    },
+    {
+      "asset_id": "asset-radiology_gray-fig-4-7",
+      "figure_label": "Fig 4.7",
+      "media_type": "radiology_gray",
+      "page": 8,
+      "section_id": "drugs-pharmacological-agents",
+      "caption": "Licensed radiology image required for Fig 4.7 (antiarrhythmic drugs) — source not provided."
+    },
+    {
+      "asset_id": "asset-radiology_gray-fig-4-8",
+      "figure_label": "Fig 4.8",
+      "media_type": "radiology_gray",
+      "page": 9,
+      "section_id": "drugs-pharmacological-agents",
+      "caption": "Licensed radiology image required for Fig 4.8 (antiarrhythmic drugs) — source not provided."
+    },
+    {
+      "asset_id": "asset-radiology_gray-fig-5-23",
+      "figure_label": "Fig 5.23",
+      "media_type": "radiology_gray",
+      "page": 10,
+      "section_id": "therapeutic-indications",
+      "caption": "Licensed radiology image required for Fig 5.23 (antiarrhythmic drugs) — source not provided."
+    },
+    {
+      "asset_id": "asset-radiology_gray-fig-5-24",
+      "figure_label": "Fig 5.24",
+      "media_type": "radiology_gray",
+      "page": 10,
+      "section_id": "therapeutic-indications",
+      "caption": "Licensed radiology image required for Fig 5.24 (antiarrhythmic drugs) — source not provided."
+    }
+  ],
+  "original_page_to_final_pdf_page": [
+    {
+      "asset_id": "asset-clinical_photo-fig-2-3",
+      "figure_label": "Fig 2.3",
+      "original_page": 53,
+      "final_pdf_page": 1,
+      "section_id": "definition",
+      "media_type": "clinical_photo"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-4",
+      "figure_label": "Fig 2.4",
+      "original_page": 53,
+      "final_pdf_page": 1,
+      "section_id": "definition",
+      "media_type": "clinical_photo"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-5",
+      "figure_label": "Fig 2.5",
+      "original_page": 53,
+      "final_pdf_page": 1,
+      "section_id": "definition",
+      "media_type": "clinical_photo"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-6",
+      "figure_label": "Fig 2.6",
+      "original_page": 54,
+      "final_pdf_page": 2,
+      "section_id": "definition",
+      "media_type": "clinical_photo"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-7",
+      "figure_label": "Fig 2.7",
+      "original_page": 54,
+      "final_pdf_page": 2,
+      "section_id": "definition",
+      "media_type": "clinical_photo"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-8",
+      "figure_label": "Fig 2.8",
+      "original_page": 54,
+      "final_pdf_page": 2,
+      "section_id": "definition",
+      "media_type": "clinical_photo"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-9",
+      "figure_label": "Fig 2.9",
+      "original_page": 54,
+      "final_pdf_page": 2,
+      "section_id": "definition",
+      "media_type": "clinical_photo"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-35",
+      "figure_label": "Fig 2.35",
+      "original_page": 89,
+      "final_pdf_page": 6,
+      "section_id": "etiology-causes",
+      "media_type": "clinical_photo"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-36",
+      "figure_label": "Fig 2.36",
+      "original_page": 89,
+      "final_pdf_page": 6,
+      "section_id": "etiology-causes",
+      "media_type": "clinical_photo"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-37",
+      "figure_label": "Fig 2.37",
+      "original_page": 89,
+      "final_pdf_page": 6,
+      "section_id": "etiology-causes",
+      "media_type": "clinical_photo"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-38",
+      "figure_label": "Fig 2.38",
+      "original_page": 90,
+      "final_pdf_page": 6,
+      "section_id": "etiology-causes",
+      "media_type": "clinical_photo"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-39",
+      "figure_label": "Fig 2.39",
+      "original_page": 90,
+      "final_pdf_page": 6,
+      "section_id": "etiology-causes",
+      "media_type": "clinical_photo"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-40",
+      "figure_label": "Fig 2.40",
+      "original_page": 90,
+      "final_pdf_page": 7,
+      "section_id": "etiology-causes",
+      "media_type": "clinical_photo"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-41",
+      "figure_label": "Fig 2.41",
+      "original_page": 90,
+      "final_pdf_page": 7,
+      "section_id": "etiology-causes",
+      "media_type": "clinical_photo"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-42",
+      "figure_label": "Fig 2.42",
+      "original_page": 91,
+      "final_pdf_page": 7,
+      "section_id": "etiology-causes",
+      "media_type": "clinical_photo"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-43",
+      "figure_label": "Fig 2.43",
+      "original_page": 91,
+      "final_pdf_page": 7,
+      "section_id": "etiology-causes",
+      "media_type": "clinical_photo"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-2-44",
+      "figure_label": "Fig 2.44",
+      "original_page": 91,
+      "final_pdf_page": 7,
+      "section_id": "etiology-causes",
+      "media_type": "clinical_photo"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-5-6",
+      "figure_label": "Fig 5.6",
+      "original_page": 225,
+      "final_pdf_page": 9,
+      "section_id": "therapeutic-indications",
+      "media_type": "clinical_photo"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-5-7",
+      "figure_label": "Fig 5.7",
+      "original_page": 225,
+      "final_pdf_page": 9,
+      "section_id": "therapeutic-indications",
+      "media_type": "clinical_photo"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-5-8",
+      "figure_label": "Fig 5.8",
+      "original_page": 225,
+      "final_pdf_page": 10,
+      "section_id": "therapeutic-indications",
+      "media_type": "clinical_photo"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-5-9",
+      "figure_label": "Fig 5.9",
+      "original_page": 225,
+      "final_pdf_page": 10,
+      "section_id": "therapeutic-indications",
+      "media_type": "clinical_photo"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-8-4",
+      "figure_label": "Fig 8.4",
+      "original_page": 341,
+      "final_pdf_page": 11,
+      "section_id": "adverse-drug-reactions",
+      "media_type": "clinical_photo"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-8-5",
+      "figure_label": "Fig 8.5",
+      "original_page": 341,
+      "final_pdf_page": 11,
+      "section_id": "adverse-drug-reactions",
+      "media_type": "clinical_photo"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-8-6",
+      "figure_label": "Fig 8.6",
+      "original_page": 341,
+      "final_pdf_page": 11,
+      "section_id": "adverse-drug-reactions",
+      "media_type": "clinical_photo"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-8-7",
+      "figure_label": "Fig 8.7",
+      "original_page": 341,
+      "final_pdf_page": 11,
+      "section_id": "adverse-drug-reactions",
+      "media_type": "clinical_photo"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-8-8",
+      "figure_label": "Fig 8.8",
+      "original_page": 342,
+      "final_pdf_page": 11,
+      "section_id": "adverse-drug-reactions",
+      "media_type": "clinical_photo"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-8-9",
+      "figure_label": "Fig 8.9",
+      "original_page": 342,
+      "final_pdf_page": 12,
+      "section_id": "adverse-drug-reactions",
+      "media_type": "clinical_photo"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-8-10",
+      "figure_label": "Fig 8.10",
+      "original_page": 342,
+      "final_pdf_page": 12,
+      "section_id": "adverse-drug-reactions",
+      "media_type": "clinical_photo"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-8-11",
+      "figure_label": "Fig 8.11",
+      "original_page": 342,
+      "final_pdf_page": 12,
+      "section_id": "adverse-drug-reactions",
+      "media_type": "clinical_photo"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-8-12",
+      "figure_label": "Fig 8.12",
+      "original_page": 342,
+      "final_pdf_page": 12,
+      "section_id": "adverse-drug-reactions",
+      "media_type": "clinical_photo"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-8-13",
+      "figure_label": "Fig 8.13",
+      "original_page": 342,
+      "final_pdf_page": 12,
+      "section_id": "adverse-drug-reactions",
+      "media_type": "clinical_photo"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-8-14",
+      "figure_label": "Fig 8.14",
+      "original_page": 342,
+      "final_pdf_page": 12,
+      "section_id": "adverse-drug-reactions",
+      "media_type": "clinical_photo"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-8-15",
+      "figure_label": "Fig 8.15",
+      "original_page": 343,
+      "final_pdf_page": 12,
+      "section_id": "adverse-drug-reactions",
+      "media_type": "clinical_photo"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-8-16",
+      "figure_label": "Fig 8.16",
+      "original_page": 343,
+      "final_pdf_page": 12,
+      "section_id": "adverse-drug-reactions",
+      "media_type": "clinical_photo"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-8-17",
+      "figure_label": "Fig 8.17",
+      "original_page": 343,
+      "final_pdf_page": 13,
+      "section_id": "adverse-drug-reactions",
+      "media_type": "clinical_photo"
+    },
+    {
+      "asset_id": "asset-clinical_photo-fig-8-18",
+      "figure_label": "Fig 8.18",
+      "original_page": 343,
+      "final_pdf_page": 13,
+      "section_id": "adverse-drug-reactions",
+      "media_type": "clinical_photo"
+    },
+    {
+      "asset_id": "asset-ecg_strip-fig-3-5",
+      "figure_label": "Fig 3.5",
+      "original_page": 114,
+      "final_pdf_page": 3,
+      "section_id": "life-cycle-physiology",
+      "media_type": "ecg_strip"
+    },
+    {
+      "asset_id": "asset-ecg_strip-fig-3-7",
+      "figure_label": "Fig 3.7",
+      "original_page": 116,
+      "final_pdf_page": 3,
+      "section_id": "life-cycle-physiology",
+      "media_type": "ecg_strip"
+    },
+    {
+      "asset_id": "asset-ecg_strip-fig-3-8",
+      "figure_label": "Fig 3.8",
+      "original_page": 117,
+      "final_pdf_page": 3,
+      "section_id": "life-cycle-physiology",
+      "media_type": "ecg_strip"
+    },
+    {
+      "asset_id": "asset-ecg_strip-fig-3-9",
+      "figure_label": "Fig 3.9",
+      "original_page": 118,
+      "final_pdf_page": 3,
+      "section_id": "life-cycle-physiology",
+      "media_type": "ecg_strip"
+    },
+    {
+      "asset_id": "asset-ecg_strip-fig-3-10",
+      "figure_label": "Fig 3.10",
+      "original_page": 119,
+      "final_pdf_page": 3,
+      "section_id": "life-cycle-physiology",
+      "media_type": "ecg_strip"
+    },
+    {
+      "asset_id": "asset-ecg_strip-fig-3-11",
+      "figure_label": "Fig 3.11",
+      "original_page": 120,
+      "final_pdf_page": 3,
+      "section_id": "life-cycle-physiology",
+      "media_type": "ecg_strip"
+    },
+    {
+      "asset_id": "asset-ecg_strip-fig-3-12",
+      "figure_label": "Fig 3.12",
+      "original_page": 121,
+      "final_pdf_page": 4,
+      "section_id": "life-cycle-physiology",
+      "media_type": "ecg_strip"
+    },
+    {
+      "asset_id": "asset-ecg_strip-fig-3-13",
+      "figure_label": "Fig 3.13",
+      "original_page": 122,
+      "final_pdf_page": 4,
+      "section_id": "life-cycle-physiology",
+      "media_type": "ecg_strip"
+    },
+    {
+      "asset_id": "asset-ecg_strip-fig-3-29",
+      "figure_label": "Fig 3.29",
+      "original_page": 144,
+      "final_pdf_page": 4,
+      "section_id": "life-cycle-physiology",
+      "media_type": "ecg_strip"
+    },
+    {
+      "asset_id": "asset-ecg_strip-fig-3-30",
+      "figure_label": "Fig 3.30",
+      "original_page": 144,
+      "final_pdf_page": 4,
+      "section_id": "life-cycle-physiology",
+      "media_type": "ecg_strip"
+    },
+    {
+      "asset_id": "asset-ecg_strip-fig-3-31",
+      "figure_label": "Fig 3.31",
+      "original_page": 145,
+      "final_pdf_page": 4,
+      "section_id": "life-cycle-physiology",
+      "media_type": "ecg_strip"
+    },
+    {
+      "asset_id": "asset-ecg_strip-fig-3-32",
+      "figure_label": "Fig 3.32",
+      "original_page": 145,
+      "final_pdf_page": 4,
+      "section_id": "life-cycle-physiology",
+      "media_type": "ecg_strip"
+    },
+    {
+      "asset_id": "asset-ecg_strip-fig-3-33",
+      "figure_label": "Fig 3.33",
+      "original_page": 145,
+      "final_pdf_page": 4,
+      "section_id": "life-cycle-physiology",
+      "media_type": "ecg_strip"
+    },
+    {
+      "asset_id": "asset-ecg_strip-fig-3-34",
+      "figure_label": "Fig 3.34",
+      "original_page": 146,
+      "final_pdf_page": 5,
+      "section_id": "life-cycle-physiology",
+      "media_type": "ecg_strip"
+    },
+    {
+      "asset_id": "asset-ecg_strip-fig-3-35",
+      "figure_label": "Fig 3.35",
+      "original_page": 146,
+      "final_pdf_page": 5,
+      "section_id": "life-cycle-physiology",
+      "media_type": "ecg_strip"
+    },
+    {
+      "asset_id": "asset-radiology_gray-fig-3-14",
+      "figure_label": "Fig 3.14",
+      "original_page": 124,
+      "final_pdf_page": 5,
+      "section_id": "life-cycle-physiology",
+      "media_type": "radiology_gray"
+    },
+    {
+      "asset_id": "asset-radiology_gray-fig-3-15",
+      "figure_label": "Fig 3.15",
+      "original_page": 125,
+      "final_pdf_page": 5,
+      "section_id": "life-cycle-physiology",
+      "media_type": "radiology_gray"
+    },
+    {
+      "asset_id": "asset-radiology_gray-fig-3-16",
+      "figure_label": "Fig 3.16",
+      "original_page": 126,
+      "final_pdf_page": 5,
+      "section_id": "life-cycle-physiology",
+      "media_type": "radiology_gray"
+    },
+    {
+      "asset_id": "asset-radiology_gray-fig-3-17",
+      "figure_label": "Fig 3.17",
+      "original_page": 127,
+      "final_pdf_page": 5,
+      "section_id": "life-cycle-physiology",
+      "media_type": "radiology_gray"
+    },
+    {
+      "asset_id": "asset-radiology_gray-fig-3-18",
+      "figure_label": "Fig 3.18",
+      "original_page": 128,
+      "final_pdf_page": 5,
+      "section_id": "life-cycle-physiology",
+      "media_type": "radiology_gray"
+    },
+    {
+      "asset_id": "asset-radiology_gray-fig-4-6",
+      "figure_label": "Fig 4.6",
+      "original_page": 186,
+      "final_pdf_page": 8,
+      "section_id": "drugs-pharmacological-agents",
+      "media_type": "radiology_gray"
+    },
+    {
+      "asset_id": "asset-radiology_gray-fig-4-7",
+      "figure_label": "Fig 4.7",
+      "original_page": 188,
+      "final_pdf_page": 8,
+      "section_id": "drugs-pharmacological-agents",
+      "media_type": "radiology_gray"
+    },
+    {
+      "asset_id": "asset-radiology_gray-fig-4-8",
+      "figure_label": "Fig 4.8",
+      "original_page": 190,
+      "final_pdf_page": 9,
+      "section_id": "drugs-pharmacological-agents",
+      "media_type": "radiology_gray"
+    },
+    {
+      "asset_id": "asset-radiology_gray-fig-5-23",
+      "figure_label": "Fig 5.23",
+      "original_page": 250,
+      "final_pdf_page": 10,
+      "section_id": "therapeutic-indications",
+      "media_type": "radiology_gray"
+    },
+    {
+      "asset_id": "asset-radiology_gray-fig-5-24",
+      "figure_label": "Fig 5.24",
+      "original_page": 250,
+      "final_pdf_page": 10,
+      "section_id": "therapeutic-indications",
+      "media_type": "radiology_gray"
+    },
+    {
+      "asset_id": "asset-vector_diagram-fig-2-21",
+      "figure_label": "Fig 2.21",
+      "original_page": 68,
+      "final_pdf_page": 7,
+      "section_id": "etiology-causes",
+      "media_type": "vector_diagram"
+    },
+    {
+      "asset_id": "asset-vector_diagram-fig-2-33",
+      "figure_label": "Fig 2.33",
+      "original_page": 87,
+      "final_pdf_page": 7,
+      "section_id": "etiology-causes",
+      "media_type": "vector_diagram"
+    },
+    {
+      "asset_id": "asset-vector_diagram-fig-5-3",
+      "figure_label": "Fig 5.3",
+      "original_page": 219,
+      "final_pdf_page": 10,
+      "section_id": "therapeutic-indications",
+      "media_type": "vector_diagram"
+    },
+    {
+      "asset_id": "asset-vector_diagram-fig-7-13",
+      "figure_label": "Fig 7.13",
+      "original_page": 331,
+      "final_pdf_page": 11,
+      "section_id": "contraindications-cautions",
+      "media_type": "vector_diagram"
+    },
+    {
+      "asset_id": "asset-vector_diagram-fig-9-4",
+      "figure_label": "Fig 9.4",
+      "original_page": 398,
+      "final_pdf_page": 13,
+      "section_id": "drug-interactions",
+      "media_type": "vector_diagram"
+    },
+    {
+      "asset_id": "asset-vector_diagram-fig-10-2",
+      "figure_label": "Fig 10.2",
+      "original_page": 466,
+      "final_pdf_page": 14,
+      "section_id": "special-populations",
+      "media_type": "vector_diagram"
+    },
+    {
+      "asset_id": "asset-infographic-fig-1-1",
+      "figure_label": "Fig 1.1",
+      "original_page": 1,
+      "final_pdf_page": 2,
+      "section_id": "at-a-glance",
+      "media_type": "infographic"
+    }
+  ],
+  "final_status": "FAIL",
+  "final_status_reason": "placeholder_count=46 > 0; 46 clinical/radiology placeholders require real licensed source images.",
+  "final_pdfs": {
+    "canonical": "Antiarrhythmic_Booklet.pdf",
+    "alias": "final_booklet.pdf",
+    "relationship": "Byte-identical (same SHA-256)."
+  }
+}

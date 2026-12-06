@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schemas",
+  "version": 1,
+  "description": "Alias map for duplicate or aliased asset/figure IDs. The QA gate never silently renames or deletes a valid ID; it routes duplicate references through this map and verifies checksums.",
+  "alias_map": {
+    "fig-5-28": {
+      "canonical": "fig-5-28",
+      "aliases": [],
+      "note": "Narrow vertical clinical photo (aspect 0.1059). Previously under-classified as ambiguous; classified clinical_photo with narrow-vertical-raster reason."
+    },
+    "p012-fig-01": {
+      "canonical": "p012-fig-01",
+      "aliases": [],
+      "note": "Wide clinical photo figure on page 12 (aspect 0.7075)."
+    },
+    "r3-R3-FIG-004-P12-3": {
+      "canonical": null,
+      "aliases": [],
+      "note": "Not reproducible: no matching figure ID or size exists in the repository or source PDF."
+    },
+    "r3-R3-FIG-007-P21-6": {
+      "canonical": null,
+      "aliases": [],
+      "note": "Not reproducible: page 21 of the source PDF has no figure."
+    }
+  },
+  "duplicate_detection": {
+    "mode": "sha256_of_source_image",
+    "policy": "duplicate with a documented alias = PASS_WITH_EXCEPTION; duplicate with no alias = FAIL"
+  }
+}

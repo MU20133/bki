@@ -1,0 +1,109 @@
+{
+  "input": {
+    "pdfPath": ".qa-reports/class-fixture/fixture.pdf",
+    "pages": 1,
+    "subject": "Clinical dermatology",
+    "targetPages": 10
+  },
+  "qa": {
+    "pass": false,
+    "visuals": 4,
+    "texts": 1,
+    "blockers": [
+      "[fig-1-3 | page 1] REVIEW_REQUIRED: Visual aspect ratio outside safe bounds: 6.35.",
+      "[fig-1-4 | page 1] REVIEW_REQUIRED: Visual aspect ratio outside safe bounds: 6.11."
+    ]
+  },
+  "imageAudit": {
+    "images": 17,
+    "broken": 0,
+    "failures": []
+  },
+  "pdf": {
+    "filename": "fig-1-1-clinical-photograph-of-the-lesion-fig-1-2-chest-radi-publication.pdf",
+    "numPages": 10,
+    "bytes": 6521065,
+    "inkMin": 0.088,
+    "inkMax": 0.476
+  },
+  "figures": [
+    {
+      "id": "fig-1-1",
+      "tier": "extracted_reference",
+      "sectionId": "definition",
+      "listed": true,
+      "sha256": "414b251e2a5b72adb6997eeb8e1f7e1b2960f681b874506cfa19c559f517ba60",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 1,
+      "overlap": 6,
+      "caption": "Fig 1.1 Clinical photograph of the lesion"
+    },
+    {
+      "id": "fig-1-2",
+      "tier": "extracted_reference",
+      "sectionId": "at-a-glance",
+      "listed": true,
+      "sha256": "e3ebf19e555e605e6acf117f85b1232cb59a58ae5d5eeeeea1c266f29b82e071",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 1,
+      "overlap": 6,
+      "caption": "Fig 1.2 Chest radiograph (PA view)"
+    },
+    {
+      "id": "fig-1-3",
+      "tier": "extracted_reference",
+      "sectionId": "life-cycle-physiology",
+      "listed": true,
+      "sha256": "7b2f207ba9ae1b72b53e99876963502dcc47f802dcfb1fec3cdde35adc9b5a15",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 1,
+      "overlap": 6,
+      "caption": "Fig 1.3 ECG rhythm strip lead II"
+    },
+    {
+      "id": "fig-1-4",
+      "tier": "extracted_reference",
+      "sectionId": "etiology-causes",
+      "listed": true,
+      "sha256": "8b667b7116a0ad8fc6a2d4cd43f0c7d0a87a76e43ce71502d27d9c0bdd7a83d8",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 1,
+      "overlap": 8,
+      "caption": "Fig 1.4 Treatment algorithm and decision pathway"
+    }
+  ],
+  "sectionsWithFigures": [
+    "definition:1",
+    "at-a-glance:1",
+    "life-cycle-physiology:1",
+    "etiology-causes:1"
+  ],
+  "bodyChars": [
+    214,
+    216,
+    222,
+    213,
+    212,
+    215,
+    216,
+    222,
+    223,
+    213,
+    213,
+    214,
+    212,
+    215,
+    246,
+    223,
+    582,
+    844
+  ]
+}

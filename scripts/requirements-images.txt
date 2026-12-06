@@ -1,0 +1,4 @@
+# Offline figure-extraction pipeline (scripts/extract_images.py)
+pymupdf>=1.24
+Pillow>=10
+numpy>=1.26

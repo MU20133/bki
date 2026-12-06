@@ -1,0 +1,287 @@
+{
+  "input": {
+    "pdfPath": "Antiarrhythmic_Booklet.pdf",
+    "pages": 26,
+    "subject": "Ophthalmology eyelid and ocular clinical conditions",
+    "targetPages": 15
+  },
+  "figures": [
+    {
+      "id": "EDU-TOPUP-1",
+      "tier": "generated_svg",
+      "sectionId": "definition",
+      "listed": true,
+      "sha256": "ede2c0767775f81be59181720aef4b77f7a90293b49491d6c363585169480e43",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 1,
+      "overlap": 3,
+      "caption": "Definition — Ophthalmology eyelid and ocular clinical conditions"
+    },
+    {
+      "id": "EDU-TOPUP-2",
+      "tier": "generated_svg",
+      "sectionId": "at-a-glance",
+      "listed": true,
+      "sha256": "b137bc80edc86a778cc0cad79f339400ceb2790b7d7ffa414f16e76cd960310d",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 2,
+      "overlap": 3,
+      "caption": "At a Glance / Visual Infographic — Ophthalmology eyelid and ocular clinical conditions"
+    },
+    {
+      "id": "EDU-TOPUP-3",
+      "tier": "generated_svg",
+      "sectionId": "life-cycle-physiology",
+      "listed": true,
+      "sha256": "3964a123e05ef769cd17fbc4152f5fd2d73989ae6e91d4bdd9094f7c3a557c9c",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 3,
+      "overlap": 3,
+      "caption": "Life Cycle or Physiology — Ophthalmology eyelid and ocular clinical conditions"
+    },
+    {
+      "id": "EDU-TOPUP-4",
+      "tier": "generated_svg",
+      "sectionId": "etiology-causes",
+      "listed": true,
+      "sha256": "74521437993f16a44b310c0cf27d1ab8f4d6ae0514a6891899be41d42246b03c",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 4,
+      "overlap": 2,
+      "caption": "Etiology and Causes — Ophthalmology eyelid and ocular clinical conditions"
+    },
+    {
+      "id": "EDU-TOPUP-5",
+      "tier": "generated_svg",
+      "sectionId": "classification-nomenclature",
+      "listed": true,
+      "sha256": "9de1533671cbadad72c8d1e1e2e62c92cc0a6512e9ff39d2549a28bb1e80b083",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 5,
+      "overlap": 2,
+      "caption": "Classification and Nomenclature — Ophthalmology eyelid and ocular clinical conditions"
+    },
+    {
+      "id": "EDU-TOPUP-6",
+      "tier": "generated_svg",
+      "sectionId": "mechanism-of-action",
+      "listed": true,
+      "sha256": "7927bdd55175f35ad0d62217caf5d82e5f684987cad70cc2e803756d9667889e",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 6,
+      "overlap": 2,
+      "caption": "Mechanism of Action — Ophthalmology eyelid and ocular clinical conditions"
+    },
+    {
+      "id": "EDU-TOPUP-7",
+      "tier": "generated_svg",
+      "sectionId": "drugs-pharmacological-agents",
+      "listed": true,
+      "sha256": "bdcbe9b3187ad42c644165832f48e475b601e2ad0d9981c588da00e2941d9d68",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 7,
+      "overlap": 3,
+      "caption": "Drugs / Pharmacological Agents — Ophthalmology eyelid and ocular clinical conditions"
+    },
+    {
+      "id": "EDU-TOPUP-8",
+      "tier": "generated_svg",
+      "sectionId": "pharmacokinetics-adme",
+      "listed": true,
+      "sha256": "92081b788a79c3c27349bf1e06e1699b1ad41fe8a4620b227536255b069c6b34",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 8,
+      "overlap": 2,
+      "caption": "Pharmacokinetics (ADME) — Ophthalmology eyelid and ocular clinical conditions"
+    },
+    {
+      "id": "EDU-TOPUP-9",
+      "tier": "generated_svg",
+      "sectionId": "pharmacodynamics",
+      "listed": true,
+      "sha256": "ffd194dff7a90a44493d39e454004c892e93d4a41b516a799f33f65842dcdd11",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 9,
+      "overlap": 1,
+      "caption": "Pharmacodynamics — Ophthalmology eyelid and ocular clinical conditions"
+    },
+    {
+      "id": "EDU-TOPUP-10",
+      "tier": "generated_svg",
+      "sectionId": "therapeutic-indications",
+      "listed": true,
+      "sha256": "46a4029f696ba5d96dd74863bb8dc951ccb684c7576bbdcdf62ae4a17f723488",
+      "duplicates": 1,
+      "relevance": 1,
+      "ref": 2,
+      "page": 10,
+      "overlap": 3,
+      "caption": "Therapeutic Indications — Ophthalmology eyelid and ocular clinical conditions"
+    }
+  ],
+  "sections": [
+    {
+      "id": "definition",
+      "heading": "Definition",
+      "figures": 1,
+      "bodyChars": 42
+    },
+    {
+      "id": "at-a-glance",
+      "heading": "At a Glance / Visual Infographic",
+      "figures": 1,
+      "bodyChars": 44
+    },
+    {
+      "id": "life-cycle-physiology",
+      "heading": "Life Cycle or Physiology",
+      "figures": 1,
+      "bodyChars": 50
+    },
+    {
+      "id": "etiology-causes",
+      "heading": "Etiology and Causes",
+      "figures": 1,
+      "bodyChars": 41
+    },
+    {
+      "id": "classification-nomenclature",
+      "heading": "Classification and Nomenclature",
+      "figures": 1,
+      "bodyChars": 40
+    },
+    {
+      "id": "mechanism-of-action",
+      "heading": "Mechanism of Action",
+      "figures": 1,
+      "bodyChars": 43
+    },
+    {
+      "id": "drugs-pharmacological-agents",
+      "heading": "Drugs / Pharmacological Agents",
+      "figures": 1,
+      "bodyChars": 44
+    },
+    {
+      "id": "pharmacokinetics-adme",
+      "heading": "Pharmacokinetics (ADME)",
+      "figures": 1,
+      "bodyChars": 50
+    },
+    {
+      "id": "pharmacodynamics",
+      "heading": "Pharmacodynamics",
+      "figures": 1,
+      "bodyChars": 51
+    },
+    {
+      "id": "therapeutic-indications",
+      "heading": "Therapeutic Indications",
+      "figures": 1,
+      "bodyChars": 41
+    },
+    {
+      "id": "contraindications-cautions",
+      "heading": "Contraindications and Cautions",
+      "figures": 0,
+      "bodyChars": 41
+    },
+    {
+      "id": "adverse-drug-reactions",
+      "heading": "Adverse Drug Reactions",
+      "figures": 0,
+      "bodyChars": 42
+    },
+    {
+      "id": "drug-interactions",
+      "heading": "Drug Interactions",
+      "figures": 0,
+      "bodyChars": 40
+    },
+    {
+      "id": "therapeutic-monitoring",
+      "heading": "Therapeutic Monitoring",
+      "figures": 0,
+      "bodyChars": 43
+    },
+    {
+      "id": "special-populations",
+      "heading": "Special Populations",
+      "figures": 0,
+      "bodyChars": 74
+    },
+    {
+      "id": "overdose-toxicity",
+      "heading": "Overdose and Toxicity Management",
+      "figures": 0,
+      "bodyChars": 51
+    },
+    {
+      "id": "quick-summary",
+      "heading": "Quick Summary",
+      "figures": 0,
+      "bodyChars": 255
+    },
+    {
+      "id": "self-test-mcq",
+      "heading": "Self-test: 10 MCQs with Answer and Explanation",
+      "figures": 0,
+      "bodyChars": 120
+    }
+  ],
+  "imageAudit": {
+    "images": 28,
+    "broken": 0,
+    "failures": []
+  },
+  "pdfAudit": {
+    "filename": "ophthalmology-eyelid-and-ocular-clinical-conditions-publication.pdf",
+    "bytes": 8095593,
+    "numPages": 15,
+    "ink": [
+      0.441,
+      0.285,
+      0.338,
+      0.224,
+      0.402,
+      0.277,
+      0.291,
+      0.355,
+      0.143,
+      0.172,
+      0.168,
+      0.13,
+      0.189,
+      0.099,
+      0.213
+    ]
+  },
+  "qa": {
+    "pass": true,
+    "visuals": 10,
+    "texts": 26,
+    "blockers": []
+  },
+  "artifacts": {
+    "htmlChars": 89626,
+    "pdfBytes": 8095593
+  }
+}

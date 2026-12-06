@@ -1,0 +1,147 @@
+{
+  "input": {
+    "pdfPath": "Antiarrhythmic_Booklet.pdf",
+    "pages": 15,
+    "subject": "Antiarrhythmic drugs",
+    "targetPages": 6
+  },
+  "figures": [],
+  "sections": [
+    {
+      "id": "definition",
+      "heading": "Definition",
+      "figures": 0,
+      "bodyChars": 42
+    },
+    {
+      "id": "at-a-glance",
+      "heading": "At a Glance / Visual Infographic",
+      "figures": 0,
+      "bodyChars": 44
+    },
+    {
+      "id": "life-cycle-physiology",
+      "heading": "Life Cycle or Physiology",
+      "figures": 0,
+      "bodyChars": 50
+    },
+    {
+      "id": "etiology-causes",
+      "heading": "Etiology and Causes",
+      "figures": 0,
+      "bodyChars": 41
+    },
+    {
+      "id": "classification-nomenclature",
+      "heading": "Classification and Nomenclature",
+      "figures": 0,
+      "bodyChars": 40
+    },
+    {
+      "id": "mechanism-of-action",
+      "heading": "Mechanism of Action",
+      "figures": 0,
+      "bodyChars": 43
+    },
+    {
+      "id": "drugs-pharmacological-agents",
+      "heading": "Drugs / Pharmacological Agents",
+      "figures": 0,
+      "bodyChars": 44
+    },
+    {
+      "id": "pharmacokinetics-adme",
+      "heading": "Pharmacokinetics (ADME)",
+      "figures": 0,
+      "bodyChars": 50
+    },
+    {
+      "id": "pharmacodynamics",
+      "heading": "Pharmacodynamics",
+      "figures": 0,
+      "bodyChars": 51
+    },
+    {
+      "id": "therapeutic-indications",
+      "heading": "Therapeutic Indications",
+      "figures": 0,
+      "bodyChars": 41
+    },
+    {
+      "id": "contraindications-cautions",
+      "heading": "Contraindications and Cautions",
+      "figures": 0,
+      "bodyChars": 41
+    },
+    {
+      "id": "adverse-drug-reactions",
+      "heading": "Adverse Drug Reactions",
+      "figures": 0,
+      "bodyChars": 42
+    },
+    {
+      "id": "drug-interactions",
+      "heading": "Drug Interactions",
+      "figures": 0,
+      "bodyChars": 40
+    },
+    {
+      "id": "therapeutic-monitoring",
+      "heading": "Therapeutic Monitoring",
+      "figures": 0,
+      "bodyChars": 43
+    },
+    {
+      "id": "special-populations",
+      "heading": "Special Populations",
+      "figures": 0,
+      "bodyChars": 74
+    },
+    {
+      "id": "overdose-toxicity",
+      "heading": "Overdose and Toxicity Management",
+      "figures": 0,
+      "bodyChars": 51
+    },
+    {
+      "id": "quick-summary",
+      "heading": "Quick Summary",
+      "figures": 0,
+      "bodyChars": 131
+    },
+    {
+      "id": "self-test-mcq",
+      "heading": "Self-test: 10 MCQs with Answer and Explanation",
+      "figures": 0,
+      "bodyChars": 120
+    }
+  ],
+  "imageAudit": {
+    "images": 9,
+    "broken": 0,
+    "failures": []
+  },
+  "pdfAudit": {
+    "filename": "antiarrhythmic-drugs-publication.pdf",
+    "bytes": 3379245,
+    "numPages": 6,
+    "ink": [
+      0.443,
+      0.194,
+      0.214,
+      0.234,
+      0.24,
+      0.088
+    ]
+  },
+  "qa": {
+    "pass": true,
+    "visuals": 0,
+    "texts": 0,
+    "blockers": []
+  },
+  "artifacts": {
+    "htmlChars": 48355,
+    "pdfBytes": 3379245
+  }
+}

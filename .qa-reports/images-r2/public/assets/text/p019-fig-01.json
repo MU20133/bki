@@ -1,0 +1,21 @@
+{
+  "figureId": "p019-fig-01",
+  "items": [
+    {
+      "bbox": [
+        262.42,
+        56.04,
+        272.42,
+        160.98
+      ],
+      "font": "GriffithGothic-Black",
+      "origin": [
+        270.49,
+        160.98
+      ],
+      "size": 10.0,
+      "text": "Thinking about medicine"
+    }
+  ],
+  "sourcePage": 19
+}

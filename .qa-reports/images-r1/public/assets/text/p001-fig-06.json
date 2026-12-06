@@ -1,0 +1,36 @@
+{
+  "figureId": "p001-fig-06",
+  "items": [
+    {
+      "bbox": [
+        324.26,
+        248.76,
+        397.88,
+        259.24
+      ],
+      "font": "LiberationSans-Bold",
+      "origin": [
+        324.26,
+        257.25
+      ],
+      "size": 9.38,
+      "text": "Dual Antiplatelet"
+    },
+    {
+      "bbox": [
+        324.26,
+        262.26,
+        429.44,
+        270.89
+      ],
+      "font": "LiberationSans",
+      "origin": [
+        324.26,
+        269.25
+      ],
+      "size": 7.73,
+      "text": "Standard post-stent placement"
+    }
+  ],
+  "sourcePage": 1
+}

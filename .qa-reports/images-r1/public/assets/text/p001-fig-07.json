@@ -1,0 +1,36 @@
+{
+  "figureId": "p001-fig-07",
+  "items": [
+    {
+      "bbox": [
+        54.0,
+        285.51,
+        154.55,
+        295.99
+      ],
+      "font": "LiberationSans-Bold",
+      "origin": [
+        54.0,
+        294.0
+      ],
+      "size": 9.38,
+      "text": "Amlodipine, Verapamil"
+    },
+    {
+      "bbox": [
+        54.0,
+        299.01,
+        171.62,
+        307.64
+      ],
+      "font": "LiberationSans",
+      "origin": [
+        54.0,
+        306.0
+      ],
+      "size": 7.73,
+      "text": "Coronary vasodilation · ↓ afterload"
+    }
+  ],
+  "sourcePage": 1
+}

@@ -1,0 +1,588 @@
+{
+  "input": {
+    "pdfPath": "components/Antiplatelet.pdf",
+    "name": "Antiplatelet.pdf",
+    "size": 221925,
+    "pageCount": 1,
+    "textPages": 1,
+    "imagePages": 1,
+    "subject": "Antiplatelet therapy",
+    "targetPages": 15
+  },
+  "elapsedMs": 15099,
+  "scan": {
+    "keywords": [
+      "antiplatelet",
+      "therapy"
+    ],
+    "ref1Hits": 1,
+    "mainTopic": "P H A R M A C O L O G Y · D R U G E X P L O R A T I O N Antianginal & Antiplatelet Therapy Balancing myocardial oxygen supply and demand, and preventing coronar"
+  },
+  "figureSummary": {
+    "placed": 8,
+    "tiers": {
+      "generated_svg": 8
+    },
+    "fromR1": 0,
+    "fromR2": 8,
+    "missingSectionId": 0,
+    "duplicateHashes": [],
+    "belowFloor": 0,
+    "minRelevance": 1
+  },
+  "qa": {
+    "canPublish": true,
+    "passed": true,
+    "totalElements": 9,
+    "visualElements": 8,
+    "textElements": 1,
+    "blockers": []
+  },
+  "figures": [
+    {
+      "id": "EDU-TOPUP-1",
+      "tier": "generated_svg",
+      "sectionId": "definition",
+      "sectionExists": true,
+      "listedInSection": true,
+      "sha256": "bce84b34e724…",
+      "sha256Len": 64,
+      "duplicateHash": false,
+      "relevanceScore": 1,
+      "reference": 2,
+      "page": 1,
+      "payloadBytes": 4066,
+      "caption": "Antiplatelet therapy - Pharmacological Mechanism and Clinical Pathway",
+      "sectionHeading": "Definition",
+      "sectionTermOverlap": 5
+    },
+    {
+      "id": "EDU-TOPUP-2",
+      "tier": "generated_svg",
+      "sectionId": "at-a-glance",
+      "sectionExists": true,
+      "listedInSection": true,
+      "sha256": "a817216c0df8…",
+      "sha256Len": 64,
+      "duplicateHash": false,
+      "relevanceScore": 1,
+      "reference": 2,
+      "page": 2,
+      "payloadBytes": 4066,
+      "caption": "Antiplatelet therapy - Pharmacological Mechanism and Clinical Pathway",
+      "sectionHeading": "At a Glance / Visual Infographic",
+      "sectionTermOverlap": 4
+    },
+    {
+      "id": "EDU-TOPUP-3",
+      "tier": "generated_svg",
+      "sectionId": "life-cycle-physiology",
+      "sectionExists": true,
+      "listedInSection": true,
+      "sha256": "00a697049b3c…",
+      "sha256Len": 64,
+      "duplicateHash": false,
+      "relevanceScore": 1,
+      "reference": 2,
+      "page": 3,
+      "payloadBytes": 4066,
+      "caption": "Antiplatelet therapy - Pharmacological Mechanism and Clinical Pathway",
+      "sectionHeading": "Life Cycle or Physiology",
+      "sectionTermOverlap": 6
+    },
+    {
+      "id": "EDU-TOPUP-4",
+      "tier": "generated_svg",
+      "sectionId": "etiology-causes",
+      "sectionExists": true,
+      "listedInSection": true,
+      "sha256": "24c85b607371…",
+      "sha256Len": 64,
+      "duplicateHash": false,
+      "relevanceScore": 1,
+      "reference": 2,
+      "page": 4,
+      "payloadBytes": 4066,
+      "caption": "Antiplatelet therapy - Pharmacological Mechanism and Clinical Pathway",
+      "sectionHeading": "Etiology and Causes",
+      "sectionTermOverlap": 5
+    },
+    {
+      "id": "EDU-TOPUP-5",
+      "tier": "generated_svg",
+      "sectionId": "classification-nomenclature",
+      "sectionExists": true,
+      "listedInSection": true,
+      "sha256": "ec37765bfe48…",
+      "sha256Len": 64,
+      "duplicateHash": false,
+      "relevanceScore": 1,
+      "reference": 2,
+      "page": 5,
+      "payloadBytes": 4066,
+      "caption": "Antiplatelet therapy - Pharmacological Mechanism and Clinical Pathway",
+      "sectionHeading": "Classification and Nomenclature",
+      "sectionTermOverlap": 4
+    },
+    {
+      "id": "EDU-TOPUP-6",
+      "tier": "generated_svg",
+      "sectionId": "mechanism-of-action",
+      "sectionExists": true,
+      "listedInSection": true,
+      "sha256": "df76a9a836d2…",
+      "sha256Len": 64,
+      "duplicateHash": false,
+      "relevanceScore": 1,
+      "reference": 2,
+      "page": 6,
+      "payloadBytes": 4066,
+      "caption": "Antiplatelet therapy - Pharmacological Mechanism and Clinical Pathway",
+      "sectionHeading": "Mechanism of Action",
+      "sectionTermOverlap": 5
+    },
+    {
+      "id": "EDU-TOPUP-7",
+      "tier": "generated_svg",
+      "sectionId": "drugs-pharmacological-agents",
+      "sectionExists": true,
+      "listedInSection": true,
+      "sha256": "15856684e692…",
+      "sha256Len": 64,
+      "duplicateHash": false,
+      "relevanceScore": 1,
+      "reference": 2,
+      "page": 7,
+      "payloadBytes": 4066,
+      "caption": "Antiplatelet therapy - Pharmacological Mechanism and Clinical Pathway",
+      "sectionHeading": "Drugs / Pharmacological Agents",
+      "sectionTermOverlap": 6
+    },
+    {
+      "id": "EDU-TOPUP-8",
+      "tier": "generated_svg",
+      "sectionId": "pharmacokinetics-adme",
+      "sectionExists": true,
+      "listedInSection": true,
+      "sha256": "55b4d85eb578…",
+      "sha256Len": 64,
+      "duplicateHash": false,
+      "relevanceScore": 1,
+      "reference": 2,
+      "page": 8,
+      "payloadBytes": 4066,
+      "caption": "Antiplatelet therapy - Pharmacological Mechanism and Clinical Pathway",
+      "sectionHeading": "Pharmacokinetics (ADME)",
+      "sectionTermOverlap": 5
+    }
+  ],
+  "sections": [
+    {
+      "id": "definition",
+      "heading": "Definition",
+      "figureIds": [
+        "EDU-TOPUP-1"
+      ],
+      "bodyChars": 1475,
+      "sources": 2
+    },
+    {
+      "id": "at-a-glance",
+      "heading": "At a Glance / Visual Infographic",
+      "figureIds": [
+        "EDU-TOPUP-2"
+      ],
+      "bodyChars": 771,
+      "sources": 2
+    },
+    {
+      "id": "life-cycle-physiology",
+      "heading": "Life Cycle or Physiology",
+      "figureIds": [
+        "EDU-TOPUP-3"
+      ],
+      "bodyChars": 836,
+      "sources": 2
+    },
+    {
+      "id": "etiology-causes",
+      "heading": "Etiology and Causes",
+      "figureIds": [
+        "EDU-TOPUP-4"
+      ],
+      "bodyChars": 827,
+      "sources": 2
+    },
+    {
+      "id": "classification-nomenclature",
+      "heading": "Classification and Nomenclature",
+      "figureIds": [
+        "EDU-TOPUP-5"
+      ],
+      "bodyChars": 1473,
+      "sources": 2
+    },
+    {
+      "id": "mechanism-of-action",
+      "heading": "Mechanism of Action",
+      "figureIds": [
+        "EDU-TOPUP-6"
+      ],
+      "bodyChars": 762,
+      "sources": 2
+    },
+    {
+      "id": "drugs-pharmacological-agents",
+      "heading": "Drugs / Pharmacological Agents",
+      "figureIds": [
+        "EDU-TOPUP-7"
+      ],
+      "bodyChars": 830,
+      "sources": 2
+    },
+    {
+      "id": "pharmacokinetics-adme",
+      "heading": "Pharmacokinetics (ADME)",
+      "figureIds": [
+        "EDU-TOPUP-8"
+      ],
+      "bodyChars": 836,
+      "sources": 2
+    },
+    {
+      "id": "pharmacodynamics",
+      "heading": "Pharmacodynamics",
+      "figureIds": [],
+      "bodyChars": 793,
+      "sources": 2
+    },
+    {
+      "id": "therapeutic-indications",
+      "heading": "Therapeutic Indications",
+      "figureIds": [],
+      "bodyChars": 810,
+      "sources": 2
+    },
+    {
+      "id": "contraindications-cautions",
+      "heading": "Contraindications and Cautions",
+      "figureIds": [],
+      "bodyChars": 812,
+      "sources": 2
+    },
+    {
+      "id": "adverse-drug-reactions",
+      "heading": "Adverse Drug Reactions",
+      "figureIds": [],
+      "bodyChars": 755,
+      "sources": 2
+    },
+    {
+      "id": "drug-interactions",
+      "heading": "Drug Interactions",
+      "figureIds": [],
+      "bodyChars": 913,
+      "sources": 2
+    },
+    {
+      "id": "therapeutic-monitoring",
+      "heading": "Therapeutic Monitoring",
+      "figureIds": [],
+      "bodyChars": 756,
+      "sources": 2
+    },
+    {
+      "id": "special-populations",
+      "heading": "Special Populations",
+      "figureIds": [],
+      "bodyChars": 793,
+      "sources": 2
+    },
+    {
+      "id": "overdose-toxicity",
+      "heading": "Overdose and Toxicity Management",
+      "figureIds": [],
+      "bodyChars": 924,
+      "sources": 2
+    },
+    {
+      "id": "quick-summary",
+      "heading": "Quick Summary",
+      "figureIds": [],
+      "bodyChars": 1585,
+      "sources": 2
+    },
+    {
+      "id": "self-test-mcq",
+      "heading": "Self-test: 10 MCQs with Answer and Explanation",
+      "figureIds": [],
+      "bodyChars": 905,
+      "sources": 2
+    }
+  ],
+  "html": {
+    "chars": 129392,
+    "images": [
+      {
+        "src": "/fixed.png",
+        "ok": true,
+        "kind": "img",
+        "alt": "Logo"
+      },
+      {
+        "src": "/fixed.png",
+        "ok": true,
+        "kind": "img",
+        "alt": "Logo"
+      },
+      {
+        "src": "/fixed.png",
+        "ok": true,
+        "kind": "img",
+        "alt": "Logo"
+      },
+      {
+        "src": "/fixed.png",
+        "ok": true,
+        "kind": "img",
+        "alt": "Logo"
+      },
+      {
+        "src": "/fixed.png",
+        "ok": true,
+        "kind": "img",
+        "alt": "Logo"
+      },
+      {
+        "src": "/fixed.png",
+        "ok": true,
+        "kind": "img",
+        "alt": "Logo"
+      },
+      {
+        "src": "/fixed.png",
+        "ok": true,
+        "kind": "img",
+        "alt": "Logo"
+      },
+      {
+        "src": "/fixed.png",
+        "ok": true,
+        "kind": "img",
+        "alt": "Logo"
+      },
+      {
+        "src": "/fixed.png",
+        "ok": true,
+        "kind": "img",
+        "alt": "Logo"
+      },
+      {
+        "src": "/fixed.png",
+        "ok": true,
+        "kind": "img",
+        "alt": "Logo"
+      },
+      {
+        "src": "/fixed.png",
+        "ok": true,
+        "kind": "img",
+        "alt": "Logo"
+      },
+      {
+        "src": "/fixed.png",
+        "ok": true,
+        "kind": "img",
+        "alt": "Logo"
+      },
+      {
+        "src": "/fixed.png",
+        "ok": true,
+        "kind": "img",
+        "alt": "Logo"
+      },
+      {
+        "src": "/fixed.png",
+        "ok": true,
+        "kind": "img",
+        "alt": "Logo"
+      },
+      {
+        "src": "/fixed.png",
+        "ok": true,
+        "kind": "img",
+        "alt": "Logo"
+      },
+      {
+        "src": "<inline svg>",
+        "ok": true,
+        "kind": "inline_svg",
+        "alt": ""
+      },
+      {
+        "src": "<inline svg>",
+        "ok": true,
+        "kind": "inline_svg",
+        "alt": ""
+      },
+      {
+        "src": "<inline svg>",
+        "ok": true,
+        "kind": "inline_svg",
+        "alt": ""
+      },
+      {
+        "src": "<inline svg>",
+        "ok": true,
+        "kind": "inline_svg",
+        "alt": ""
+      },
+      {
+        "src": "<inline svg>",
+        "ok": true,
+        "kind": "inline_svg",
+        "alt": ""
+      },
+      {
+        "src": "<inline svg>",
+        "ok": true,
+        "kind": "inline_svg",
+        "alt": ""
+      },
+      {
+        "src": "<inline svg>",
+        "ok": true,
+        "kind": "inline_svg",
+        "alt": ""
+      },
+      {
+        "src": "<inline svg>",
+        "ok": true,
+        "kind": "inline_svg",
+        "alt": ""
+      },
+      {
+        "src": "<inline svg>",
+        "ok": true,
+        "kind": "inline_svg",
+        "alt": ""
+      },
+      {
+        "src": "<inline svg>",
+        "ok": true,
+        "kind": "inline_svg",
+        "alt": ""
+      },
+      {
+        "src": "<inline svg>",
+        "ok": true,
+        "kind": "inline_svg",
+        "alt": ""
+      }
+    ],
+    "brokenImages": [],
+    "pageFigures": [
+      0,
+      2,
+      3,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0
+    ]
+  },
+  "pdf": {
+    "bytes": 13057107,
+    "numPages": 15,
+    "pages": [
+      {
+        "page": 1,
+        "inkRatio": 0.4965,
+        "textChars": 0
+      },
+      {
+        "page": 2,
+        "inkRatio": 0.3526,
+        "textChars": 0
+      },
+      {
+        "page": 3,
+        "inkRatio": 0.4158,
+        "textChars": 0
+      },
+      {
+        "page": 4,
+        "inkRatio": 0.3417,
+        "textChars": 0
+      },
+      {
+        "page": 5,
+        "inkRatio": 0.4552,
+        "textChars": 0
+      },
+      {
+        "page": 6,
+        "inkRatio": 0.4328,
+        "textChars": 0
+      },
+      {
+        "page": 7,
+        "inkRatio": 0.3933,
+        "textChars": 0
+      },
+      {
+        "page": 8,
+        "inkRatio": 0.3114,
+        "textChars": 0
+      },
+      {
+        "page": 9,
+        "inkRatio": 0.3005,
+        "textChars": 0
+      },
+      {
+        "page": 10,
+        "inkRatio": 0.3127,
+        "textChars": 0
+      },
+      {
+        "page": 11,
+        "inkRatio": 0.3312,
+        "textChars": 0
+      },
+      {
+        "page": 12,
+        "inkRatio": 0.3204,
+        "textChars": 0
+      },
+      {
+        "page": 13,
+        "inkRatio": 0.3486,
+        "textChars": 0
+      },
+      {
+        "page": 14,
+        "inkRatio": 0.2756,
+        "textChars": 0
+      },
+      {
+        "page": 15,
+        "inkRatio": 0.0992,
+        "textChars": 0
+      }
+    ],
+    "filename": "p-h-a-r-m-a-c-o-l-o-g-y-d-r-u-g-e-x-p-l-o-r-a-t-i-o-n-antian-publication.pdf"
+  },
+  "artifacts": [
+    "booklet.html",
+    "p-h-a-r-m-a-c-o-l-o-g-y-d-r-u-g-e-x-p-l-o-r-a-t-i-o-n-antian-publication.pdf"
+  ]
+}

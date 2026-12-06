@@ -1,0 +1,59 @@
+# qa-policy.yaml — Unified Resolution & Classification Policy
+# Consumed by Python (scripts/extract_images.py) and JavaScript (lib/image-qa-gate.ts)
+# This single file is the only policy source; independent defaults (e.g. min_dpi=200)
+# must be removed and replaced by values here.
+
+resolution_policy:
+  # Rendered output DPI used for the QA gate.  This replaces the old renderDpi/min_dpi
+  # defaults in the JS gate and the --min-dpi / --dpi CLI flag in the Python pipeline.
+  target_effective_dpi: 300
+
+  minimum_with_exception_dpi: 200
+  allow_upscale: false
+
+  # Native source metadata DPI must never be used as a substitute for effective DPI.
+  use_source_metadata_dpi_for_gate: false
+
+  # Checksums required for original and derivative assets.
+  checksum_original_assets: true
+  checksum_derivatives: true
+
+  # Status overrides for source-DPI-limited figures.
+  status_on_source_limited_dpi: PASS_WITH_EXCEPTION
+  status_below_200_without_source_defect: FAIL
+  status_below_200_with_documented_source_defect: REVIEW
+
+class_validation:
+  clinical_photo:
+    min_aspect_ratio: 0.10
+    max_aspect_ratio: 10.0
+    allow_narrow_vertical: true
+    require_source_provenance: true
+    require_boundary_completeness: true
+    reject_clipping: true
+  ecg_waveform:
+    min_aspect_ratio: 1.5
+    max_aspect_ratio: 20.0
+    require_horizontal_orientation: true
+  radiology:
+    min_aspect_ratio: 0.10
+    max_aspect_ratio: 10.0
+    preserve_diagnostic_geometry: true
+    no_stretch_tolerance_percent: 1.0
+  diagram_algo:
+    min_aspect_ratio: 0.15
+    max_aspect_ratio: 8.0
+    require_complete_diagram_boundary: true
+  composite_figure:
+    min_aspect_ratio: 0.10
+    max_aspect_ratio: 12.0
+    require_reconstructed_group_boundary: true
+  unknown:
+    status: REVIEW
+    note: "Narrow aspect ratio alone must not cause failure."
+
+# Effective DPI is computed from pixel dimensions and physical placement, never from
+# source metadata DPI.  Both axes are logged; the gate uses the min of the two.
+# effective_dpi_x = pixel_width / (placement_width_pt / 72)
+# effective_dpi_y = pixel_height / (placement_height_pt / 72)
+# effective_dpi = min(effective_dpi_x, effective_dpi_y)

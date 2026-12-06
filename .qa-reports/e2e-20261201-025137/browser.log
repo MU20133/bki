@@ -1,0 +1,54 @@
+23:51:38 loading Antiarrhythmic_Booklet.pdf through /api/read-local
+23:51:38 uploaded Antiarrhythmic_Booklet.pdf (2882825 bytes)
+23:51:38 parsing PDF text layer + image flags
+23:51:39 parsed 26 pages, 25 text pages, 26 pages flagged with visuals
+23:51:39 design analyzed: Georgia/Helvetica, 8 swatches
+23:51:39 step 1: scan with R1 enabled
+23:51:40 step 1 done: topic "depolarised (ischaemic) tissue conduction slowing esmolol, atenolol repolarisation dronedarone (non-dihydropyridines) (Na ⁺ /K ⁺ -ATPase), Mg² ⁺ , atropine, iva", 2 keywords, 22 R1 hits
+23:51:40 step 2: expand (R1 extraction + figure assembly + compose + placement + QA)
+23:51:40 status: Scanning full reference passagesâ€¦
+23:51:40 status: Extracting scientific figures and diagramsâ€¦
+23:51:41 status: Generating 8 topic-specific visual(s) to reach 8 figures…
+23:51:41 status: Composing dense scientific layout via Puter.js AIâ€¦
+23:51:42 step 2 done in 1859ms: 8 placed figures, 18 sections, QA publish=true
+23:51:42 rendering HTML
+23:51:42 HTML rendered: 123849 chars
+23:51:42 HTML image audit: 26/26 render, figures per page [1,2,3,2,2,2,2,2,1,1,1,1,1,0,0]
+23:51:42 building PDF (html2canvas + jsPDF)
+23:52:04 PDF built: depolarised-ischaemic-tissue-conduction-slowing-esmolol-aten-publication.pdf, 12450987 bytes
+23:52:10 PDF audit: 15 pages, min ink 0.09, max ink 0.5115
+23:52:10 saving artifacts
+23:52:10 artifacts saved: booklet.html, depolarised-ischaemic-tissue-conduction-slowing-esmolol-aten-publication.pdf
+--- console ---
+info: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+log: [HMR] connected
+log: [e2e] loading Antiarrhythmic_Booklet.pdf through /api/read-local
+log: [e2e] uploaded Antiarrhythmic_Booklet.pdf (2882825 bytes)
+log: [e2e] parsing PDF text layer + image flags
+log: %c ____  _   _ _____ _____ ____       _ ____  
+|  _ \| | | |_   _| ____|  _ \     | / ___| 
+| |_) | | | | | | |  _| | |_) | _  | \___ \ 
+|  __/| |_| | | | | |___|  _ < | |_| |___) |
+|_|    \___/  |_| |_____|_| \_(_)___/|____/  color: #000fd8; font-weight: bold; font-size: 14px; font-family: monospace;
+log: %cSubmit this app to the Puter App Store:
+%chttps://apps.puter.com/ color: rgb(0, 57, 137); font-size: 18px; font-weight: bold; color: #3b82f6; font-size: 18px; font-weight: bold; text-decoration: underline;
+log: %cTo disable this message: %cputer.quiet = true color: #94a3b8; font-size: 11px; color: #94a3b8; font-size: 11px; font-style: italic;
+error: Failed to load resource: the server responded with a status of 404 (Not Found)
+log: [e2e] parsed 26 pages, 25 text pages, 26 pages flagged with visuals
+log: [e2e] design analyzed: Georgia/Helvetica, 8 swatches
+log: [e2e] step 1: scan with R1 enabled
+log: [e2e] step 1 done: topic "depolarised (ischaemic) tissue conduction slowing esmolol, atenolol repolarisation dronedarone (non-dihydropyridines) (Na ⁺ /K ⁺ -ATPase), Mg² ⁺ , atropine, iva", 2 keywords, 22 R1 hits
+log: [e2e] step 2: expand (R1 extraction + figure assembly + compose + placement + QA)
+log: [e2e] status: Scanning full reference passagesâ€¦
+log: [e2e] status: Extracting scientific figures and diagramsâ€¦
+log: [e2e] status: Generating 8 topic-specific visual(s) to reach 8 figures…
+log: [e2e] status: Composing dense scientific layout via Puter.js AIâ€¦
+log: [e2e] step 2 done in 1859ms: 8 placed figures, 18 sections, QA publish=true
+log: [e2e] rendering HTML
+log: [e2e] HTML rendered: 123849 chars
+log: [e2e] HTML image audit: 26/26 render, figures per page [1,2,3,2,2,2,2,2,1,1,1,1,1,0,0]
+log: [e2e] building PDF (html2canvas + jsPDF)
+log: [e2e] PDF built: depolarised-ischaemic-tissue-conduction-slowing-esmolol-aten-publication.pdf, 12450987 bytes
+log: [e2e] PDF audit: 15 pages, min ink 0.09, max ink 0.5115
+log: [e2e] saving artifacts
+log: [e2e] artifacts saved: booklet.html, depolarised-ischaemic-tissue-conduction-slowing-esmolol-aten-publication.pdf

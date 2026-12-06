@@ -1,0 +1,36 @@
+{
+  "figureId": "p001-fig-05",
+  "items": [
+    {
+      "bbox": [
+        54.0,
+        233.01,
+        96.71,
+        243.49
+      ],
+      "font": "LiberationSans-Bold",
+      "origin": [
+        54.0,
+        241.5
+      ],
+      "size": 9.38,
+      "text": "First-Line"
+    },
+    {
+      "bbox": [
+        54.0,
+        246.51,
+        201.23,
+        255.14
+      ],
+      "font": "LiberationSans",
+      "origin": [
+        54.0,
+        253.5
+      ],
+      "size": 7.73,
+      "text": "↓ rate & contractility · chronic stable angina"
+    }
+  ],
+  "sourcePage": 1
+}

@@ -1,0 +1,4422 @@
+{
+  "assetRoot": "assets",
+  "captionRegex": "Fig \\d+\\.\\d+",
+  "classifications": [
+    "clinical_photo",
+    "ecg_waveform",
+    "radiology",
+    "diagram_algo",
+    "ambiguous"
+  ],
+  "figures": {
+    "fig-1-1": {
+      "aspectRatio": 1.9018,
+      "caption": "Fig 1.1 Asclepius, the god of healing and his three",
+      "checksum": "b7ade5145e66618928fe5f17bb278477c28cafcfc3b6c80bf6401798ef572bb4",
+      "classification": "radiology",
+      "classificationReason": "grayscale-raster",
+      "displayHeightPx": 83,
+      "displayWidthPx": 159,
+      "dpi": 200,
+      "fallback": false,
+      "figureId": "fig-1-1",
+      "figureLabel": "Fig 1.1",
+      "filePath": "assets/processed/fig-1-1.png",
+      "hasRaster": true,
+      "hasVector": false,
+      "height": 62.59,
+      "heightFraction": 0.1227,
+      "heightPx": 174,
+      "labelCount": 0,
+      "pageHeight": 510.22,
+      "pageWidth": 283.48,
+      "rasterXrefs": [
+        1069
+      ],
+      "sourceChecksum": "cdb7ca6438b7b0ee69cf99a12b04a13914a05025a0c9a6a14de32a8e2c804f20",
+      "sourceDpi": 150,
+      "sourceFilePath": "assets/source/fig-1-1.png",
+      "sourceHeightPx": 130,
+      "sourcePage": 14,
+      "sourceWidthPx": 248,
+      "status": "extracted",
+      "textContentItems": [],
+      "textLayerPath": null,
+      "upscaled": true,
+      "width": 119.02,
+      "widthFraction": 0.4199,
+      "widthPx": 331,
+      "x": 144.86,
+      "y": 44.67
+    },
+    "fig-1-3": {
+      "aspectRatio": 1.3432,
+      "caption": "Fig 1.3 Hierarchy of evidence.",
+      "checksum": "c8f95cd18ee859b9b3a3ed1fceed033687c5116c7e7cd6a9e2fb274946b7d0b6",
+      "classification": "clinical_photo",
+      "classificationReason": "colour-raster",
+      "displayHeightPx": 150,
+      "displayWidthPx": 202,
+      "dpi": 200,
+      "fallback": false,
+      "figureId": "fig-1-3",
+      "figureLabel": "Fig 1.3",
+      "filePath": "assets/processed/fig-1-3.png",
+      "hasRaster": true,
+      "hasVector": false,
+      "height": 112.6,
+      "heightFraction": 0.2207,
+      "heightPx": 314,
+      "labelCount": 0,
+      "pageHeight": 510.22,
+      "pageWidth": 283.48,
+      "rasterXrefs": [
+        1192
+      ],
+      "sourceChecksum": "98a39287003d90c56ea39a67d2c4aac77938aca5cc0df6cc3574af106b0b2042",
+      "sourceDpi": 150,
+      "sourceFilePath": "assets/source/fig-1-3.png",
+      "sourceHeightPx": 235,
+      "sourcePage": 36,
+      "sourceWidthPx": 315,
+      "status": "extracted",
+      "textContentItems": [],
+      "textLayerPath": null,
+      "upscaled": true,
+      "width": 151.24,
+      "widthFraction": 0.5335,
+      "widthPx": 421,
+      "x": 112.19,
+      "y": 129.93
+    },
+    "fig-2-1": {
+      "aspectRatio": 0.7766,
+      "caption": "Fig 2.1 William Osler (1849–1919) was a",
+      "checksum": "65866397c3d0551b70933e4dd78b36eaac9641c6731fa2080e67fa40e5dc5b98",
+      "classification": "ambiguous",
+      "classificationReason": "chroma=0.019;grayvar=6477;wf=0.36;ar=0.78;labels=0",
+      "displayHeightPx": 176,
+      "displayWidthPx": 137,
+      "dpi": 200,
+      "fallback": false,
+      "figureId": "fig-2-1",
+      "figureLabel": "Fig 2.1",
+      "filePath": "assets/processed/fig-2-1.png",
+      "hasRaster": true,
+      "hasVector": false,
+      "height": 131.95,
+      "heightFraction": 0.2586,
+      "heightPx": 374,
+      "labelCount": 0,
+      "pageHeight": 510.22,
+      "pageWidth": 283.48,
+      "rasterXrefs": [
+        1204
+      ],
+      "sourceChecksum": "f8adff42062b7e15c89177d41fbe1827b349c1ed635b5aeea5a402a3b6afaca2",
+      "sourceDpi": 150,
+      "sourceFilePath": "assets/source/fig-2-1.png",
+      "sourceHeightPx": 275,
+      "sourcePage": 38,
+      "sourceWidthPx": 213,
+      "status": "extracted",
+      "textContentItems": [],
+      "textLayerPath": null,
+      "upscaled": true,
+      "width": 102.47,
+      "widthFraction": 0.3615,
+      "widthPx": 285,
+      "x": 161.36,
+      "y": 44.55
+    },
+    "fig-2-10": {
+      "aspectRatio": 0.694,
+      "caption": "Fig 2.10 Arterial pulse waveforms.",
+      "checksum": "482ed6e056b6b8901ab0454dfff2122415e402b2f99b90a4c7c0f4f1b361e61d",
+      "classification": "radiology",
+      "classificationReason": "grayscale-raster",
+      "displayHeightPx": 267,
+      "displayWidthPx": 185,
+      "dpi": 200,
+      "fallback": false,
+      "figureId": "fig-2-10",
+      "figureLabel": "Fig 2.10",
+      "filePath": "assets/processed/fig-2-10.png",
+      "hasRaster": true,
+      "hasVector": false,
+      "height": 199.99,
+      "heightFraction": 0.392,
+      "heightPx": 557,
+      "labelCount": 0,
+      "pageHeight": 510.22,
+      "pageWidth": 283.48,
+      "rasterXrefs": [
+        1315
+      ],
+      "sourceChecksum": "cd6db848ecabf8c3ace85fb827c65ce8b11a9778ecdac303e3a4ee01e06593c0",
+      "sourceDpi": 150,
+      "sourceFilePath": "assets/source/fig-2-10.png",
+      "sourceHeightPx": 417,
+      "sourcePage": 56,
+      "sourceWidthPx": 289,
+      "status": "extracted",
+      "textContentItems": [],
+      "textLayerPath": null,
+      "upscaled": true,
+      "width": 138.79,
+      "widthFraction": 0.4896,
+      "widthPx": 386,
+      "x": 78.32,
+      "y": 259.86
+    },
+    "fig-2-11": {
+      "aspectRatio": 0.9356,
+      "caption": "Fig 2.11 The jugular venous system.",
+      "checksum": "625318bddc073fa902d961edc61291a6081063efa25593a4a06e151f37cb27fa",
+      "classification": "ambiguous",
+      "classificationReason": "wf=0.30;ar=0.94;labels=0",
+      "displayHeightPx": 123,
+      "displayWidthPx": 115,
+      "dpi": 322,
+      "fallback": false,
+      "figureId": "fig-2-11",
+      "figureLabel": "Fig 2.11",
+      "filePath": "assets/processed/fig-2-11.png",
+      "hasRaster": true,
+      "hasVector": true,
+      "height": 92.2,
+      "heightFraction": 0.1807,
+      "heightPx": 410,
+      "labelCount": 0,
+      "pageHeight": 510.22,
+      "pageWidth": 283.48,
+      "rasterXrefs": [
+        0
+      ],
+      "sourceChecksum": "48172b551fa6b6e4e4af2503e72457d9c81da40b6557a730bce34676e77acd91",
+      "sourceDpi": 300,
+      "sourceFilePath": "assets/source/fig-2-11.png",
+      "sourceHeightPx": 0,
+      "sourcePage": 57,
+      "sourceWidthPx": 0,
+      "status": "extracted",
+      "textContentItems": [],
+      "textLayerPath": null,
+      "upscaled": false,
+      "width": 86.27,
+      "widthFraction": 0.3043,
+      "widthPx": 386,
+      "x": 138.51,
+      "y": 57.76
+    },
+    "fig-2-11-2": {
+      "aspectRatio": 2.9153,
+      "caption": "Fig 2.11 The jugular venous system.",
+      "checksum": "db8144844f8573de602f9c8daeeab6d03ee6db9007b75899194ef604afe9a489",
+      "classification": "ecg_waveform",
+      "classificationReason": "wide-strip-geometry",
+      "displayHeightPx": 98,
+      "displayWidthPx": 287,
+      "dpi": 200,
+      "fallback": false,
+      "figureId": "fig-2-11-2",
+      "figureLabel": "Fig 2.11",
+      "filePath": "assets/processed/fig-2-11-2.png",
+      "hasRaster": true,
+      "hasVector": false,
+      "height": 73.78,
+      "heightFraction": 0.1446,
+      "heightPx": 206,
+      "labelCount": 0,
+      "pageHeight": 510.22,
+      "pageWidth": 283.48,
+      "rasterXrefs": [
+        1328
+      ],
+      "sourceChecksum": "1dc0c04c4fd58830c58e649b33f9d396bcc8794f18e956a670d5b55d8b22764c",
+      "sourceDpi": 150,
+      "sourceFilePath": "assets/source/fig-2-11-2.png",
+      "sourceHeightPx": 154,
+      "sourcePage": 57,
+      "sourceWidthPx": 448,
+      "status": "extracted",
+      "textContentItems": [],
+      "textLayerPath": null,
+      "upscaled": true,
+      "width": 215.08,
+      "widthFraction": 0.7587,
+      "widthPx": 598,
+      "x": 28.73,
+      "y": 369.48
+    },
+    "fig-2-13": {
+      "aspectRatio": 0.8032,
+      "caption": "Fig 2.13 The cardiac cycle.",
+      "checksum": "07a7697dbe1cf5ff250f9456d627bad1dcdb25f83c88ab8ebcd5abb9bf39fed6",
+      "classification": "clinical_photo",
+      "classificationReason": "colour-raster",
+      "displayHeightPx": 381,
+      "displayWidthPx": 306,
+      "dpi": 200,
+      "fallback": false,
+      "figureId": "fig-2-13",
+      "figureLabel": "Fig 2.13",
+      "filePath": "assets/processed/fig-2-13.png",
+      "hasRaster": true,
+      "hasVector": false,
+      "height": 285.73,
+      "heightFraction": 0.56,
+      "heightPx": 794,
+      "labelCount": 0,
+      "pageHeight": 510.22,
+      "pageWidth": 283.48,
+      "rasterXrefs": [
+        1340
+      ],
+      "sourceChecksum": "f5847096fcad3364cc50dc04be9630e4f199fc4c0cbca3b58355b189d6a72cab",
+      "sourceDpi": 150,
+      "sourceFilePath": "assets/source/fig-2-13.png",
+      "sourceHeightPx": 595,
+      "sourcePage": 59,
+      "sourceWidthPx": 478,
+      "status": "extracted",
+      "textContentItems": [],
+      "textLayerPath": null,
+      "upscaled": true,
+      "width": 229.51,
+      "widthFraction": 0.8096,
+      "widthPx": 638,
+      "x": 22.46,
+      "y": 14.82
+    },
+    "fig-2-2": {
+      "aspectRatio": 1.2958,
+      "caption": "Fig 2.2 Genetic risk of colon cancer in a family tree.",
+      "checksum": "d2643f3f1b972c617ab70f4adca6a37cedd4b5e3851e70d98c0aa4c49805980e",
+      "classification": "clinical_photo",
+      "classificationReason": "colour-raster",
+      "displayHeightPx": 224,
+      "displayWidthPx": 290,
+      "dpi": 200,
+      "fallback": false,
+      "figureId": "fig-2-2",
+      "figureLabel": "Fig 2.2",
+      "filePath": "assets/processed/fig-2-2.png",
+      "hasRaster": true,
+      "hasVector": false,
+      "height": 167.77,
+      "heightFraction": 0.3288,
+      "heightPx": 467,
+      "labelCount": 0,
+      "pageHeight": 510.22,
+      "pageWidth": 283.48,
+      "rasterXrefs": [
+        1221
+      ],
+      "sourceChecksum": "69df4b63777a7a6df75f5fe7cbb499913d81a5d2a38c52dbd32201b6f8c087e0",
+      "sourceDpi": 150,
+      "sourceFilePath": "assets/source/fig-2-2.png",
+      "sourceHeightPx": 350,
+      "sourcePage": 41,
+      "sourceWidthPx": 453,
+      "status": "extracted",
+      "textContentItems": [],
+      "textLayerPath": null,
+      "upscaled": true,
+      "width": 217.39,
+      "widthFraction": 0.7669,
+      "widthPx": 604,
+      "x": 26.06,
+      "y": 283.86
+    },
+    "fig-2-4": {
+      "aspectRatio": 1.2389,
+      "caption": "Fig 2.4 Peripheral cyanosis.",
+      "checksum": "76a60e8f09b4127ce9f4f7ffa82ce5154799edf7fc410139ce0ea8e3b82fd701",
+      "classification": "clinical_photo",
+      "classificationReason": "colour-raster",
+      "displayHeightPx": 72,
+      "displayWidthPx": 90,
+      "dpi": 200,
+      "fallback": false,
+      "figureId": "fig-2-4",
+      "figureLabel": "Fig 2.4",
+      "filePath": "assets/processed/fig-2-4.png",
+      "hasRaster": true,
+      "hasVector": false,
+      "height": 54.22,
+      "heightFraction": 0.1063,
+      "heightPx": 151,
+      "labelCount": 0,
+      "pageHeight": 510.22,
+      "pageWidth": 283.48,
+      "rasterXrefs": [
+        1281
+      ],
+      "sourceChecksum": "bb6cbd0de2e027833c17adf280bc0dead7f40b7d0eff1f1ad4953ddfd57cd050",
+      "sourceDpi": 150,
+      "sourceFilePath": "assets/source/fig-2-4.png",
+      "sourceHeightPx": 113,
+      "sourcePage": 52,
+      "sourceWidthPx": 140,
+      "status": "extracted",
+      "textContentItems": [],
+      "textLayerPath": null,
+      "upscaled": true,
+      "width": 67.17,
+      "widthFraction": 0.237,
+      "widthPx": 187,
+      "x": 189.29,
+      "y": 66.42
+    },
+    "fig-2-4-2": {
+      "aspectRatio": 1.5329,
+      "caption": "Fig 2.4 Peripheral cyanosis.",
+      "checksum": "48fce90090cad71f640fe841cdd15cf188b9a7ca3d4f0d5bdb81ef3a8880c684",
+      "classification": "clinical_photo",
+      "classificationReason": "colour-raster",
+      "displayHeightPx": 68,
+      "displayWidthPx": 105,
+      "dpi": 200,
+      "fallback": false,
+      "figureId": "fig-2-4-2",
+      "figureLabel": "Fig 2.4",
+      "filePath": "assets/processed/fig-2-4-2.png",
+      "hasRaster": true,
+      "hasVector": false,
+      "height": 51.16,
+      "heightFraction": 0.1003,
+      "heightPx": 143,
+      "labelCount": 0,
+      "pageHeight": 510.22,
+      "pageWidth": 283.48,
+      "rasterXrefs": [
+        1283
+      ],
+      "sourceChecksum": "858594239a11c73569c305bf7fa0879e637b7ecf0c949cd4a0cc2adf9bfa4d38",
+      "sourceDpi": 150,
+      "sourceFilePath": "assets/source/fig-2-4-2.png",
+      "sourceHeightPx": 107,
+      "sourcePage": 52,
+      "sourceWidthPx": 163,
+      "status": "extracted",
+      "textContentItems": [],
+      "textLayerPath": null,
+      "upscaled": true,
+      "width": 78.42,
+      "widthFraction": 0.2766,
+      "widthPx": 218,
+      "x": 185.03,
+      "y": 141.99
+    },
+    "fig-2-5": {
+      "aspectRatio": 1.3249,
+      "caption": "Fig 2.5 Radial pulse.",
+      "checksum": "917eb02f310fde5c3eb781c2276bf45053a0eb75372710b5a27dee3abfb8b9e0",
+      "classification": "clinical_photo",
+      "classificationReason": "colour-raster",
+      "displayHeightPx": 78,
+      "displayWidthPx": 103,
+      "dpi": 200,
+      "fallback": false,
+      "figureId": "fig-2-5",
+      "figureLabel": "Fig 2.5",
+      "filePath": "assets/processed/fig-2-5.png",
+      "hasRaster": true,
+      "hasVector": false,
+      "height": 58.36,
+      "heightFraction": 0.1144,
+      "heightPx": 163,
+      "labelCount": 0,
+      "pageHeight": 510.22,
+      "pageWidth": 283.48,
+      "rasterXrefs": [
+        1285
+      ],
+      "sourceChecksum": "8c7853cdccba456f7ae42d29662b01250e8efc1e658f29964a88aae72e326cce",
+      "sourceDpi": 150,
+      "sourceFilePath": "assets/source/fig-2-5.png",
+      "sourceHeightPx": 122,
+      "sourcePage": 52,
+      "sourceWidthPx": 161,
+      "status": "extracted",
+      "textContentItems": [],
+      "textLayerPath": null,
+      "upscaled": true,
+      "width": 77.32,
+      "widthFraction": 0.2727,
+      "widthPx": 215,
+      "x": 185.87,
+      "y": 237.66
+    },
+    "fig-2-6": {
+      "aspectRatio": 1.4316,
+      "caption": "Fig 2.6 The JVP.",
+      "checksum": "65a1cfaf1bac958f0e23f3835abe7f0d76fc948cec0e6093db6cf1bb2505e9ac",
+      "classification": "clinical_photo",
+      "classificationReason": "colour-raster",
+      "displayHeightPx": 73,
+      "displayWidthPx": 105,
+      "dpi": 201,
+      "fallback": false,
+      "figureId": "fig-2-6",
+      "figureLabel": "Fig 2.6",
+      "filePath": "assets/processed/fig-2-6.png",
+      "hasRaster": true,
+      "hasVector": false,
+      "height": 54.91,
+      "heightFraction": 0.1076,
+      "heightPx": 152,
+      "labelCount": 0,
+      "pageHeight": 510.22,
+      "pageWidth": 283.48,
+      "rasterXrefs": [
+        1279
+      ],
+      "sourceChecksum": "1bbac208793a46f79543868e4a374a24dfa579823deec90ca6a63e67fedf7d88",
+      "sourceDpi": 150,
+      "sourceFilePath": "assets/source/fig-2-6.png",
+      "sourceHeightPx": 114,
+      "sourcePage": 52,
+      "sourceWidthPx": 164,
+      "status": "extracted",
+      "textContentItems": [],
+      "textLayerPath": null,
+      "upscaled": true,
+      "width": 78.6,
+      "widthFraction": 0.2773,
+      "widthPx": 219,
+      "x": 185.18,
+      "y": 386.79
+    },
+    "fig-2-7": {
+      "aspectRatio": 1.5433,
+      "caption": "Fig 2.7 Corneal arcus.",
+      "checksum": "c42f35cd95373d4769a0c95a41a32d0aba6d7a41c14f4d1b7790056115360ef3",
+      "classification": "clinical_photo",
+      "classificationReason": "colour-raster",
+      "displayHeightPx": 64,
+      "displayWidthPx": 99,
+      "dpi": 201,
+      "fallback": false,
+      "figureId": "fig-2-7",
+      "figureLabel": "Fig 2.7",
+      "filePath": "assets/processed/fig-2-7.png",
+      "hasRaster": true,
+      "hasVector": false,
+      "height": 47.92,
+      "heightFraction": 0.0939,
+      "heightPx": 134,
+      "labelCount": 0,
+      "pageHeight": 510.22,
+      "pageWidth": 283.48,
+      "rasterXrefs": [
+        1292
+      ],
+      "sourceChecksum": "40f88f38ccf8c48ad436e36d40de080c4501b7f3c1e247a7edbf2c02357b42c4",
+      "sourceDpi": 150,
+      "sourceFilePath": "assets/source/fig-2-7.png",
+      "sourceHeightPx": 100,
+      "sourcePage": 53,
+      "sourceWidthPx": 154,
+      "status": "extracted",
+      "textContentItems": [],
+      "textLayerPath": null,
+      "upscaled": true,
+      "width": 73.96,
+      "widthFraction": 0.2609,
+      "widthPx": 206,
+      "x": 178.46,
+      "y": 14.91
+    },
+    "fig-2-8": {
+      "aspectRatio": 1.2401,
+      "caption": "Fig 2.8 Praecordium/heart",
+      "checksum": "de3dbe6484fe7ecc43f61340176aa8a3e42ae0b9c98432a34e03cad6b49a0068",
+      "classification": "clinical_photo",
+      "classificationReason": "colour-raster",
+      "displayHeightPx": 84,
+      "displayWidthPx": 104,
+      "dpi": 201,
+      "fallback": false,
+      "figureId": "fig-2-8",
+      "figureLabel": "Fig 2.8",
+      "filePath": "assets/processed/fig-2-8.png",
+      "hasRaster": true,
+      "hasVector": false,
+      "height": 63.1,
+      "heightFraction": 0.1237,
+      "heightPx": 175,
+      "labelCount": 0,
+      "pageHeight": 510.22,
+      "pageWidth": 283.48,
+      "rasterXrefs": [
+        1298
+      ],
+      "sourceChecksum": "23a2432fbb1c749fab55513f0d69742442fcbda9d11e0b91556775d0659f7fe9",
+      "sourceDpi": 150,
+      "sourceFilePath": "assets/source/fig-2-8.png",
+      "sourceHeightPx": 131,
+      "sourcePage": 53,
+      "sourceWidthPx": 163,
+      "status": "extracted",
+      "textContentItems": [],
+      "textLayerPath": null,
+      "upscaled": true,
+      "width": 78.25,
+      "widthFraction": 0.276,
+      "widthPx": 218,
+      "x": 174.23,
+      "y": 142.83
+    },
+    "fig-2-9": {
+      "aspectRatio": 0.7671,
+      "caption": "Fig 2.9 Pitting oedema, apply",
+      "checksum": "b1dfc340c4064a8264d35fc15eaa81111d74849d5d1396156a71f7186c43dfe8",
+      "classification": "ambiguous",
+      "classificationReason": "chroma=0.869;grayvar=1143;wf=0.13;ar=0.77;labels=0",
+      "displayHeightPx": 63,
+      "displayWidthPx": 48,
+      "dpi": 201,
+      "fallback": false,
+      "figureId": "fig-2-9",
+      "figureLabel": "Fig 2.9",
+      "filePath": "assets/processed/fig-2-9.png",
+      "hasRaster": true,
+      "hasVector": false,
+      "height": 47.23,
+      "heightFraction": 0.0926,
+      "heightPx": 132,
+      "labelCount": 0,
+      "pageHeight": 510.22,
+      "pageWidth": 283.48,
+      "rasterXrefs": [
+        1294
+      ],
+      "sourceChecksum": "9ec7773ebb69eeda28e3d770ba3a3e7d4db671b872934765e75fbcee40bd2e26",
+      "sourceDpi": 149,
+      "sourceFilePath": "assets/source/fig-2-9.png",
+      "sourceHeightPx": 98,
+      "sourcePage": 53,
+      "sourceWidthPx": 75,
+      "status": "extracted",
+      "textContentItems": [],
+      "textLayerPath": null,
+      "upscaled": true,
+      "width": 36.23,
+      "widthFraction": 0.1278,
+      "widthPx": 101,
+      "x": 177.92,
+      "y": 422.79
+    },
+    "fig-2-9-2": {
+      "aspectRatio": 0.7673,
+      "caption": "Fig 2.9 Pitting oedema, apply",
+      "checksum": "4d361c4b4208a2e88d90c503bf11dac91e567ba61f6572723c01281d8fdefc05",
+      "classification": "ambiguous",
+      "classificationReason": "chroma=0.844;grayvar=864;wf=0.13;ar=0.77;labels=0",
+      "displayHeightPx": 63,
+      "displayWidthPx": 48,
+      "dpi": 201,
+      "fallback": false,
+      "figureId": "fig-2-9-2",
+      "figureLabel": "Fig 2.9",
+      "filePath": "assets/processed/fig-2-9-2.png",
+      "hasRaster": true,
+      "hasVector": false,
+      "height": 47.23,
+      "heightFraction": 0.0926,
+      "heightPx": 132,
+      "labelCount": 0,
+      "pageHeight": 510.22,
+      "pageWidth": 283.48,
+      "rasterXrefs": [
+        1296
+      ],
+      "sourceChecksum": "2906ed3b2717b4be3434e64663d294119d99f8a3aed453cb9ebb941087ef0d66",
+      "sourceDpi": 149,
+      "sourceFilePath": "assets/source/fig-2-9-2.png",
+      "sourceHeightPx": 98,
+      "sourcePage": 53,
+      "sourceWidthPx": 75,
+      "status": "extracted",
+      "textContentItems": [],
+      "textLayerPath": null,
+      "upscaled": true,
+      "width": 36.24,
+      "widthFraction": 0.1278,
+      "widthPx": 101,
+      "x": 215.42,
+      "y": 422.82
+    },
+    "p003-fig-01": {
+      "aspectRatio": 1.7409,
+      "caption": "",
+      "checksum": "a781c8dbba34cc2df007b968a33436abbefaa300731391a4ce439e683a79022e",
+      "classification": "radiology",
+      "classificationReason": "grayscale-raster",
+      "displayHeightPx": 188,
+      "displayWidthPx": 327,
+      "dpi": 200,
+      "fallback": false,
+      "figureId": "p003-fig-01",
+      "figureLabel": null,
+      "filePath": "assets/processed/p003-fig-01.png",
+      "hasRaster": true,
+      "hasVector": false,
+      "height": 140.92,
+      "heightFraction": 0.2762,
+      "heightPx": 401,
+      "labelCount": 0,
+      "pageHeight": 510.22,
+      "pageWidth": 283.48,
+      "rasterXrefs": [
+        969
+      ],
+      "sourceChecksum": "e6e5e008f558e8e9b48a379acc5dc2bab37719dffeecc09630de04cdcc5e26f0",
+      "sourceDpi": 150,
+      "sourceFilePath": "assets/source/p003-fig-01.png",
+      "sourceHeightPx": 294,
+      "sourcePage": 3,
+      "sourceWidthPx": 511,
+      "status": "extracted",
+      "textContentItems": [],
+      "textLayerPath": null,
+      "upscaled": true,
+      "width": 245.32,
+      "widthFraction": 0.8654,
+      "widthPx": 682,
+      "x": 19.88,
+      "y": 311.97
+    },
+    "p007-fig-01": {
+      "aspectRatio": 0.1588,
+      "caption": "0 24 92 160 202 242 292 322 378 444 518 538 564 662 694 718 750",
+      "checksum": "ffc5da562d31172fe006fcb54cfc34a64794ae98bb078ae84c962c7a3e484cc1",
+      "classification": "ambiguous",
+      "classificationReason": "no-raster;wf=0.13;ar=0.16;labels=17",
+      "displayHeightPx": 321,
+      "displayWidthPx": 51,
+      "dpi": 203,
+      "fallback": false,
+      "figureId": "p007-fig-01",
+      "figureLabel": null,
+      "filePath": "assets/processed/p007-fig-01.png",
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 240.94,
+      "heightFraction": 0.4722,
+      "heightPx": 1023,
+      "labelCount": 17,
+      "pageHeight": 510.22,
+      "pageWidth": 283.48,
+      "rasterXrefs": [],
+      "sourceChecksum": "70edaad52aca71a2afeb2b84bc30bddf5ff744c16f0b6ae2db2a2eba5f45b79e",
+      "sourceDpi": 300,
+      "sourceFilePath": "assets/source/p007-fig-01.png",
+      "sourceHeightPx": 0,
+      "sourcePage": 7,
+      "sourceWidthPx": 0,
+      "status": "extracted",
+      "textContentItems": [
+        {
+          "bbox": [
+            268.73,
+            174.29,
+            272.13,
+            180.55
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            268.73,
+            179.35
+          ],
+          "size": 6.26,
+          "text": "0"
+        },
+        {
+          "bbox": [
+            265.94,
+            188.46,
+            272.13,
+            194.72
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            265.94,
+            193.52
+          ],
+          "size": 6.26,
+          "text": "24"
+        },
+        {
+          "bbox": [
+            265.81,
+            202.64,
+            272.13,
+            208.9
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            265.81,
+            207.7
+          ],
+          "size": 6.26,
+          "text": "92"
+        },
+        {
+          "bbox": [
+            262.98,
+            216.81,
+            272.13,
+            223.07
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            262.98,
+            221.87
+          ],
+          "size": 6.26,
+          "text": "160"
+        },
+        {
+          "bbox": [
+            262.63,
+            230.98,
+            272.13,
+            237.24
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            262.63,
+            236.04
+          ],
+          "size": 6.26,
+          "text": "202"
+        },
+        {
+          "bbox": [
+            262.81,
+            245.16,
+            272.13,
+            251.42
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            262.81,
+            250.22
+          ],
+          "size": 6.26,
+          "text": "242"
+        },
+        {
+          "bbox": [
+            262.68,
+            259.33,
+            272.13,
+            265.59
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            262.68,
+            264.39
+          ],
+          "size": 6.26,
+          "text": "292"
+        },
+        {
+          "bbox": [
+            262.93,
+            273.5,
+            272.13,
+            279.76
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            262.93,
+            278.56
+          ],
+          "size": 6.26,
+          "text": "322"
+        },
+        {
+          "bbox": [
+            262.97,
+            287.68,
+            272.13,
+            293.94
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            262.97,
+            292.74
+          ],
+          "size": 6.26,
+          "text": "378"
+        },
+        {
+          "bbox": [
+            262.14,
+            301.85,
+            272.13,
+            308.11
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            262.14,
+            306.91
+          ],
+          "size": 6.26,
+          "text": "444"
+        },
+        {
+          "bbox": [
+            263.19,
+            316.02,
+            272.13,
+            322.28
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            263.19,
+            321.08
+          ],
+          "size": 6.26,
+          "text": "518"
+        },
+        {
+          "bbox": [
+            262.71,
+            330.2,
+            272.13,
+            336.46
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            262.71,
+            335.26
+          ],
+          "size": 6.26,
+          "text": "538"
+        },
+        {
+          "bbox": [
+            262.46,
+            344.37,
+            272.13,
+            350.63
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            262.46,
+            349.43
+          ],
+          "size": 6.26,
+          "text": "564"
+        },
+        {
+          "bbox": [
+            262.52,
+            358.54,
+            272.13,
+            364.8
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            262.52,
+            363.6
+          ],
+          "size": 6.26,
+          "text": "662"
+        },
+        {
+          "bbox": [
+            262.48,
+            372.71,
+            272.13,
+            378.98
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            262.48,
+            377.78
+          ],
+          "size": 6.26,
+          "text": "694"
+        },
+        {
+          "bbox": [
+            263.39,
+            386.89,
+            272.13,
+            393.15
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            263.39,
+            391.95
+          ],
+          "size": 6.26,
+          "text": "718"
+        },
+        {
+          "bbox": [
+            262.71,
+            401.06,
+            272.13,
+            407.32
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            262.71,
+            406.12
+          ],
+          "size": 6.26,
+          "text": "750"
+        }
+      ],
+      "textLayerPath": "assets/text/p007-fig-01.json",
+      "upscaled": false,
+      "width": 38.27,
+      "widthFraction": 0.135,
+      "widthPx": 108,
+      "x": 259.38,
+      "y": 169.49
+    },
+    "p007-fig-02": {
+      "aspectRatio": 0.9,
+      "caption": "758 778 852",
+      "checksum": "9ede3b397aa1d86df8d189e0b745ad41d6e21188545277057b5d3f4eb78197b4",
+      "classification": "ambiguous",
+      "classificationReason": "no-raster;wf=0.13;ar=0.90;labels=3",
+      "displayHeightPx": 57,
+      "displayWidthPx": 51,
+      "dpi": 203,
+      "fallback": false,
+      "figureId": "p007-fig-02",
+      "figureLabel": null,
+      "filePath": "assets/processed/p007-fig-02.png",
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 42.52,
+      "heightFraction": 0.0833,
+      "heightPx": 197,
+      "labelCount": 3,
+      "pageHeight": 510.22,
+      "pageWidth": 283.48,
+      "rasterXrefs": [],
+      "sourceChecksum": "acde022e4284ca703158a619723283e006c279190c5023fa88b97c539cccadf9",
+      "sourceDpi": 300,
+      "sourceFilePath": "assets/source/p007-fig-02.png",
+      "sourceHeightPx": 0,
+      "sourcePage": 7,
+      "sourceWidthPx": 0,
+      "status": "extracted",
+      "textContentItems": [
+        {
+          "bbox": [
+            262.79,
+            415.23,
+            272.13,
+            421.5
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            262.79,
+            420.3
+          ],
+          "size": 6.26,
+          "text": "758"
+        },
+        {
+          "bbox": [
+            262.94,
+            429.41,
+            272.13,
+            435.67
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            262.94,
+            434.47
+          ],
+          "size": 6.26,
+          "text": "778"
+        },
+        {
+          "bbox": [
+            262.56,
+            443.58,
+            272.13,
+            449.84
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            262.56,
+            448.64
+          ],
+          "size": 6.26,
+          "text": "852"
+        }
+      ],
+      "textLayerPath": "assets/text/p007-fig-02.json",
+      "upscaled": false,
+      "width": 38.27,
+      "widthFraction": 0.135,
+      "widthPx": 108,
+      "x": 259.38,
+      "y": 410.43
+    },
+    "p012-fig-01": {
+      "aspectRatio": 0.7075,
+      "caption": "",
+      "checksum": "9379d349802604f3a17694575eb61f7590951c9d1ae120660652f4423ec8c27e",
+      "classification": "clinical_photo",
+      "classificationReason": "colour-raster",
+      "displayHeightPx": 438,
+      "displayWidthPx": 310,
+      "dpi": 300,
+      "fallback": false,
+      "figureId": "p012-fig-01",
+      "figureLabel": null,
+      "filePath": "assets/processed/p012-fig-01.png",
+      "hasRaster": true,
+      "hasVector": false,
+      "height": 328.84,
+      "heightFraction": 0.6445,
+      "heightPx": 1370,
+      "labelCount": 0,
+      "pageHeight": 510.22,
+      "pageWidth": 283.48,
+      "rasterXrefs": [
+        1057
+      ],
+      "sourceChecksum": "d6b28e63663192a0eb56fcdbcea2701e4414655d2d766e48ba3be1ace00caca4",
+      "sourceDpi": 150,
+      "sourceFilePath": "assets/source/p012-fig-01.png",
+      "sourceHeightPx": 685,
+      "sourcePage": 12,
+      "sourceWidthPx": 485,
+      "status": "extracted",
+      "textContentItems": [],
+      "textLayerPath": null,
+      "upscaled": true,
+      "width": 232.65,
+      "widthFraction": 0.8207,
+      "widthPx": 970,
+      "x": 25.49,
+      "y": 14.97,
+      "native_effective_dpi": 150,
+      "effective_dpi": 300
+    },
+    "p014-fig-02": {
+      "aspectRatio": 0.8882,
+      "caption": "Contents The Hippocratic oath  1 Medical care  2 Compassion  3 The diagnostic puzzle  4 Being wrong  5 Duty of candour  5 Bedside manner and communication  skills  6 Prescribing dr",
+      "checksum": "188a1227bbaa64f26b68747a2c1dbb8a15bc78cad4d86c3a754f36b9b3824510",
+      "classification": "diagram_algo",
+      "classificationReason": "vector-labels",
+      "displayHeightPx": 230,
+      "displayWidthPx": 204,
+      "dpi": 275,
+      "fallback": false,
+      "figureId": "p014-fig-02",
+      "figureLabel": null,
+      "filePath": "assets/processed/p014-fig-02.png",
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 172.35,
+      "heightFraction": 0.3378,
+      "heightPx": 731,
+      "labelCount": 43,
+      "pageHeight": 510.22,
+      "pageWidth": 283.48,
+      "rasterXrefs": [],
+      "sourceChecksum": "46a4e8af32856122836479d08671ddadf447be55f54efdd6b5e11007e428a934",
+      "sourceDpi": 300,
+      "sourceFilePath": "assets/source/p014-fig-02.png",
+      "sourceHeightPx": 0,
+      "sourcePage": 14,
+      "sourceWidthPx": 0,
+      "status": "extracted",
+      "textContentItems": [
+        {
+          "bbox": [
+            34.02,
+            48.55,
+            60.11,
+            55.05
+          ],
+          "font": "GriffithGothic-Black",
+          "origin": [
+            34.02,
+            53.8
+          ],
+          "size": 6.5,
+          "text": "Contents"
+        },
+        {
+          "bbox": [
+            34.02,
+            56.1,
+            91.36,
+            62.6
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            61.3
+          ],
+          "size": 6.5,
+          "text": "The Hippocratic oath "
+        },
+        {
+          "bbox": [
+            92.97,
+            56.6,
+            95.3,
+            62.41
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            92.97,
+            61.3
+          ],
+          "size": 5.81,
+          "text": "1"
+        },
+        {
+          "bbox": [
+            34.02,
+            63.6,
+            69.83,
+            70.1
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            68.8
+          ],
+          "size": 6.5,
+          "text": "Medical care "
+        },
+        {
+          "bbox": [
+            71.43,
+            64.1,
+            74.35,
+            69.91
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            71.43,
+            68.8
+          ],
+          "size": 5.81,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            34.02,
+            71.1,
+            67.98,
+            77.6
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            76.3
+          ],
+          "size": 6.5,
+          "text": "Compassion "
+        },
+        {
+          "bbox": [
+            69.58,
+            71.6,
+            72.35,
+            77.41
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            69.58,
+            76.3
+          ],
+          "size": 5.81,
+          "text": "3"
+        },
+        {
+          "bbox": [
+            34.02,
+            78.6,
+            92.73,
+            85.1
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            83.8
+          ],
+          "size": 6.5,
+          "text": "The diagnostic puzzle "
+        },
+        {
+          "bbox": [
+            94.33,
+            79.1,
+            97.42,
+            84.91
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            94.33,
+            83.8
+          ],
+          "size": 5.81,
+          "text": "4"
+        },
+        {
+          "bbox": [
+            34.02,
+            86.1,
+            69.63,
+            92.6
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            91.3
+          ],
+          "size": 6.5,
+          "text": "Being wrong "
+        },
+        {
+          "bbox": [
+            71.23,
+            86.6,
+            74.12,
+            92.41
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            71.23,
+            91.3
+          ],
+          "size": 5.81,
+          "text": "5"
+        },
+        {
+          "bbox": [
+            34.02,
+            93.6,
+            78.52,
+            100.1
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            98.8
+          ],
+          "size": 6.5,
+          "text": "Duty of candour "
+        },
+        {
+          "bbox": [
+            80.12,
+            94.1,
+            83.01,
+            99.91
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            80.12,
+            98.8
+          ],
+          "size": 5.81,
+          "text": "5"
+        },
+        {
+          "bbox": [
+            34.02,
+            101.1,
+            132.52,
+            107.6
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            106.3
+          ],
+          "size": 6.5,
+          "text": "Bedside manner and communication "
+        },
+        {
+          "bbox": [
+            39.69,
+            108.6,
+            54.43,
+            115.1
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            39.69,
+            113.8
+          ],
+          "size": 6.5,
+          "text": "skills "
+        },
+        {
+          "bbox": [
+            56.04,
+            109.1,
+            59.04,
+            114.91
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            56.04,
+            113.8
+          ],
+          "size": 5.81,
+          "text": "6"
+        },
+        {
+          "bbox": [
+            34.02,
+            116.1,
+            82.67,
+            122.6
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            121.3
+          ],
+          "size": 6.5,
+          "text": "Prescribing drugs "
+        },
+        {
+          "bbox": [
+            84.27,
+            116.6,
+            87.36,
+            122.41
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            84.27,
+            121.3
+          ],
+          "size": 5.81,
+          "text": "8"
+        },
+        {
+          "bbox": [
+            34.02,
+            123.6,
+            106.74,
+            130.1
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            128.8
+          ],
+          "size": 6.5,
+          "text": "Surviving life on the wards "
+        },
+        {
+          "bbox": [
+            108.34,
+            124.1,
+            113.83,
+            129.91
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            108.34,
+            128.8
+          ],
+          "size": 5.81,
+          "text": "10"
+        },
+        {
+          "bbox": [
+            34.02,
+            131.1,
+            51.66,
+            137.6
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            136.3
+          ],
+          "size": 6.5,
+          "text": "Death "
+        },
+        {
+          "bbox": [
+            53.26,
+            131.6,
+            58.5,
+            137.41
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            53.26,
+            136.3
+          ],
+          "size": 5.81,
+          "text": "12"
+        },
+        {
+          "bbox": [
+            34.02,
+            138.6,
+            74.12,
+            145.1
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            143.8
+          ],
+          "size": 6.5,
+          "text": "Medical ethics "
+        },
+        {
+          "bbox": [
+            75.72,
+            139.1,
+            80.99,
+            144.91
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            75.72,
+            143.8
+          ],
+          "size": 5.81,
+          "text": "14"
+        },
+        {
+          "bbox": [
+            34.02,
+            146.1,
+            127.63,
+            152.6
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            151.3
+          ],
+          "size": 6.5,
+          "text": "Psychiatry on medical and surgical "
+        },
+        {
+          "bbox": [
+            39.69,
+            153.6,
+            57.88,
+            160.1
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            39.69,
+            158.8
+          ],
+          "size": 6.5,
+          "text": "wards "
+        },
+        {
+          "bbox": [
+            59.49,
+            154.1,
+            64.7,
+            159.91
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            59.49,
+            158.8
+          ],
+          "size": 5.81,
+          "text": "15"
+        },
+        {
+          "bbox": [
+            34.02,
+            161.1,
+            80.16,
+            167.6
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            166.3
+          ],
+          "size": 6.5,
+          "text": "The older person "
+        },
+        {
+          "bbox": [
+            81.76,
+            161.6,
+            87.1,
+            167.41
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            81.76,
+            166.3
+          ],
+          "size": 5.81,
+          "text": "16"
+        },
+        {
+          "bbox": [
+            34.02,
+            168.6,
+            92.51,
+            175.1
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            173.8
+          ],
+          "size": 6.5,
+          "text": "The pregnant woman "
+        },
+        {
+          "bbox": [
+            94.11,
+            169.1,
+            99.09,
+            174.91
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            94.11,
+            173.8
+          ],
+          "size": 5.81,
+          "text": "17"
+        },
+        {
+          "bbox": [
+            34.02,
+            176.1,
+            71.83,
+            182.6
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            181.3
+          ],
+          "size": 6.5,
+          "text": "Epidemiology "
+        },
+        {
+          "bbox": [
+            73.44,
+            176.6,
+            78.85,
+            182.41
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            73.44,
+            181.3
+          ],
+          "size": 5.81,
+          "text": "18"
+        },
+        {
+          "bbox": [
+            34.02,
+            183.6,
+            112.16,
+            190.1
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            188.8
+          ],
+          "size": 6.5,
+          "text": "Randomized controlled trials "
+        },
+        {
+          "bbox": [
+            113.76,
+            184.1,
+            118.99,
+            189.91
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            113.76,
+            188.8
+          ],
+          "size": 5.81,
+          "text": "19"
+        },
+        {
+          "bbox": [
+            34.02,
+            191.1,
+            93.17,
+            197.6
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            196.3
+          ],
+          "size": 6.5,
+          "text": "Medical mathematics "
+        },
+        {
+          "bbox": [
+            94.78,
+            191.6,
+            100.77,
+            197.41
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            94.78,
+            196.3
+          ],
+          "size": 5.81,
+          "text": "20"
+        },
+        {
+          "bbox": [
+            34.02,
+            198.6,
+            104.48,
+            205.1
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            203.8
+          ],
+          "size": 6.5,
+          "text": "Evidence-based medicine ("
+        },
+        {
+          "bbox": [
+            114.31,
+            198.6,
+            118.09,
+            205.1
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            114.31,
+            203.8
+          ],
+          "size": 6.5,
+          "text": ") "
+        },
+        {
+          "bbox": [
+            119.7,
+            199.1,
+            125.47,
+            204.91
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            119.7,
+            203.8
+          ],
+          "size": 5.81,
+          "text": "22"
+        },
+        {
+          "bbox": [
+            104.48,
+            199.77,
+            114.31,
+            204.81
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            104.48,
+            203.8
+          ],
+          "size": 5.03,
+          "text": "EBM"
+        },
+        {
+          "bbox": [
+            34.02,
+            206.1,
+            74.76,
+            212.6
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            211.3
+          ],
+          "size": 6.5,
+          "text": "Medicalization "
+        },
+        {
+          "bbox": [
+            76.36,
+            206.6,
+            81.99,
+            212.41
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            76.36,
+            211.3
+          ],
+          "size": 5.81,
+          "text": "23"
+        }
+      ],
+      "textLayerPath": "assets/text/p014-fig-02.json",
+      "upscaled": false,
+      "width": 153.07,
+      "widthFraction": 0.54,
+      "widthPx": 585,
+      "x": -14.17,
+      "y": 44.76
+    },
+    "p016-fig-01": {
+      "aspectRatio": 1.7099,
+      "caption": "Decision  and  intervention  are the essence of action,  reﬂ ection  and  conjecture  are the essence of thought;  the essence of medicine is combining these in the ser- vice of ot",
+      "checksum": "db8fab71a1e5f0309a2ad3a90ab36ed94e1e5d296a0864b1010be7464797ec88",
+      "classification": "diagram_algo",
+      "classificationReason": "mixed-vector-raster-labels",
+      "displayHeightPx": 181,
+      "displayWidthPx": 310,
+      "dpi": 304,
+      "fallback": false,
+      "figureId": "p016-fig-01",
+      "figureLabel": null,
+      "filePath": "assets/processed/p016-fig-01.png",
+      "hasRaster": true,
+      "hasVector": true,
+      "height": 135.94,
+      "heightFraction": 0.2664,
+      "heightPx": 580,
+      "labelCount": 36,
+      "pageHeight": 510.22,
+      "pageWidth": 283.48,
+      "rasterXrefs": [
+        1086
+      ],
+      "sourceChecksum": "daf94ffd4c1e0e9e2099022bf1d14ec96a5e9b4f2de934c5ce18e3e5eb201107",
+      "sourceDpi": 45,
+      "sourceFilePath": "assets/source/p016-fig-01.png",
+      "sourceHeightPx": 247,
+      "sourcePage": 16,
+      "sourceWidthPx": 145,
+      "status": "extracted",
+      "textContentItems": [
+        {
+          "bbox": [
+            34.02,
+            176.07,
+            108.63,
+            183.57
+          ],
+          "font": "GriffithGothic-Black",
+          "origin": [
+            34.02,
+            182.12
+          ],
+          "size": 7.5,
+          "text": "Medicine and the stars"
+        },
+        {
+          "bbox": [
+            34.27,
+            186.71,
+            58.31,
+            193.71
+          ],
+          "font": "GriffithGothic-LightItal",
+          "origin": [
+            34.27,
+            192.31
+          ],
+          "size": 7.0,
+          "text": "Decision"
+        },
+        {
+          "bbox": [
+            74.53,
+            186.71,
+            109.33,
+            193.71
+          ],
+          "font": "GriffithGothic-LightItal",
+          "origin": [
+            74.53,
+            192.31
+          ],
+          "size": 7.0,
+          "text": "intervention"
+        },
+        {
+          "bbox": [
+            58.41,
+            186.81,
+            73.46,
+            193.81
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            58.41,
+            192.31
+          ],
+          "size": 7.0,
+          "text": " and "
+        },
+        {
+          "bbox": [
+            109.44,
+            186.81,
+            189.91,
+            193.81
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            109.44,
+            192.31
+          ],
+          "size": 7.0,
+          "text": " are the essence of action, "
+        },
+        {
+          "bbox": [
+            34.27,
+            194.71,
+            61.62,
+            201.71
+          ],
+          "font": "GriffithGothic-LightItal",
+          "origin": [
+            34.27,
+            200.31
+          ],
+          "size": 7.0,
+          "text": "reﬂ ection"
+        },
+        {
+          "bbox": [
+            76.8,
+            194.71,
+            106.93,
+            201.71
+          ],
+          "font": "GriffithGothic-LightItal",
+          "origin": [
+            76.8,
+            200.31
+          ],
+          "size": 7.0,
+          "text": "conjecture"
+        },
+        {
+          "bbox": [
+            61.72,
+            194.81,
+            76.25,
+            201.81
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            61.72,
+            200.31
+          ],
+          "size": 7.0,
+          "text": " and "
+        },
+        {
+          "bbox": [
+            107.04,
+            194.81,
+            189.91,
+            201.81
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            107.04,
+            200.31
+          ],
+          "size": 7.0,
+          "text": " are the essence of thought; "
+        },
+        {
+          "bbox": [
+            34.27,
+            202.82,
+            188.14,
+            209.82
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            34.27,
+            208.31
+          ],
+          "size": 7.0,
+          "text": "the essence of medicine is combining these in the ser-"
+        },
+        {
+          "bbox": [
+            34.27,
+            210.82,
+            189.91,
+            217.82
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            34.27,
+            216.31
+          ],
+          "size": 7.0,
+          "text": "vice of others. We off er our ideals to stimulate thought "
+        },
+        {
+          "bbox": [
+            34.27,
+            218.82,
+            189.92,
+            225.82
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            34.27,
+            224.32
+          ],
+          "size": 7.0,
+          "text": "and action: like the stars, ideals are hard to reach, but "
+        },
+        {
+          "bbox": [
+            137.71,
+            226.72,
+            147.15,
+            233.72
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            137.71,
+            232.32
+          ],
+          "size": 7.0,
+          "text": "ﬁ g "
+        },
+        {
+          "bbox": [
+            149.97,
+            226.71,
+            151.36,
+            233.71
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            149.97,
+            232.31
+          ],
+          "size": 7.0,
+          "text": "."
+        },
+        {
+          "bbox": [
+            34.27,
+            226.82,
+            137.72,
+            233.82
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            34.27,
+            232.32
+          ],
+          "size": 7.0,
+          "text": "they are used for navigation. Orion ("
+        },
+        {
+          "bbox": [
+            154.48,
+            226.81,
+            189.91,
+            233.81
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            154.48,
+            232.31
+          ],
+          "size": 7.0,
+          "text": ") is our star "
+        },
+        {
+          "bbox": [
+            147.48,
+            227.3,
+            149.97,
+            233.56
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            147.48,
+            232.31
+          ],
+          "size": 6.26,
+          "text": "1"
+        },
+        {
+          "bbox": [
+            151.36,
+            227.3,
+            154.48,
+            233.56
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            151.36,
+            232.31
+          ],
+          "size": 6.26,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            34.27,
+            234.81,
+            189.92,
+            241.81
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            34.27,
+            240.31
+          ],
+          "size": 7.0,
+          "text": "of choice. His constellation is visible across the globe "
+        },
+        {
+          "bbox": [
+            34.27,
+            242.82,
+            189.9,
+            249.82
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            34.27,
+            248.31
+          ],
+          "size": 7.0,
+          "text": "so he links our readers everywhere, and he will remain "
+        },
+        {
+          "bbox": [
+            34.27,
+            250.82,
+            188.16,
+            257.82
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            34.27,
+            256.31
+          ],
+          "size": 7.0,
+          "text": "recognizable long after other constellations have dis-"
+        },
+        {
+          "bbox": [
+            34.27,
+            258.82,
+            53.25,
+            265.82
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            34.27,
+            264.32
+          ],
+          "size": 7.0,
+          "text": "torted."
+        },
+        {
+          "bbox": [
+            33.8,
+            278.65,
+            47.11,
+            284.65
+          ],
+          "font": "GriffithGothic-LightItal",
+          "origin": [
+            33.8,
+            283.45
+          ],
+          "size": 6.0,
+          "text": "latrix"
+        },
+        {
+          "bbox": [
+            47.2,
+            278.74,
+            107.74,
+            284.74
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            47.2,
+            283.45
+          ],
+          "size": 6.0,
+          "text": " (the stetho scope’s bell), "
+        },
+        {
+          "bbox": [
+            108.02,
+            278.65,
+            135.11,
+            284.65
+          ],
+          "font": "GriffithGothic-LightItal",
+          "origin": [
+            108.02,
+            283.45
+          ],
+          "size": 6.0,
+          "text": "Betel geuse"
+        },
+        {
+          "bbox": [
+            135.2,
+            278.74,
+            138.88,
+            284.74
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            135.2,
+            283.45
+          ],
+          "size": 6.0,
+          "text": " ("
+        },
+        {
+          "bbox": [
+            141.64,
+            278.74,
+            156.9,
+            284.74
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            141.64,
+            283.45
+          ],
+          "size": 6.0,
+          "text": "), and "
+        },
+        {
+          "bbox": [
+            157.18,
+            278.65,
+            169.57,
+            284.65
+          ],
+          "font": "GriffithGothic-LightItal",
+          "origin": [
+            157.18,
+            283.45
+          ],
+          "size": 6.0,
+          "text": "Rigel"
+        },
+        {
+          "bbox": [
+            169.66,
+            278.74,
+            173.34,
+            284.74
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            169.66,
+            283.45
+          ],
+          "size": 6.0,
+          "text": " ("
+        },
+        {
+          "bbox": [
+            176.06,
+            278.74,
+            191.21,
+            284.74
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            176.06,
+            283.45
+          ],
+          "size": 6.0,
+          "text": "). The "
+        },
+        {
+          "bbox": [
+            138.88,
+            279.73,
+            141.64,
+            284.38
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            138.88,
+            283.45
+          ],
+          "size": 4.65,
+          "text": "B"
+        },
+        {
+          "bbox": [
+            173.34,
+            279.73,
+            176.06,
+            284.38
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            173.34,
+            283.45
+          ],
+          "size": 4.65,
+          "text": "R"
+        },
+        {
+          "bbox": [
+            33.8,
+            285.74,
+            191.22,
+            291.74
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            33.8,
+            290.45
+          ],
+          "size": 6.0,
+          "text": "three stars at the cross over (Orion’s Belt) are Alnitak, Alnilam, and "
+        },
+        {
+          "bbox": [
+            33.8,
+            292.74,
+            54.86,
+            298.74
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            33.8,
+            297.46
+          ],
+          "size": 6.0,
+          "text": "Mint a ka."
+        },
+        {
+          "bbox": [
+            152.37,
+            301.12,
+            189.7,
+            306.62
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            152.37,
+            305.44
+          ],
+          "size": 5.5,
+          "text": " and David Malin."
+        },
+        {
+          "bbox": [
+            141.28,
+            302.04,
+            152.37,
+            306.3
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            141.28,
+            305.44
+          ],
+          "size": 4.26,
+          "text": "©JML"
+        }
+      ],
+      "textLayerPath": "assets/text/p016-fig-01.json",
+      "upscaled": false,
+      "width": 232.44,
+      "widthFraction": 0.82,
+      "widthPx": 982,
+      "x": 31.19,
+      "y": 173.96
+    },
+    "p038-fig-02": {
+      "aspectRatio": 0.4552,
+      "caption": "Contents Taking a history  26 Symptoms  28 Systemic enquiry  30 Physical examination  32 Signs  34 The cardiovascular system: History  36 Examination  38 – 41 Pulses  42 The jugula",
+      "checksum": "b92c10e95187e22864c97d9063393935ad7d7e815f1ec14e3d419fd2cdd99c3a",
+      "classification": "diagram_algo",
+      "classificationReason": "vector-labels",
+      "displayHeightPx": 498,
+      "displayWidthPx": 227,
+      "dpi": 278,
+      "fallback": false,
+      "figureId": "p038-fig-02",
+      "figureLabel": null,
+      "filePath": "assets/processed/p038-fig-02.png",
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 373.61,
+      "heightFraction": 0.7322,
+      "heightPx": 1569,
+      "labelCount": 87,
+      "pageHeight": 510.22,
+      "pageWidth": 283.48,
+      "rasterXrefs": [],
+      "sourceChecksum": "b551cc7666e35c77540eb8eca4eefaef2793890f0b74b0f8ae6c832df71bb226",
+      "sourceDpi": 300,
+      "sourceFilePath": "assets/source/p038-fig-02.png",
+      "sourceHeightPx": 0,
+      "sourcePage": 38,
+      "sourceWidthPx": 0,
+      "status": "extracted",
+      "textContentItems": [
+        {
+          "bbox": [
+            34.02,
+            48.55,
+            60.11,
+            55.05
+          ],
+          "font": "GriffithGothic-Black",
+          "origin": [
+            34.02,
+            53.8
+          ],
+          "size": 6.5,
+          "text": "Contents"
+        },
+        {
+          "bbox": [
+            34.02,
+            56.1,
+            77.97,
+            62.6
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            61.3
+          ],
+          "size": 6.5,
+          "text": "Taking a history "
+        },
+        {
+          "bbox": [
+            79.59,
+            56.6,
+            85.4,
+            62.41
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            79.59,
+            61.3
+          ],
+          "size": 5.81,
+          "text": "26"
+        },
+        {
+          "bbox": [
+            34.02,
+            63.6,
+            64.43,
+            70.1
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            68.8
+          ],
+          "size": 6.5,
+          "text": "Symptoms "
+        },
+        {
+          "bbox": [
+            66.04,
+            64.1,
+            72.04,
+            69.91
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            66.04,
+            68.8
+          ],
+          "size": 5.81,
+          "text": "28"
+        },
+        {
+          "bbox": [
+            34.02,
+            71.1,
+            81.66,
+            77.6
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            76.3
+          ],
+          "size": 6.5,
+          "text": "Systemic enquiry "
+        },
+        {
+          "bbox": [
+            83.28,
+            71.6,
+            89.22,
+            77.41
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            83.28,
+            76.3
+          ],
+          "size": 5.81,
+          "text": "30"
+        },
+        {
+          "bbox": [
+            34.02,
+            78.6,
+            91.7,
+            85.1
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            83.8
+          ],
+          "size": 6.5,
+          "text": "Physical examination "
+        },
+        {
+          "bbox": [
+            93.3,
+            79.1,
+            98.98,
+            84.91
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            93.3,
+            83.8
+          ],
+          "size": 5.81,
+          "text": "32"
+        },
+        {
+          "bbox": [
+            34.02,
+            86.1,
+            50.3,
+            92.6
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            91.3
+          ],
+          "size": 6.5,
+          "text": "Signs "
+        },
+        {
+          "bbox": [
+            51.91,
+            86.6,
+            57.77,
+            92.41
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            51.91,
+            91.3
+          ],
+          "size": 5.81,
+          "text": "34"
+        },
+        {
+          "bbox": [
+            34.02,
+            96.43,
+            107.62,
+            102.93
+          ],
+          "font": "GriffithGothic-BoldItali",
+          "origin": [
+            34.02,
+            101.63
+          ],
+          "size": 6.5,
+          "text": "The cardiovascular system:"
+        },
+        {
+          "bbox": [
+            34.02,
+            103.93,
+            55.19,
+            110.43
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            109.13
+          ],
+          "size": 6.5,
+          "text": "History "
+        },
+        {
+          "bbox": [
+            56.79,
+            104.43,
+            62.57,
+            110.25
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            56.79,
+            109.13
+          ],
+          "size": 5.81,
+          "text": "36"
+        },
+        {
+          "bbox": [
+            34.02,
+            111.43,
+            68.95,
+            117.93
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            116.63
+          ],
+          "size": 6.5,
+          "text": "Examination "
+        },
+        {
+          "bbox": [
+            70.55,
+            111.93,
+            76.41,
+            117.75
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            70.55,
+            116.63
+          ],
+          "size": 5.81,
+          "text": "38"
+        },
+        {
+          "bbox": [
+            78.36,
+            111.93,
+            83.78,
+            117.75
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            78.36,
+            116.63
+          ],
+          "size": 5.81,
+          "text": "41"
+        },
+        {
+          "bbox": [
+            76.41,
+            112.56,
+            78.36,
+            117.6
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            76.41,
+            116.63
+          ],
+          "size": 5.03,
+          "text": "–"
+        },
+        {
+          "bbox": [
+            34.02,
+            118.93,
+            52.55,
+            125.43
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            124.13
+          ],
+          "size": 6.5,
+          "text": "Pulses "
+        },
+        {
+          "bbox": [
+            54.16,
+            119.43,
+            60.16,
+            125.25
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            54.16,
+            124.13
+          ],
+          "size": 5.81,
+          "text": "42"
+        },
+        {
+          "bbox": [
+            34.02,
+            126.43,
+            111.85,
+            132.93
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            131.63
+          ],
+          "size": 6.5,
+          "text": "The jugular venous pressure ("
+        },
+        {
+          "bbox": [
+            120.29,
+            126.43,
+            124.07,
+            132.93
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            120.29,
+            131.63
+          ],
+          "size": 6.5,
+          "text": ") "
+        },
+        {
+          "bbox": [
+            125.68,
+            126.93,
+            131.4,
+            132.75
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            125.68,
+            131.63
+          ],
+          "size": 5.81,
+          "text": "43"
+        },
+        {
+          "bbox": [
+            111.85,
+            127.56,
+            120.29,
+            132.6
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            111.85,
+            131.63
+          ],
+          "size": 5.03,
+          "text": "JVP"
+        },
+        {
+          "bbox": [
+            34.02,
+            133.93,
+            81.37,
+            140.43
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            139.13
+          ],
+          "size": 6.5,
+          "text": "The heart sounds "
+        },
+        {
+          "bbox": [
+            82.98,
+            134.43,
+            89.17,
+            140.25
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            82.98,
+            139.13
+          ],
+          "size": 5.81,
+          "text": "44"
+        },
+        {
+          "bbox": [
+            34.02,
+            141.43,
+            82.08,
+            147.93
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            146.63
+          ],
+          "size": 6.5,
+          "text": "Cardiac murmurs "
+        },
+        {
+          "bbox": [
+            83.68,
+            141.93,
+            89.78,
+            147.75
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            83.68,
+            146.63
+          ],
+          "size": 5.81,
+          "text": "46"
+        },
+        {
+          "bbox": [
+            34.02,
+            151.77,
+            98.1,
+            158.27
+          ],
+          "font": "GriffithGothic-BoldItali",
+          "origin": [
+            34.02,
+            156.97
+          ],
+          "size": 6.5,
+          "text": "The respiratory system:"
+        },
+        {
+          "bbox": [
+            34.02,
+            159.27,
+            55.19,
+            165.77
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            164.47
+          ],
+          "size": 6.5,
+          "text": "History "
+        },
+        {
+          "bbox": [
+            56.79,
+            159.77,
+            62.97,
+            165.58
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            56.79,
+            164.47
+          ],
+          "size": 5.81,
+          "text": "48"
+        },
+        {
+          "bbox": [
+            34.02,
+            166.77,
+            68.95,
+            173.27
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            171.97
+          ],
+          "size": 6.5,
+          "text": "Examination "
+        },
+        {
+          "bbox": [
+            70.55,
+            167.27,
+            76.6,
+            173.08
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            70.55,
+            171.97
+          ],
+          "size": 5.81,
+          "text": "50"
+        },
+        {
+          "bbox": [
+            78.55,
+            167.27,
+            84.21,
+            173.08
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            78.55,
+            171.97
+          ],
+          "size": 5.81,
+          "text": "53"
+        },
+        {
+          "bbox": [
+            76.6,
+            167.9,
+            78.55,
+            172.93
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            76.6,
+            171.97
+          ],
+          "size": 5.03,
+          "text": "–"
+        },
+        {
+          "bbox": [
+            34.02,
+            174.27,
+            101.91,
+            180.77
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            179.47
+          ],
+          "size": 6.5,
+          "text": "Important presentations "
+        },
+        {
+          "bbox": [
+            103.51,
+            174.77,
+            109.49,
+            180.58
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            103.51,
+            179.47
+          ],
+          "size": 5.81,
+          "text": "54"
+        },
+        {
+          "bbox": [
+            34.02,
+            184.6,
+            110.78,
+            191.1
+          ],
+          "font": "GriffithGothic-BoldItali",
+          "origin": [
+            34.02,
+            189.8
+          ],
+          "size": 6.5,
+          "text": "The gastrointestinal system:"
+        },
+        {
+          "bbox": [
+            34.02,
+            192.1,
+            55.19,
+            198.6
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            197.3
+          ],
+          "size": 6.5,
+          "text": "History "
+        },
+        {
+          "bbox": [
+            56.79,
+            192.6,
+            62.68,
+            198.42
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            56.79,
+            197.3
+          ],
+          "size": 5.81,
+          "text": "56"
+        },
+        {
+          "bbox": [
+            34.02,
+            199.6,
+            107.65,
+            206.1
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            204.8
+          ],
+          "size": 6.5,
+          "text": "Gastrointestinal symptoms "
+        },
+        {
+          "bbox": [
+            109.24,
+            200.1,
+            115.22,
+            205.92
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            109.24,
+            204.8
+          ],
+          "size": 5.81,
+          "text": "58"
+        },
+        {
+          "bbox": [
+            34.02,
+            207.1,
+            111.99,
+            213.6
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            212.3
+          ],
+          "size": 6.5,
+          "text": "Examination of the abdomen "
+        },
+        {
+          "bbox": [
+            113.6,
+            207.6,
+            119.77,
+            213.42
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            113.6,
+            212.3
+          ],
+          "size": 5.81,
+          "text": "60"
+        },
+        {
+          "bbox": [
+            34.02,
+            214.6,
+            144.95,
+            221.1
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            219.8
+          ],
+          "size": 6.5,
+          "text": "The gastrointestinal system: examination "
+        },
+        {
+          "bbox": [
+            146.54,
+            215.1,
+            152.46,
+            220.92
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            146.54,
+            219.8
+          ],
+          "size": 5.81,
+          "text": "62"
+        },
+        {
+          "bbox": [
+            34.02,
+            224.94,
+            100.8,
+            231.44
+          ],
+          "font": "GriffithGothic-BoldItali",
+          "origin": [
+            34.02,
+            230.14
+          ],
+          "size": 6.5,
+          "text": "The neurological system:"
+        },
+        {
+          "bbox": [
+            34.02,
+            232.44,
+            55.19,
+            238.94
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            237.64
+          ],
+          "size": 6.5,
+          "text": "History "
+        },
+        {
+          "bbox": [
+            56.79,
+            232.94,
+            62.89,
+            238.75
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            56.79,
+            237.64
+          ],
+          "size": 5.81,
+          "text": "64"
+        },
+        {
+          "bbox": [
+            34.02,
+            239.94,
+            137.29,
+            246.44
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            245.14
+          ],
+          "size": 6.5,
+          "text": "Neurological examination of the upper "
+        },
+        {
+          "bbox": [
+            39.69,
+            247.44,
+            55.6,
+            253.94
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            39.69,
+            252.64
+          ],
+          "size": 6.5,
+          "text": "limbs "
+        },
+        {
+          "bbox": [
+            57.21,
+            247.94,
+            63.22,
+            253.75
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            57.21,
+            252.64
+          ],
+          "size": 5.81,
+          "text": "66"
+        },
+        {
+          "bbox": [
+            34.02,
+            254.94,
+            136.82,
+            261.44
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            260.14
+          ],
+          "size": 6.5,
+          "text": "Neurological examination of the lower "
+        },
+        {
+          "bbox": [
+            39.69,
+            262.44,
+            55.6,
+            268.94
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            39.69,
+            267.64
+          ],
+          "size": 6.5,
+          "text": "limbs "
+        },
+        {
+          "bbox": [
+            57.21,
+            262.94,
+            63.3,
+            268.75
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            57.21,
+            267.64
+          ],
+          "size": 5.81,
+          "text": "68"
+        },
+        {
+          "bbox": [
+            34.02,
+            269.94,
+            103.36,
+            276.44
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            275.14
+          ],
+          "size": 6.5,
+          "text": "Cranial nerve examination"
+        },
+        {
+          "bbox": [
+            103.35,
+            270.44,
+            111.71,
+            276.25
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            103.35,
+            275.14
+          ],
+          "size": 5.81,
+          "text": " 70"
+        },
+        {
+          "bbox": [
+            34.02,
+            277.44,
+            116.02,
+            283.94
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            282.64
+          ],
+          "size": 6.5,
+          "text": "Cranial nerve lesions of the eye"
+        },
+        {
+          "bbox": [
+            116.02,
+            277.94,
+            124.15,
+            283.75
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            116.02,
+            282.64
+          ],
+          "size": 5.81,
+          "text": " 72"
+        },
+        {
+          "bbox": [
+            34.02,
+            284.94,
+            125.74,
+            291.44
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            290.14
+          ],
+          "size": 6.5,
+          "text": "Musculoskeletal hand examination"
+        },
+        {
+          "bbox": [
+            125.74,
+            285.44,
+            133.72,
+            291.25
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            125.74,
+            290.14
+          ],
+          "size": 5.81,
+          "text": " 74"
+        },
+        {
+          "bbox": [
+            34.02,
+            295.27,
+            119.97,
+            301.77
+          ],
+          "font": "GriffithGothic-BoldItali",
+          "origin": [
+            34.02,
+            300.47
+          ],
+          "size": 6.5,
+          "text": "The peripheral vascular system:"
+        },
+        {
+          "bbox": [
+            34.02,
+            302.77,
+            68.95,
+            309.27
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            307.97
+          ],
+          "size": 6.5,
+          "text": "Examination "
+        },
+        {
+          "bbox": [
+            70.55,
+            303.27,
+            76.29,
+            309.09
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            70.55,
+            307.97
+          ],
+          "size": 5.81,
+          "text": "78"
+        },
+        {
+          "bbox": [
+            34.02,
+            310.27,
+            56.67,
+            316.77
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            315.47
+          ],
+          "size": 6.5,
+          "text": "Arterial "
+        },
+        {
+          "bbox": [
+            58.27,
+            310.77,
+            63.98,
+            316.59
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            58.27,
+            315.47
+          ],
+          "size": 5.81,
+          "text": "79"
+        },
+        {
+          "bbox": [
+            34.02,
+            317.77,
+            54.98,
+            324.27
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            322.97
+          ],
+          "size": 6.5,
+          "text": "Venous "
+        },
+        {
+          "bbox": [
+            56.58,
+            318.27,
+            62.29,
+            324.09
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            56.58,
+            322.97
+          ],
+          "size": 5.81,
+          "text": "79"
+        },
+        {
+          "bbox": [
+            34.02,
+            328.11,
+            104.53,
+            334.61
+          ],
+          "font": "GriffithGothic-BoldItali",
+          "origin": [
+            34.02,
+            333.31
+          ],
+          "size": 6.5,
+          "text": "The genitourinary system:"
+        },
+        {
+          "bbox": [
+            34.02,
+            335.61,
+            55.19,
+            342.11
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            340.81
+          ],
+          "size": 6.5,
+          "text": "History "
+        },
+        {
+          "bbox": [
+            56.79,
+            336.11,
+            63.04,
+            341.92
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            56.79,
+            340.81
+          ],
+          "size": 5.81,
+          "text": "80"
+        },
+        {
+          "bbox": [
+            34.02,
+            345.94,
+            64.52,
+            352.44
+          ],
+          "font": "GriffithGothic-BoldItali",
+          "origin": [
+            34.02,
+            351.14
+          ],
+          "size": 6.5,
+          "text": "The breast:"
+        },
+        {
+          "bbox": [
+            34.02,
+            353.44,
+            55.19,
+            359.94
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            358.64
+          ],
+          "size": 6.5,
+          "text": "History "
+        },
+        {
+          "bbox": [
+            56.79,
+            353.94,
+            62.79,
+            359.75
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            56.79,
+            358.64
+          ],
+          "size": 5.81,
+          "text": "82"
+        },
+        {
+          "bbox": [
+            34.02,
+            360.94,
+            68.95,
+            367.44
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            366.14
+          ],
+          "size": 6.5,
+          "text": "Examination "
+        },
+        {
+          "bbox": [
+            70.55,
+            361.44,
+            76.3,
+            367.25
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            70.55,
+            366.14
+          ],
+          "size": 5.81,
+          "text": "83"
+        },
+        {
+          "bbox": [
+            34.02,
+            371.28,
+            66.56,
+            377.78
+          ],
+          "font": "GriffithGothic-BoldItali",
+          "origin": [
+            34.02,
+            376.48
+          ],
+          "size": 6.5,
+          "text": "The thyroid:"
+        },
+        {
+          "bbox": [
+            34.02,
+            378.78,
+            68.95,
+            385.28
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            383.98
+          ],
+          "size": 6.5,
+          "text": "Examination "
+        },
+        {
+          "bbox": [
+            70.55,
+            379.28,
+            76.73,
+            385.09
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            70.55,
+            383.98
+          ],
+          "size": 5.81,
+          "text": "84"
+        },
+        {
+          "bbox": [
+            34.02,
+            386.28,
+            126.84,
+            392.78
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            391.48
+          ],
+          "size": 6.5,
+          "text": "Speech and higher mental function"
+        },
+        {
+          "bbox": [
+            126.84,
+            386.78,
+            135.53,
+            392.59
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            126.84,
+            391.48
+          ],
+          "size": 5.81,
+          "text": " 86"
+        },
+        {
+          "bbox": [
+            34.02,
+            393.78,
+            88.97,
+            400.28
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            398.98
+          ],
+          "size": 6.5,
+          "text": "Movement disorders"
+        },
+        {
+          "bbox": [
+            88.96,
+            394.28,
+            97.35,
+            400.09
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            88.96,
+            398.98
+          ],
+          "size": 5.81,
+          "text": " 87"
+        },
+        {
+          "bbox": [
+            34.02,
+            401.28,
+            95.95,
+            407.78
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            406.48
+          ],
+          "size": 6.5,
+          "text": "Psychiatric assessment"
+        },
+        {
+          "bbox": [
+            95.95,
+            401.78,
+            104.73,
+            407.59
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            95.95,
+            406.48
+          ],
+          "size": 5.81,
+          "text": " 88"
+        },
+        {
+          "bbox": [
+            34.02,
+            408.78,
+            144.3,
+            415.28
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            34.02,
+            413.98
+          ],
+          "size": 6.5,
+          "text": "Method and order for routine examination"
+        },
+        {
+          "bbox": [
+            144.25,
+            409.28,
+            153.02,
+            415.09
+          ],
+          "font": "GriffithGothic-Bold",
+          "origin": [
+            144.25,
+            413.98
+          ],
+          "size": 5.81,
+          "text": " 90"
+        }
+      ],
+      "textLayerPath": "assets/text/p038-fig-02.json",
+      "upscaled": false,
+      "width": 170.08,
+      "widthFraction": 0.6,
+      "widthPx": 656,
+      "x": -14.17,
+      "y": 44.76
+    },
+    "p051-fig-01": {
+      "aspectRatio": 5.2104,
+      "caption": "•  Hypertension. •  Smoking. •  Diabetes mellitus . •  Family history ( 1 st-degree relative  < 60 yrs old with  IHD ). •  Hyperlipidaemia. Ischaemic heart disease risk factors",
+      "checksum": "f1748006d9b5dd13b35867e361552228a868b210f06d0123b42ba8b7ded4aad0",
+      "classification": "diagram_algo",
+      "classificationReason": "vector-labels",
+      "displayHeightPx": 71,
+      "displayWidthPx": 370,
+      "dpi": 287,
+      "fallback": false,
+      "figureId": "p051-fig-01",
+      "figureLabel": null,
+      "filePath": "assets/processed/p051-fig-01.png",
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 53.32,
+      "heightFraction": 0.1045,
+      "heightPx": 242,
+      "labelCount": 19,
+      "pageHeight": 510.22,
+      "pageWidth": 283.48,
+      "rasterXrefs": [],
+      "sourceChecksum": "eef6bab76bb44a2dbc64c3167579265eeb463f848067074dc0217a0b5d2ed26e",
+      "sourceDpi": 300,
+      "sourceFilePath": "assets/source/p051-fig-01.png",
+      "sourceHeightPx": 0,
+      "sourcePage": 51,
+      "sourceWidthPx": 0,
+      "status": "extracted",
+      "textContentItems": [
+        {
+          "bbox": [
+            22.68,
+            151.66,
+            141.59,
+            159.16
+          ],
+          "font": "GriffithGothic-Black",
+          "origin": [
+            22.68,
+            157.72
+          ],
+          "size": 7.5,
+          "text": "Ischaemic heart disease risk factors"
+        },
+        {
+          "bbox": [
+            22.93,
+            162.25,
+            25.93,
+            169.25
+          ],
+          "font": "GriffithGothic-Black",
+          "origin": [
+            22.93,
+            167.91
+          ],
+          "size": 7.0,
+          "text": "•"
+        },
+        {
+          "bbox": [
+            25.93,
+            162.41,
+            65.9,
+            169.41
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            25.93,
+            167.91
+          ],
+          "size": 7.0,
+          "text": " Hypertension."
+        },
+        {
+          "bbox": [
+            22.93,
+            170.26,
+            25.93,
+            177.26
+          ],
+          "font": "GriffithGothic-Black",
+          "origin": [
+            22.93,
+            175.91
+          ],
+          "size": 7.0,
+          "text": "•"
+        },
+        {
+          "bbox": [
+            25.93,
+            170.41,
+            53.14,
+            177.41
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            25.93,
+            175.91
+          ],
+          "size": 7.0,
+          "text": " Smoking."
+        },
+        {
+          "bbox": [
+            22.93,
+            178.26,
+            25.93,
+            185.26
+          ],
+          "font": "GriffithGothic-Black",
+          "origin": [
+            22.93,
+            183.91
+          ],
+          "size": 7.0,
+          "text": "•"
+        },
+        {
+          "bbox": [
+            25.93,
+            178.41,
+            75.41,
+            185.41
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            25.93,
+            183.91
+          ],
+          "size": 7.0,
+          "text": " Diabetes mellitus"
+        },
+        {
+          "bbox": [
+            75.41,
+            179.57,
+            76.45,
+            184.99
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            75.41,
+            183.91
+          ],
+          "size": 5.42,
+          "text": "."
+        },
+        {
+          "bbox": [
+            22.93,
+            186.25,
+            25.93,
+            193.25
+          ],
+          "font": "GriffithGothic-Black",
+          "origin": [
+            22.93,
+            191.91
+          ],
+          "size": 7.0,
+          "text": "•"
+        },
+        {
+          "bbox": [
+            25.93,
+            186.41,
+            70.22,
+            193.41
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            25.93,
+            191.91
+          ],
+          "size": 7.0,
+          "text": " Family history ("
+        },
+        {
+          "bbox": [
+            72.72,
+            186.41,
+            123.81,
+            193.41
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            72.72,
+            191.91
+          ],
+          "size": 7.0,
+          "text": "st-degree relative "
+        },
+        {
+          "bbox": [
+            133.45,
+            186.41,
+            168.26,
+            193.41
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            133.45,
+            191.91
+          ],
+          "size": 7.0,
+          "text": "yrs old with "
+        },
+        {
+          "bbox": [
+            176.7,
+            186.41,
+            180.2,
+            193.41
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            176.7,
+            191.91
+          ],
+          "size": 7.0,
+          "text": ")."
+        },
+        {
+          "bbox": [
+            70.22,
+            186.9,
+            72.72,
+            193.16
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            70.22,
+            191.91
+          ],
+          "size": 6.26,
+          "text": "1"
+        },
+        {
+          "bbox": [
+            126.9,
+            186.9,
+            133.45,
+            193.16
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            126.9,
+            191.91
+          ],
+          "size": 6.26,
+          "text": "60"
+        },
+        {
+          "bbox": [
+            123.54,
+            186.99,
+            126.9,
+            193.25
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            123.54,
+            191.91
+          ],
+          "size": 6.26,
+          "text": "<"
+        },
+        {
+          "bbox": [
+            168.0,
+            187.57,
+            176.7,
+            192.99
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            168.0,
+            191.91
+          ],
+          "size": 5.42,
+          "text": "IHD"
+        },
+        {
+          "bbox": [
+            22.93,
+            194.26,
+            25.93,
+            201.26
+          ],
+          "font": "GriffithGothic-Black",
+          "origin": [
+            22.93,
+            199.91
+          ],
+          "size": 7.0,
+          "text": "•"
+        },
+        {
+          "bbox": [
+            25.93,
+            194.41,
+            74.42,
+            201.41
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            25.93,
+            199.91
+          ],
+          "size": 7.0,
+          "text": " Hyperlipidaemia."
+        }
+      ],
+      "textLayerPath": "assets/text/p051-fig-01.json",
+      "upscaled": false,
+      "width": 277.8,
+      "widthFraction": 0.98,
+      "widthPx": 1106,
+      "x": 19.85,
+      "y": 149.55
+    },
+    "p052-fig-02": {
+      "aspectRatio": 2.7583,
+      "caption": "2  Hands •  Temperature: Capillary reﬁ ll time •  Inspect: Skin: tobacco staining, peripheral cyanosis  ( ﬁ g  2 . 4 ), tendon xanthomata,  Janeway lesions ,  Osler's nodes  (signs",
+      "checksum": "174b9d66d12950c12464a7890a8a4d3728ed2cdc7d1b186c88fd2c0c9962b70f",
+      "classification": "ecg_waveform",
+      "classificationReason": "wide-strip-geometry",
+      "displayHeightPx": 92,
+      "displayWidthPx": 254,
+      "dpi": 280,
+      "fallback": false,
+      "figureId": "p052-fig-02",
+      "figureLabel": null,
+      "filePath": "assets/processed/p052-fig-02.png",
+      "hasRaster": false,
+      "hasVector": true,
+      "height": 69.17,
+      "heightFraction": 0.1356,
+      "heightPx": 314,
+      "labelCount": 22,
+      "pageHeight": 510.22,
+      "pageWidth": 283.48,
+      "rasterXrefs": [],
+      "sourceChecksum": "8f40e70fd114675a853e473387d500dd05fdcb824f78bf67272a997dc0c7f5b6",
+      "sourceDpi": 300,
+      "sourceFilePath": "assets/source/p052-fig-02.png",
+      "sourceHeightPx": 0,
+      "sourcePage": 52,
+      "sourceWidthPx": 0,
+      "status": "extracted",
+      "textContentItems": [
+        {
+          "bbox": [
+            94.19,
+            142.61,
+            116.69,
+            149.61
+          ],
+          "font": "GriffithGothic-Black",
+          "origin": [
+            94.19,
+            148.26
+          ],
+          "size": 7.0,
+          "text": " Hands"
+        },
+        {
+          "bbox": [
+            91.01,
+            143.21,
+            94.19,
+            149.47
+          ],
+          "font": "GriffithGothic-Black",
+          "origin": [
+            91.01,
+            148.26
+          ],
+          "size": 6.26,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            32.85,
+            150.61,
+            35.85,
+            157.61
+          ],
+          "font": "GriffithGothic-Black",
+          "origin": [
+            32.85,
+            156.26
+          ],
+          "size": 7.0,
+          "text": "•"
+        },
+        {
+          "bbox": [
+            35.85,
+            150.66,
+            76.68,
+            157.66
+          ],
+          "font": "GriffithGothic-RegularIt",
+          "origin": [
+            35.85,
+            156.26
+          ],
+          "size": 7.0,
+          "text": " Temperature:"
+        },
+        {
+          "bbox": [
+            78.39,
+            150.77,
+            131.74,
+            157.77
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            78.39,
+            156.26
+          ],
+          "size": 7.0,
+          "text": "Capillary reﬁ ll time"
+        },
+        {
+          "bbox": [
+            32.86,
+            158.61,
+            35.85,
+            165.61
+          ],
+          "font": "GriffithGothic-Black",
+          "origin": [
+            32.86,
+            164.26
+          ],
+          "size": 7.0,
+          "text": "•"
+        },
+        {
+          "bbox": [
+            35.85,
+            158.66,
+            61.14,
+            165.66
+          ],
+          "font": "GriffithGothic-RegularIt",
+          "origin": [
+            35.85,
+            164.26
+          ],
+          "size": 7.0,
+          "text": " Inspect:"
+        },
+        {
+          "bbox": [
+            38.53,
+            166.77,
+            158.31,
+            173.77
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            38.53,
+            172.27
+          ],
+          "size": 7.0,
+          "text": "Skin: tobacco staining, peripheral cyanosis "
+        },
+        {
+          "bbox": [
+            40.72,
+            174.67,
+            50.17,
+            181.67
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            40.72,
+            180.27
+          ],
+          "size": 7.0,
+          "text": "ﬁ g "
+        },
+        {
+          "bbox": [
+            53.02,
+            174.66,
+            54.4,
+            181.66
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            53.02,
+            180.26
+          ],
+          "size": 7.0,
+          "text": "."
+        },
+        {
+          "bbox": [
+            120.65,
+            174.66,
+            167.78,
+            181.66
+          ],
+          "font": "GriffithGothic-LightItal",
+          "origin": [
+            120.65,
+            180.26
+          ],
+          "size": 7.0,
+          "text": "Janeway lesions"
+        },
+        {
+          "bbox": [
+            38.53,
+            174.77,
+            40.72,
+            181.77
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            38.53,
+            180.27
+          ],
+          "size": 7.0,
+          "text": "("
+        },
+        {
+          "bbox": [
+            57.68,
+            174.77,
+            120.92,
+            181.77
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            57.68,
+            180.26
+          ],
+          "size": 7.0,
+          "text": "), tendon xanthomata, "
+        },
+        {
+          "bbox": [
+            167.87,
+            174.77,
+            170.94,
+            181.77
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            167.87,
+            180.26
+          ],
+          "size": 7.0,
+          "text": ", "
+        },
+        {
+          "bbox": [
+            49.9,
+            175.26,
+            53.02,
+            181.52
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            49.9,
+            180.26
+          ],
+          "size": 6.26,
+          "text": "2"
+        },
+        {
+          "bbox": [
+            54.4,
+            175.26,
+            57.68,
+            181.52
+          ],
+          "font": "GriffithGothic-Regular",
+          "origin": [
+            54.4,
+            180.26
+          ],
+          "size": 6.26,
+          "text": "4"
+        },
+        {
+          "bbox": [
+            38.53,
+            182.66,
+            76.31,
+            189.66
+          ],
+          "font": "GriffithGothic-LightItal",
+          "origin": [
+            38.53,
+            188.26
+          ],
+          "size": 7.0,
+          "text": "Osler's nodes"
+        },
+        {
+          "bbox": [
+            76.41,
+            182.77,
+            165.43,
+            189.77
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            76.41,
+            188.26
+          ],
+          "size": 7.0,
+          "text": " (signs of infective endocarditis)"
+        },
+        {
+          "bbox": [
+            38.53,
+            190.77,
+            171.93,
+            197.77
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            38.53,
+            196.27
+          ],
+          "size": 7.0,
+          "text": "Nails: clubbing, splinter haemorrhages, nail bed "
+        },
+        {
+          "bbox": [
+            68.01,
+            198.67,
+            108.5,
+            205.67
+          ],
+          "font": "GriffithGothic-LightItal",
+          "origin": [
+            68.01,
+            204.27
+          ],
+          "size": 7.0,
+          "text": "Quincke's sign"
+        },
+        {
+          "bbox": [
+            38.53,
+            198.77,
+            68.02,
+            205.77
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            38.53,
+            204.27
+          ],
+          "size": 7.0,
+          "text": "pulsation ("
+        },
+        {
+          "bbox": [
+            108.61,
+            198.77,
+            174.69,
+            205.77
+          ],
+          "font": "GriffithGothic-Light",
+          "origin": [
+            108.61,
+            204.27
+          ],
+          "size": 7.0,
+          "text": " of aortic regurgitation)"
+        }
+      ],
+      "textLayerPath": "assets/text/p052-fig-02.json",
+      "upscaled": false,
+      "width": 190.79,
+      "widthFraction": 0.673,
+      "widthPx": 743,
+      "x": -14.17,
+      "y": 141.12
+    }
+  },
+  "minEffectiveDpi": 200,
+  "pageCount": 911,
+  "pagesExtracted": 60,
+  "renderDpi": 300,
+  "schemaVersion": "1.0",
+  "sourcePdf": "OHCM-10e.pdf",
+  "sourcePdfSha256": "5bc478bfb967645a50a308b992f3af4e60fe887df4adb010b8f3f8861a098457"
+}

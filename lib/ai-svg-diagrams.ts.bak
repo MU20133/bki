@@ -1,0 +1,128 @@
+﻿import type { ThemeColors } from './types'
+
+function esc(s: string): string {
+  return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
+}
+
+/** Generates a 4-node connected Concept Map / Roadmap SVG */
+export function renderOverviewMapSvg(
+  nodes: { code: string; label: string; summary: string }[],
+  theme: ThemeColors
+): string {
+  if (!nodes.length) return ''
+  const p = theme.primary || '#A47C48'
+  const s1 = theme.secondary1 || '#3D4043'
+  const s2 = theme.secondary2 || '#D4B483'
+  const palette = [p, s1, s2, p]
+  const w = 166
+  const gap = 12
+
+  const items = nodes.slice(0, 4).map((n, i) => {
+    const x = 8 + i * (w + gap)
+    const c = palette.at(i % palette.length) ?? p
+    const arrow = i < Math.min(nodes.length, 4) - 1
+      ? `<path d="M ${x + w + 1} 42 L ${x + w + gap - 2} 42" stroke="${s2}" stroke-width="2.2" marker-end="url(#mapArrow)" />`
+      : ''
+    return `
+      <g>
+        <rect x="${x}" y="6" width="${w}" height="72" rx="6" fill="#FFFFFF" stroke="${c}" stroke-width="1.6" />
+        <rect x="${x}" y="6" width="${w}" height="20" rx="5" fill="${c}" />
+        <text x="${x + 8}" y="19" fill="#FFFFFF" font-size="13" font-weight="700" font-family="sans-serif">${esc(n.code)} · ${esc(n.label)}</text>
+        <foreignObject x="${x + 7}" y="29" width="${w - 14}" height="45">
+          <div xmlns="http://w3.org" style="font-size:8px;line-height:1.25;color:#252733;font-family:sans-serif;overflow:hidden;">
+            ${esc(n.summary)}
+          </div>
+        </foreignObject>
+        ${arrow}
+      </g>`
+  }).join('')
+
+  return `
+    <div class="ai-svg-box">
+      <div class="ai-svg-caption">ROADMAP · STRUCTURAL PATHWAY</div>
+      <svg viewBox="0 0 720 84" width="100%" height="auto" style="display:block;">
+        <defs>
+          <marker id="mapArrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="${s2}" />
+          </marker>
+        </defs>
+        ${items}
+      </svg>
+    </div>`
+}
+
+/** Generates a Radial Mind Map SVG */
+export function renderMindMapSvg(center: string, branches: string[], theme: ThemeColors): string {
+  const p = theme.primary || '#A47C48'
+  const s1 = theme.secondary1 || '#3D4043'
+  const items = branches.filter(Boolean).slice(0, 4)
+  if (!items.length) return ''
+  const coords = [
+    { x: 14, y: 12, lx: 195, ly: 32, cx: 290, cy: 58 },
+    { x: 505, y: 12, lx: 505, ly: 32, cx: 430, cy: 58 },
+    { x: 14, y: 84, lx: 195, ly: 102, cx: 290, cy: 74 },
+    { x: 505, y: 84, lx: 505, ly: 102, cx: 430, cy: 74 },
+  ]
+  const nodes = items.map((b, i) => {
+    const pt = coords[i]
+    return `
+      <path d="M ${pt.cx} ${pt.cy} Q ${(pt.cx + pt.lx) / 2} ${pt.ly} ${pt.lx} ${pt.ly}" fill="none" stroke="${p}" stroke-width="1.8" />
+      <rect x="${pt.x}" y="${pt.y}" width="185" height="38" rx="6" fill="#FAF8F5" stroke="${p}" stroke-width="1.4" />
+      <foreignObject x="${pt.x + 6}" y="${pt.y + 4}" width="173" height="30">
+        <div xmlns="http://w3.org" style="font-size:8.5px;line-height:1.25;color:${s1};font-weight:600;font-family:sans-serif;overflow:hidden;">${esc(b)}</div>
+      </foreignObject>`
+  }).join('')
+
+  return `
+    <div class="ai-svg-box">
+      <div class="ai-svg-caption">MIND MAP · CONCEPTUAL BRANCHES</div>
+      <svg viewBox="0 0 705 132" width="100%" height="auto" style="display:block;">
+        ${nodes}
+        <rect x="275" y="42" width="170" height="48" rx="24" fill="${p}" />
+        <foreignObject x="285" y="48" width="150" height="36">
+          <div xmlns="http://w3.org" style="font-size:9.5px;line-height:1.2;color:#FFFFFF;font-weight:800;text-align:center;font-family:sans-serif;display:flex;align-items:center;justify-content:center;height:100%;">${esc(center.slice(0, 46))}</div>
+        </foreignObject>
+      </svg>
+    </div>`
+}
+
+/** Generates a 3-step Mechanism Diagram SVG */
+export function renderMechanismFlowSvg(steps: string[], theme: ThemeColors): string {
+  const cleanSteps = steps.filter(Boolean).slice(0, 3)
+  if (cleanSteps.length < 2) return ''
+  const p = theme.primary || '#A47C48'
+  const s2 = theme.secondary2 || '#D4B483'
+  const w = 216
+  const gap = 18
+
+  const boxes = cleanSteps.map((st, i) => {
+    const x = 6 + i * (w + gap)
+    const arrow = i < cleanSteps.length - 1
+      ? `<path d="M ${x + w + 2} 32 L ${x + w + gap - 3} 32" stroke="${s2}" stroke-width="2.2" marker-end="url(#mechArrow)" />`
+      : ''
+    return `
+      <g>
+        <rect x="${x}" y="6" width="${w}" height="54" rx="6" fill="#FFFFFF" stroke="${p}" stroke-width="1.5" />
+        <circle cx="${x + 16}" cy="20" r="9" fill="${p}" />
+        <text x="${x + 16}" y="23" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800" font-family="sans-serif">${i + 1}</text>
+        <foreignObject x="${x + 30}" y="10" width="${w - 36}" height="46">
+          <div xmlns="http://w3.org" style="font-size:8.5px;line-height:1.25;color:#252733;font-family:sans-serif;overflow:hidden;">${esc(st)}</div>
+        </foreignObject>
+        ${arrow}
+      </g>`
+  }).join('')
+
+  return `
+    <div class="ai-svg-box">
+      <div class="ai-svg-caption">DIAGRAM · MECHANISM &amp; SEQUENCE</div>
+      <svg viewBox="0 0 700 66" width="100%" height="auto" style="display:block;">
+        <defs>
+          <marker id="mechArrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="${s2}" />
+          </marker>
+        </defs>
+        ${boxes}
+      </svg>
+    </div>`
+}
+

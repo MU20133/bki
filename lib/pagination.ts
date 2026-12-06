@@ -1,5 +1,7 @@
+import { buildContentChart, buildTopicMindMap } from './generated-visuals'
 import { CANONICAL_SECTION_ORDER } from './section-structure'
 import { clampPageCount, LANGUAGES, type DocSection, type Figure, type GeneratedDocument, type Language, type ProductType } from './types'
+import { layoutParagraphTexts } from './image-purification'
 
 export type McqItem = { question: string; options: string[]; answer: string; explanation: string }
 
@@ -7,7 +9,7 @@ export type Piece =
   | { kind: 'cover' }
   | { kind: 'lead'; text: string }
   | { kind: 'infographic' }
-  | { kind: 'section'; heading: string; step?: number; first?: string }
+  | { kind: 'section'; heading: string; step?: number; first?: string; evidence?: 'limited' | 'conflicting' }
   | { kind: 'paragraph'; text: string }
   | { kind: 'table'; label: string; rows: [string, string][] }
   | { kind: 'quote'; text: string; page?: number }
@@ -16,9 +18,88 @@ export type Piece =
   | { kind: 'warning'; title: string; items: string[] }
   | { kind: 'summary'; points: string[]; flags: string[]; clinical: string }
   | { kind: 'monitoring'; rows: [string, string, string][] }
-  | { kind: 'mcq'; items: McqItem[] }
+  | { kind: 'mcq'; items: McqItem[]; title?: string }
   | { kind: 'points'; title: string; items: string[] }
+    | { kind: 'chart'; heading: string; series: { label: string; value: number }[]; unit?: string; caption?: string }
+  | { kind: 'mindmap'; heading: string; root: string; branches: { label: string; items: string[] }[]; caption?: string }
   | { kind: 'references' }
+
+
+/** Per-page diagnostics used by the blank-page regression tests. */
+export type PageDiagnostics = {
+  pageIndex: number
+  hasBody: boolean
+  isBlank: boolean
+  isFigureOnly: boolean
+  /** Number of visual pieces (figures/diagrams/charts/mind maps) on the page. */
+  visualCount: number
+  /** Estimated text weight of the page (sum of text piece weights). */
+  textWeight: number
+  /** True when the text weight fits the reserved top-text zone. */
+  fitsTextZone: boolean
+}
+
+/** Per-page diagnostics used by the blank-page and zone regression tests. */
+export function diagnosePages(pages: Piece[][]): PageDiagnostics[] {
+  const visualKinds = new Set<Piece['kind']>(['figure', 'diagram', 'chart', 'mindmap'])
+  return pages.map((page, pageIndex) => {
+    let visualCount = 0
+    let textWeight = 0
+    let hasBody = false
+    for (const piece of page) {
+      if (visualKinds.has(piece.kind)) {
+        visualCount += 1
+        continue
+      }
+      hasBody = true
+      textWeight += estimatePieceWeight(piece)
+    }
+    const isBlank = page.length === 0
+    const isFigureOnly = page.length > 0 && visualCount === page.length
+    return { pageIndex, hasBody, isBlank, isFigureOnly: isFigureOnly && !isBlank, visualCount, textWeight, fitsTextZone: textWeight <= TEXT_ZONE_CAPACITY }
+  })
+}
+
+/**
+ * Rough text weight used to decide whether the top text zone is not overfull.
+ * Mirrors the relative scale of pieceWeight without depending on its position.
+ */
+function estimatePieceWeight(piece: Piece): number {
+  switch (piece.kind) {
+    case 'lead':
+      return 240 + piece.text.length * 1.25
+    case 'section':
+      return 190 + piece.heading.length * 1.7
+    case 'paragraph':
+      return 30 + piece.text.length * 1.25
+    case 'table':
+      return 300 + piece.rows.reduce((sum, row) => sum + row[1].length * 1.05, 0)
+    case 'quote':
+      return 230 + piece.text.length * 1.2
+    case 'warning':
+      return 260 + piece.items.reduce((sum, item) => sum + 42 + item.length * 1.15, 0)
+    case 'summary':
+      return 300 + piece.points.reduce((sum, item) => sum + 42 + item.length * 1.2, 0)
+    case 'monitoring':
+      return 290 + piece.rows.reduce((sum, row) => sum + 62 + row.join('').length * 1.05, 0)
+    case 'mcq':
+      // Each item renders four options plus an answer and an explanation, so it
+      // occupies roughly a third of the text zone; the old weight let two chunks
+      // share a page and clipped the list.
+      return 320 + piece.items.reduce((sum, item) => sum + 520 + item.options.join('').length * 0.95 + item.explanation.length * 1.05, 0)
+    case 'points':
+      return 210 + piece.items.reduce((sum, item) => sum + 56 + item.length * 1.35, 0)
+    default:
+      return 0
+  }
+}
+
+/** Text capacity of one reserved top zone, in the same weight units as pieceWeight. */
+export const TEXT_ZONE_CAPACITY = 4200
+/** Visual capacity of the reserved bottom zone, in pieceWeight units. */
+export const PAGE_VISUAL_CAPACITY = 6200
+
+
 
 const KEY_POINTS: Record<Language, string> = { en: 'Key points', ar: 'النقاط الرئيسية', fr: 'Points clés' }
 
@@ -112,7 +193,9 @@ export function pieceWeight(piece: Piece): number {
     case 'diagram':
       return 920 + piece.items.length * 70
     case 'figure': {
-      const aspect = Math.max(0.45, piece.figure.height / Math.max(1, piece.figure.width))
+      const width = Number(piece.figure.width) || 0
+      const height = Number(piece.figure.height) || 0
+      const aspect = width > 0 && height > 0 ? Math.max(0.45, height / width) : 1
       return 760 + Math.round(420 * Math.min(1.6, aspect))
     }
     case 'warning':
@@ -122,9 +205,16 @@ export function pieceWeight(piece: Piece): number {
     case 'monitoring':
       return 290 + piece.rows.reduce((sum, row) => sum + 62 + row.join('').length * 1.05, 0)
     case 'mcq':
-      return 320 + piece.items.reduce((sum, item) => sum + 80 + item.options.join('').length * 0.95 + item.explanation.length * 1.05, 0)
+      // Each item renders four options plus an answer and an explanation, so it
+      // occupies roughly a third of the text zone; the old weight let two chunks
+      // share a page and clipped the list.
+      return 320 + piece.items.reduce((sum, item) => sum + 520 + item.options.join('').length * 0.95 + item.explanation.length * 1.05, 0)
     case 'points':
       return 210 + piece.items.reduce((sum, item) => sum + 56 + item.length * 1.35, 0)
+    case 'chart':
+      return 780 + piece.series.reduce((sum, entry) => sum + entry.value * 0.6 + entry.label.length * 1.4, 0)
+    case 'mindmap':
+      return 900 + piece.branches.length * 140
     case 'references':
       return 620
   }
@@ -132,6 +222,12 @@ export function pieceWeight(piece: Piece): number {
 
 export function buildPieces(doc: GeneratedDocument, figures: Figure[], productType: ProductType, language: Language): Piece[] {
   const pieces: Piece[] = [{ kind: 'cover' }, { kind: 'infographic' }]
+  if (doc.sections.length >= 3) {
+    const chart = buildContentChart(doc)
+    const mindMap = buildTopicMindMap(doc)
+    if (chart.series.length >= 2) pieces.push({ kind: 'chart', heading: chart.heading, series: chart.series, caption: chart.caption, unit: chart.unit })
+    if (mindMap.branches.length >= 2) pieces.push({ kind: 'mindmap', heading: mindMap.heading, root: mindMap.root, branches: mindMap.branches, caption: mindMap.caption })
+  }
   const l = sectionLabels(language)
   const globalFigures = new Set<string>()
 
@@ -147,22 +243,8 @@ export function buildPieces(doc: GeneratedDocument, figures: Figure[], productTy
       kind: 'section',
       heading: section.heading,
       step: productType === 'manual' ? index + 1 : undefined,
+      ...(section.evidence ? { evidence: section.evidence } : {}),
     })
-
-    const sectionFigures: Piece[] = []
-    for (const figureId of section.figureIds) {
-      if (globalFigures.has(figureId)) continue
-      const figure = figures.find((f) => f.id === figureId)
-      if (!figure) continue
-      globalFigures.add(figureId)
-      const caption = doc.figureCaptions.find((c) => c.id === figureId)
-      sectionFigures.push({
-        kind: 'figure',
-        figure,
-        caption: caption?.caption ?? '',
-        alt: caption?.alt ?? caption?.caption ?? figure.id,
-      })
-    }
 
     if (id === 'quick-summary') {
       const flags = (doc.sections[10]?.body ? splitSentences(doc.sections[10].body) : []).filter((sentence) => DANGER_PATTERN.test(sentence)).slice(0, 4)
@@ -173,7 +255,11 @@ export function buildPieces(doc: GeneratedDocument, figures: Figure[], productTy
         clinical: doc.takeaways[0] ?? prose[0] ?? '',
       })
     } else if (id === 'self-test-mcq') {
-      content.push({ kind: 'mcq', items: parseMcqs(section.body, language) })
+      // A ten-item MCQ block is taller than any text zone and cannot be broken
+      // across pages (break-inside: avoid), so it is emitted in small groups and
+      // pagination is free to distribute them.
+      const items = parseMcqs(section.body, language)
+      for (let i = 0; i < items.length; i += 2) content.push({ kind: 'mcq', items: items.slice(i, i + 2), ...(i === 0 ? { title: l.mcq } : {}) })
     } else {
       for (let i = 0; i < prose.length; i += 3) content.push({ kind: 'paragraph', text: prose.slice(i, i + 3).join(' ') })
 
@@ -219,7 +305,67 @@ export function buildPieces(doc: GeneratedDocument, figures: Figure[], productTy
       }
     }
 
-    if (sectionFigures.length) content.splice(Math.min(1, content.length), 0, ...sectionFigures)
+    // Place each figure immediately after the paragraph it is bound to (when the
+    // section carries paragraph bindings); otherwise fall back to right after the
+    // section header so no figure is orphaned or duplicated.
+    const bindings = (section.figureBindings ?? []).slice().sort((a, b) => a.paragraphIndex - b.paragraphIndex)
+    const paragraphTexts = layoutParagraphTexts(section.body)
+    const figurePieces = new Map<string, Piece>()
+    for (const binding of bindings) {
+      const figure = figures.find((f) => f.id === binding.figureId)
+      if (!figure) continue
+      const caption = doc.figureCaptions.find((c) => c.id === figure.id)
+      figurePieces.set(figure.id, {
+        kind: 'figure',
+        figure,
+        caption: caption?.caption ?? '',
+        alt: caption?.alt ?? caption?.caption ?? figure.id,
+      })
+    }
+    // Figures not bound to a paragraph keep the legacy after-header placement.
+    const boundIds = new Set(bindings.map((b) => b.figureId))
+    for (const figureId of section.figureIds) {
+      if (boundIds.has(figureId)) continue
+      const figure = figures.find((f) => f.id === figureId)
+      if (!figure) continue
+      const caption = doc.figureCaptions.find((c) => c.id === figure.id)
+      figurePieces.set(figure.id, {
+        kind: 'figure',
+        figure,
+        caption: caption?.caption ?? '',
+        alt: caption?.alt ?? caption?.caption ?? figure.id,
+      })
+    }
+    if (figurePieces.size) {
+      const ordered: Piece[] = []
+      let lastParagraphIndex = -1
+      for (const piece of content) {
+        ordered.push(piece)
+        if (piece.kind === 'paragraph') {
+          const index = paragraphTexts.indexOf(piece.text)
+          if (index >= 0) {
+            lastParagraphIndex = index
+            for (const binding of bindings) {
+              if (binding.paragraphIndex !== index) continue
+              const piece2 = figurePieces.get(binding.figureId)
+              if (piece2) ordered.push(piece2)
+            }
+          }
+        }
+      }
+      // Unbound figures (or a binding whose paragraph was not found) stay at the end of
+      // the section so they are never stranded on a different page from their text.
+      const placed = new Set(ordered.filter((p) => p.kind === 'figure').map((p) => (p as { figure: { id: string } }).figure.id))
+      const leftovers = [...figurePieces.values()].filter((p) => !placed.has((p as { figure: { id: string } }).figure.id))
+      if (leftovers.length) {
+        if (lastParagraphIndex >= 0) {
+          const afterLast = ordered.findIndex((p, i) => i > lastParagraphIndex)
+          ordered.splice(afterLast < 0 ? ordered.length : afterLast, 0, ...leftovers)
+        } else ordered.push(...leftovers)
+      }
+      content.length = 0
+      content.push(...ordered)
+    }
     pieces.push(...content)
   })
 
@@ -248,7 +394,7 @@ function splitText(text: string): [string, string] | null {
   return [words.slice(0, half).join(' '), words.slice(half).join(' ')]
 }
 
-function expandPieces(pieces: Piece[], count: number): Piece[] {
+export function expandPieces(pieces: Piece[], count: number): Piece[] {
   const expanded = [...pieces]
   let guard = Math.max(80, count * 12)
   while (guard-- > 0) {
@@ -278,7 +424,31 @@ function expandPieces(pieces: Piece[], count: number): Piece[] {
 }
 
 const FLOW_FIXED = new Set<Piece['kind']>(['cover', 'infographic', 'references'])
-const flowMovable = (piece: Piece) => !FLOW_FIXED.has(piece.kind)
+const flowMovable = (piece: Piece) => !FLOW_FIXED.has(piece.kind) && piece.kind !== 'figure'
+
+/**
+ * True when moving the piece at `index` would separate it from a figure that
+ * immediately follows it on the same page (its binding anchor).
+ */
+const separatesFigureAnchor = (page: Piece[], index: number) =>
+  page[index]?.kind === 'paragraph' && page[index + 1]?.kind === 'figure'
+
+/** Last movable piece from the end that does not strand a figure from its anchor paragraph. */
+function lastMovable(page: Piece[]): number {
+  for (let j = page.length - 1; j >= 0; j--) {
+    if (flowMovable(page[j]) && !separatesFigureAnchor(page, j)) return j
+  }
+  return -1
+}
+
+/** First movable piece from the start that does not strand a figure from its anchor paragraph. */
+function firstMovable(page: Piece[]): number {
+  return page.findIndex((piece, index) => flowMovable(piece) && !separatesFigureAnchor(page, index))
+}
+
+
+/** True for pieces that count as a visual asset rather than body text. */
+const isVisualKind = (kind: Piece['kind']) => kind === 'figure' || kind === 'diagram' || kind === 'chart' || kind === 'mindmap'
 
 /** Keep the reading order while evening out the last few pieces between neighbours. */
 function balanceFlow(pages: Piece[][], weights: number[]) {
@@ -288,8 +458,7 @@ function balanceFlow(pages: Piece[][], weights: number[]) {
       const first = pages[i]
       const second = pages[i + 1]
       if (weights[i] > weights[i + 1] * 1.12) {
-        let at = -1
-        for (let j = first.length - 1; j >= 0; j--) if (flowMovable(first[j])) { at = j; break }
+        const at = lastMovable(first)
         if (at < 0) continue
         const [piece] = first.splice(at, 1)
         second.unshift(piece)
@@ -298,7 +467,7 @@ function balanceFlow(pages: Piece[][], weights: number[]) {
         weights[i + 1] += w
         changed = true
       } else if (weights[i + 1] > weights[i] * 1.12) {
-        const at = second.findIndex(flowMovable)
+        const at = firstMovable(second)
         if (at < 0) continue
         const [piece] = second.splice(at, 1)
         first.push(piece)
@@ -312,7 +481,16 @@ function balanceFlow(pages: Piece[][], weights: number[]) {
   }
 }
 
-export function paginate(pieces: Piece[], pageCount: number): { pages: Piece[][]; weights: number[]; average: number } {
+export interface PaginationZone {
+  textCapacity: number
+  visualCapacity: number
+  textZoneRatio: number
+  visualZoneRatio: number
+}
+
+export type PaginateResult = { pages: Piece[][]; weights: number[]; average: number; diagnostics: PageDiagnostics[]; zone: PaginationZone }
+
+export function paginate(pieces: Piece[], pageCount: number): PaginateResult {
   const count = clampPageCount(pageCount)
   const cover = pieces.find((piece) => piece.kind === 'cover') ?? null
   const infographic = pieces.find((piece) => piece.kind === 'infographic') ?? null
@@ -327,7 +505,7 @@ export function paginate(pieces: Piece[], pageCount: number): { pages: Piece[][]
       ...body,
       ...(references ? [references] : []),
     ]
-    return { pages: [only], weights: [only.reduce((sum, piece) => sum + pieceWeight(piece), 0)], average: 0 }
+    return { pages: [only], weights: [only.reduce((sum, piece) => sum + pieceWeight(piece), 0)], average: 0, diagnostics: diagnosePages([only]), zone: { textCapacity: TEXT_ZONE_CAPACITY, visualCapacity: PAGE_VISUAL_CAPACITY, textZoneRatio: 0.6, visualZoneRatio: 0.4 } }
   }
 
   const ordered: Piece[] = [
@@ -337,6 +515,7 @@ export function paginate(pieces: Piece[], pageCount: number): { pages: Piece[][]
     ...(!keepGlance && infographic ? [infographic] : []),
     ...(references ? [references] : []),
   ]
+
   const expanded = expandPieces(ordered, count * 2)
   const costs = expanded.map(pieceWeight)
   const total = costs.reduce((sum, weight) => sum + weight, 0)
@@ -351,6 +530,12 @@ export function paginate(pieces: Piece[], pageCount: number): { pages: Piece[][]
     const remainingPages = count - pageIndex
     if (pageIndex < count - 1 && pages[pageIndex].length > 0 && remainingPieces > remainingPages && used >= target) {
       pageIndex++
+      used = 0
+    }
+    // The cover always owns its own A4 sheet: packing the infographic, chart and
+    // mind map under it overflowed the visual zone into the footer.
+    if (pageIndex === 0 && pages[0].some((piece) => piece.kind === 'cover')) {
+      pageIndex = 1
       used = 0
     }
     pages[pageIndex].push(expanded[i])
@@ -369,17 +554,20 @@ export function paginate(pieces: Piece[], pageCount: number): { pages: Piece[][]
     }
   }
 
+  // Fill any empty interior page from the fullest donor, preferring pieces that are not
+  // part of a figure/anchor pair; as a last resort move any non-fixed piece.
   for (let i = 0; i < count; i++) {
     if (pages[i].length > 0) continue
-    let donor = 0
-    for (let j = 1; j < count; j++) if (pages[j].length > pages[donor].length) donor = j
-    if (weights[donor] <= 3200) break
-    let moved: Piece | undefined
-    if (pages[donor].length > 1) {
-      const at = pages[donor].findLastIndex(flowMovable)
-      if (at >= 0) moved = pages[donor].splice(at, 1)[0]
+    let donor = -1
+    for (let j = 0; j < count; j++) {
+      if (pages[j].length === 0) continue
+      if (donor < 0 || pages[j].length > pages[donor].length) donor = j
     }
-    if (!moved) break
+    if (donor < 0) break
+    const at = lastMovable(pages[donor])
+    const atLoose = at >= 0 ? at : pages[donor].findIndex((piece) => !FLOW_FIXED.has(piece.kind))
+    if (atLoose < 0) break
+    const moved = pages[donor].splice(atLoose, 1)[0]
     pages[i].push(moved)
     const w = pieceWeight(moved)
     weights[donor] -= w
@@ -387,7 +575,74 @@ export function paginate(pieces: Piece[], pageCount: number): { pages: Piece[][]
   }
 
   balanceFlow(pages, weights)
-  return { pages, weights, average: total / count }
+
+  // Second pass: no interior page may hold only a figure. Move a body piece onto a
+  // figure-only page when one is available from a neighbour, otherwise move the figure
+  // onto the nearest page that already carries body text.  // Second pass: no interior page may hold only a figure. Move a body piece onto a
+  // figure-only page when one is available from a neighbour, otherwise move the figure
+  // onto the nearest page that already carries body text.
+  const hasBodyPiece = (page: Piece[]) => page.some((piece) => !isVisualKind(piece.kind))
+  for (let passIdx = 0; passIdx < 3; passIdx++) {
+    let changed = false
+    for (let i = 0; i < count; i++) {
+      if (i === 0 || i === count - 1) continue
+      if (pages[i].length === 0 || hasBodyPiece(pages[i])) continue
+      // figure-only (or empty but not last) page: try to pull a body piece from a neighbour
+      const neighbourBody = [i - 1, i + 1].find((j) => j >= 0 && j < count && j !== i && hasBodyPiece(pages[j])) ?? -1
+      if (neighbourBody >= 0) {
+        const bodyIdx = pages[neighbourBody].findIndex((piece) => !isVisualKind(piece.kind))
+        if (bodyIdx >= 0) {
+          const [piece] = pages[neighbourBody].splice(bodyIdx, 1)
+          pages[i].push(piece)
+          const w = pieceWeight(piece)
+          weights[neighbourBody] -= w
+          weights[i] += w
+          changed = true
+          continue
+        }
+      }
+      // otherwise move a figure off the page onto a neighbour that has body
+      const figIdx = pages[i].findIndex((piece) => isVisualKind(piece.kind))
+      if (figIdx >= 0) {
+        const target = [i - 1, i + 1].find((j) => j >= 0 && j < count && j !== i && hasBodyPiece(pages[j])) ?? -1
+        if (target >= 0) {
+          const [piece] = pages[i].splice(figIdx, 1)
+          pages[target].push(piece)
+          const w = pieceWeight(piece)
+          weights[i] -= w
+          weights[target] += w
+          changed = true
+        }
+      }
+    }
+    if (!changed) break
+  }
+
+  // Final pass: any page still empty (or figure-only) gets a body piece from the
+  // fullest neighbour so no interior page is blank or furniture-only.
+  for (let pass = 0; pass < 4; pass++) {
+    let changed = false
+    for (let i = 0; i < count; i++) {
+      if (i === 0 || i === count - 1) continue
+      const ok = pages[i].length > 0 && pages[i].some((piece) => !isVisualKind(piece.kind))
+      if (ok) continue
+      const donor = [i - 1, i + 1].map((j) => j).find((j) => j >= 0 && j < count && j !== i && pages[j].some((piece) => !isVisualKind(piece.kind))) ?? -1
+      if (donor < 0) continue
+      const at = pages[donor].findIndex((piece) => !isVisualKind(piece.kind))
+      if (at < 0) continue
+      const [moved] = pages[donor].splice(at, 1)
+      pages[i].push(moved)
+      const w = pieceWeight(moved)
+      weights[donor] -= w
+      weights[i] += w
+      changed = true
+    }
+    if (!changed) break
+  }
+  return { pages, weights, average: total / count,
+    diagnostics: diagnosePages(pages),
+    zone: { textCapacity: TEXT_ZONE_CAPACITY, visualCapacity: PAGE_VISUAL_CAPACITY, textZoneRatio: 0.6, visualZoneRatio: 0.4 },
+  }
 }
 
 export const pageLabel = (language: Language) => LANGUAGES.find((l) => l.value === language)?.label ?? 'Publication'

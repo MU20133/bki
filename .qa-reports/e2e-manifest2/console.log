@@ -1,0 +1,13 @@
+info: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+log: [HMR] connected
+log: %c ____  _   _ _____ _____ ____       _ ____  
+|  _ \| | | |_   _| ____|  _ \     | / ___| 
+| |_) | | | | | | |  _| | |_) | _  | \___ \ 
+|  __/| |_| | | | | |___|  _ < | |_| |___) |
+|_|    \___/  |_| |_____|_| \_(_)___/|____/  color: #000fd8; font-weight: bold; font-size: 14px; font-family: monospace;
+log: %cSubmit this app to the Puter App Store:
+%chttps://apps.puter.com/ color: rgb(0, 57, 137); font-size: 18px; font-weight: bold; color: #3b82f6; font-size: 18px; font-weight: bold; text-decoration: underline;
+log: %cTo disable this message: %cputer.quiet = true color: #94a3b8; font-size: 11px; color: #94a3b8; font-size: 11px; font-style: italic;
+error: Failed to load resource: the server responded with a status of 404 (Not Found)
+log: {"event":"R1_FIGURE_FLOW","requestId":"Antiarrhythmic_Booklet.pdf::en::1796163704885","timestamp":"2026-12-01T22:21:44.885Z","requested":true,"fileProvided":true,"gateOutcome":"R1_SUCCESS","candidateHitsCount":0,"candidatesBeforePageFilter":15,"candidatesAfterPageFilter":14,"extractedCount":11,"rankedCount":0,"acceptedCount":0,"rejectedCount":0,"rejectedByRelevanceCount":0,"rejectedByMissingPageContextCount":0,"placedCount":0,"notPlacedCount":0,"composeAllowedCount":0,"composeRemovedCount":0,"renderedCount":0,"rejectionReasons":{},"placementFailureReasons":{},"r1FigureIdsByStage":{"extracted":["R1-FIG-001-P2","R1-FIG-002-P3","R1-FIG-003-P6","R1-FIG-004-P7","R1-FIG-005-P8","R1-FIG-006-P9","R1-FIG-007-P10","R1-FIG-008-P11","R1-FIG-009-P12","R1-FIG-010-P13","R1-FIG-011-P15"],"ranked":[],"accepted":[],"placed":[],"composeAllowed":[],"rendered":[]}}
+log: {"event":"R1_FIGURE_FLOW_DASHBOARD","r1Outcome":"R1_SUCCESS"}

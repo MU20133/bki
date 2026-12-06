@@ -1,0 +1,588 @@
+{
+  "input": {
+    "pdfPath": "Antiarrhythmic_Booklet.pdf",
+    "name": "Antiarrhythmic_Booklet.pdf",
+    "size": 2882825,
+    "pageCount": 26,
+    "textPages": 25,
+    "imagePages": 26,
+    "subject": "Antiarrhythmic drugs",
+    "targetPages": 15
+  },
+  "elapsedMs": 1859,
+  "scan": {
+    "keywords": [
+      "antiarrhythmic",
+      "drug"
+    ],
+    "ref1Hits": 22,
+    "mainTopic": "depolarised (ischaemic) tissue conduction slowing esmolol, atenolol repolarisation dronedarone (non-dihydropyridines) (Na ⁺ /K ⁺ -ATPase), Mg² ⁺ , atropine, iva"
+  },
+  "figureSummary": {
+    "placed": 8,
+    "tiers": {
+      "generated_svg": 8
+    },
+    "fromR1": 0,
+    "fromR2": 8,
+    "missingSectionId": 0,
+    "duplicateHashes": [],
+    "belowFloor": 0,
+    "minRelevance": 1
+  },
+  "qa": {
+    "canPublish": true,
+    "passed": true,
+    "totalElements": 34,
+    "visualElements": 8,
+    "textElements": 26,
+    "blockers": []
+  },
+  "figures": [
+    {
+      "id": "EDU-TOPUP-1",
+      "tier": "generated_svg",
+      "sectionId": "definition",
+      "sectionExists": true,
+      "listedInSection": true,
+      "sha256": "287f22bf4ad3…",
+      "sha256Len": 64,
+      "duplicateHash": false,
+      "relevanceScore": 1,
+      "reference": 2,
+      "page": 1,
+      "payloadBytes": 4066,
+      "caption": "Antiarrhythmic drugs - Pharmacological Mechanism and Clinical Pathway",
+      "sectionHeading": "Definition",
+      "sectionTermOverlap": 3
+    },
+    {
+      "id": "EDU-TOPUP-2",
+      "tier": "generated_svg",
+      "sectionId": "at-a-glance",
+      "sectionExists": true,
+      "listedInSection": true,
+      "sha256": "f808483cebb8…",
+      "sha256Len": 64,
+      "duplicateHash": false,
+      "relevanceScore": 1,
+      "reference": 2,
+      "page": 2,
+      "payloadBytes": 4066,
+      "caption": "Antiarrhythmic drugs - Pharmacological Mechanism and Clinical Pathway",
+      "sectionHeading": "At a Glance / Visual Infographic",
+      "sectionTermOverlap": 2
+    },
+    {
+      "id": "EDU-TOPUP-3",
+      "tier": "generated_svg",
+      "sectionId": "life-cycle-physiology",
+      "sectionExists": true,
+      "listedInSection": true,
+      "sha256": "eff9d82a4b21…",
+      "sha256Len": 64,
+      "duplicateHash": false,
+      "relevanceScore": 1,
+      "reference": 2,
+      "page": 3,
+      "payloadBytes": 4066,
+      "caption": "Antiarrhythmic drugs - Pharmacological Mechanism and Clinical Pathway",
+      "sectionHeading": "Life Cycle or Physiology",
+      "sectionTermOverlap": 3
+    },
+    {
+      "id": "EDU-TOPUP-4",
+      "tier": "generated_svg",
+      "sectionId": "etiology-causes",
+      "sectionExists": true,
+      "listedInSection": true,
+      "sha256": "bfa3ca84b0ae…",
+      "sha256Len": 64,
+      "duplicateHash": false,
+      "relevanceScore": 1,
+      "reference": 2,
+      "page": 4,
+      "payloadBytes": 4066,
+      "caption": "Antiarrhythmic drugs - Pharmacological Mechanism and Clinical Pathway",
+      "sectionHeading": "Etiology and Causes",
+      "sectionTermOverlap": 2
+    },
+    {
+      "id": "EDU-TOPUP-5",
+      "tier": "generated_svg",
+      "sectionId": "classification-nomenclature",
+      "sectionExists": true,
+      "listedInSection": true,
+      "sha256": "b5475266de3a…",
+      "sha256Len": 64,
+      "duplicateHash": false,
+      "relevanceScore": 1,
+      "reference": 2,
+      "page": 5,
+      "payloadBytes": 4066,
+      "caption": "Antiarrhythmic drugs - Pharmacological Mechanism and Clinical Pathway",
+      "sectionHeading": "Classification and Nomenclature",
+      "sectionTermOverlap": 2
+    },
+    {
+      "id": "EDU-TOPUP-6",
+      "tier": "generated_svg",
+      "sectionId": "mechanism-of-action",
+      "sectionExists": true,
+      "listedInSection": true,
+      "sha256": "dfe14fc4971b…",
+      "sha256Len": 64,
+      "duplicateHash": false,
+      "relevanceScore": 1,
+      "reference": 2,
+      "page": 6,
+      "payloadBytes": 4066,
+      "caption": "Antiarrhythmic drugs - Pharmacological Mechanism and Clinical Pathway",
+      "sectionHeading": "Mechanism of Action",
+      "sectionTermOverlap": 3
+    },
+    {
+      "id": "EDU-TOPUP-7",
+      "tier": "generated_svg",
+      "sectionId": "drugs-pharmacological-agents",
+      "sectionExists": true,
+      "listedInSection": true,
+      "sha256": "efbe33d76455…",
+      "sha256Len": 64,
+      "duplicateHash": false,
+      "relevanceScore": 1,
+      "reference": 2,
+      "page": 7,
+      "payloadBytes": 4066,
+      "caption": "Antiarrhythmic drugs - Pharmacological Mechanism and Clinical Pathway",
+      "sectionHeading": "Drugs / Pharmacological Agents",
+      "sectionTermOverlap": 4
+    },
+    {
+      "id": "EDU-TOPUP-8",
+      "tier": "generated_svg",
+      "sectionId": "pharmacokinetics-adme",
+      "sectionExists": true,
+      "listedInSection": true,
+      "sha256": "1c93bef8162a…",
+      "sha256Len": 64,
+      "duplicateHash": false,
+      "relevanceScore": 1,
+      "reference": 2,
+      "page": 8,
+      "payloadBytes": 4066,
+      "caption": "Antiarrhythmic drugs - Pharmacological Mechanism and Clinical Pathway",
+      "sectionHeading": "Pharmacokinetics (ADME)",
+      "sectionTermOverlap": 2
+    }
+  ],
+  "sections": [
+    {
+      "id": "definition",
+      "heading": "Definition",
+      "figureIds": [
+        "EDU-TOPUP-1"
+      ],
+      "bodyChars": 1050,
+      "sources": 2
+    },
+    {
+      "id": "at-a-glance",
+      "heading": "At a Glance / Visual Infographic",
+      "figureIds": [
+        "EDU-TOPUP-2"
+      ],
+      "bodyChars": 980,
+      "sources": 2
+    },
+    {
+      "id": "life-cycle-physiology",
+      "heading": "Life Cycle or Physiology",
+      "figureIds": [
+        "EDU-TOPUP-3"
+      ],
+      "bodyChars": 860,
+      "sources": 2
+    },
+    {
+      "id": "etiology-causes",
+      "heading": "Etiology and Causes",
+      "figureIds": [
+        "EDU-TOPUP-4"
+      ],
+      "bodyChars": 716,
+      "sources": 2
+    },
+    {
+      "id": "classification-nomenclature",
+      "heading": "Classification and Nomenclature",
+      "figureIds": [
+        "EDU-TOPUP-5"
+      ],
+      "bodyChars": 737,
+      "sources": 2
+    },
+    {
+      "id": "mechanism-of-action",
+      "heading": "Mechanism of Action",
+      "figureIds": [
+        "EDU-TOPUP-6"
+      ],
+      "bodyChars": 840,
+      "sources": 2
+    },
+    {
+      "id": "drugs-pharmacological-agents",
+      "heading": "Drugs / Pharmacological Agents",
+      "figureIds": [
+        "EDU-TOPUP-7"
+      ],
+      "bodyChars": 898,
+      "sources": 2
+    },
+    {
+      "id": "pharmacokinetics-adme",
+      "heading": "Pharmacokinetics (ADME)",
+      "figureIds": [
+        "EDU-TOPUP-8"
+      ],
+      "bodyChars": 860,
+      "sources": 2
+    },
+    {
+      "id": "pharmacodynamics",
+      "heading": "Pharmacodynamics",
+      "figureIds": [],
+      "bodyChars": 640,
+      "sources": 2
+    },
+    {
+      "id": "therapeutic-indications",
+      "heading": "Therapeutic Indications",
+      "figureIds": [],
+      "bodyChars": 749,
+      "sources": 2
+    },
+    {
+      "id": "contraindications-cautions",
+      "heading": "Contraindications and Cautions",
+      "figureIds": [],
+      "bodyChars": 850,
+      "sources": 2
+    },
+    {
+      "id": "adverse-drug-reactions",
+      "heading": "Adverse Drug Reactions",
+      "figureIds": [],
+      "bodyChars": 1024,
+      "sources": 2
+    },
+    {
+      "id": "drug-interactions",
+      "heading": "Drug Interactions",
+      "figureIds": [],
+      "bodyChars": 1007,
+      "sources": 2
+    },
+    {
+      "id": "therapeutic-monitoring",
+      "heading": "Therapeutic Monitoring",
+      "figureIds": [],
+      "bodyChars": 1025,
+      "sources": 2
+    },
+    {
+      "id": "special-populations",
+      "heading": "Special Populations",
+      "figureIds": [],
+      "bodyChars": 871,
+      "sources": 2
+    },
+    {
+      "id": "overdose-toxicity",
+      "heading": "Overdose and Toxicity Management",
+      "figureIds": [],
+      "bodyChars": 1018,
+      "sources": 2
+    },
+    {
+      "id": "quick-summary",
+      "heading": "Quick Summary",
+      "figureIds": [],
+      "bodyChars": 1393,
+      "sources": 2
+    },
+    {
+      "id": "self-test-mcq",
+      "heading": "Self-test: 10 MCQs with Answer and Explanation",
+      "figureIds": [],
+      "bodyChars": 1160,
+      "sources": 2
+    }
+  ],
+  "html": {
+    "chars": 123849,
+    "images": [
+      {
+        "src": "/fixed.png",
+        "ok": true,
+        "kind": "img",
+        "alt": "Logo"
+      },
+      {
+        "src": "/fixed.png",
+        "ok": true,
+        "kind": "img",
+        "alt": "Logo"
+      },
+      {
+        "src": "/fixed.png",
+        "ok": true,
+        "kind": "img",
+        "alt": "Logo"
+      },
+      {
+        "src": "/fixed.png",
+        "ok": true,
+        "kind": "img",
+        "alt": "Logo"
+      },
+      {
+        "src": "/fixed.png",
+        "ok": true,
+        "kind": "img",
+        "alt": "Logo"
+      },
+      {
+        "src": "/fixed.png",
+        "ok": true,
+        "kind": "img",
+        "alt": "Logo"
+      },
+      {
+        "src": "/fixed.png",
+        "ok": true,
+        "kind": "img",
+        "alt": "Logo"
+      },
+      {
+        "src": "/fixed.png",
+        "ok": true,
+        "kind": "img",
+        "alt": "Logo"
+      },
+      {
+        "src": "/fixed.png",
+        "ok": true,
+        "kind": "img",
+        "alt": "Logo"
+      },
+      {
+        "src": "/fixed.png",
+        "ok": true,
+        "kind": "img",
+        "alt": "Logo"
+      },
+      {
+        "src": "/fixed.png",
+        "ok": true,
+        "kind": "img",
+        "alt": "Logo"
+      },
+      {
+        "src": "/fixed.png",
+        "ok": true,
+        "kind": "img",
+        "alt": "Logo"
+      },
+      {
+        "src": "/fixed.png",
+        "ok": true,
+        "kind": "img",
+        "alt": "Logo"
+      },
+      {
+        "src": "/fixed.png",
+        "ok": true,
+        "kind": "img",
+        "alt": "Logo"
+      },
+      {
+        "src": "/fixed.png",
+        "ok": true,
+        "kind": "img",
+        "alt": "Logo"
+      },
+      {
+        "src": "<inline svg>",
+        "ok": true,
+        "kind": "inline_svg",
+        "alt": ""
+      },
+      {
+        "src": "<inline svg>",
+        "ok": true,
+        "kind": "inline_svg",
+        "alt": ""
+      },
+      {
+        "src": "<inline svg>",
+        "ok": true,
+        "kind": "inline_svg",
+        "alt": ""
+      },
+      {
+        "src": "<inline svg>",
+        "ok": true,
+        "kind": "inline_svg",
+        "alt": ""
+      },
+      {
+        "src": "<inline svg>",
+        "ok": true,
+        "kind": "inline_svg",
+        "alt": ""
+      },
+      {
+        "src": "<inline svg>",
+        "ok": true,
+        "kind": "inline_svg",
+        "alt": ""
+      },
+      {
+        "src": "<inline svg>",
+        "ok": true,
+        "kind": "inline_svg",
+        "alt": ""
+      },
+      {
+        "src": "<inline svg>",
+        "ok": true,
+        "kind": "inline_svg",
+        "alt": ""
+      },
+      {
+        "src": "<inline svg>",
+        "ok": true,
+        "kind": "inline_svg",
+        "alt": ""
+      },
+      {
+        "src": "<inline svg>",
+        "ok": true,
+        "kind": "inline_svg",
+        "alt": ""
+      },
+      {
+        "src": "<inline svg>",
+        "ok": true,
+        "kind": "inline_svg",
+        "alt": ""
+      }
+    ],
+    "brokenImages": [],
+    "pageFigures": [
+      1,
+      2,
+      3,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0
+    ]
+  },
+  "pdf": {
+    "bytes": 12450987,
+    "numPages": 15,
+    "pages": [
+      {
+        "page": 1,
+        "inkRatio": 0.5115,
+        "textChars": 0
+      },
+      {
+        "page": 2,
+        "inkRatio": 0.37,
+        "textChars": 0
+      },
+      {
+        "page": 3,
+        "inkRatio": 0.4122,
+        "textChars": 0
+      },
+      {
+        "page": 4,
+        "inkRatio": 0.4079,
+        "textChars": 0
+      },
+      {
+        "page": 5,
+        "inkRatio": 0.3727,
+        "textChars": 0
+      },
+      {
+        "page": 6,
+        "inkRatio": 0.3341,
+        "textChars": 0
+      },
+      {
+        "page": 7,
+        "inkRatio": 0.4143,
+        "textChars": 0
+      },
+      {
+        "page": 8,
+        "inkRatio": 0.3405,
+        "textChars": 0
+      },
+      {
+        "page": 9,
+        "inkRatio": 0.2724,
+        "textChars": 0
+      },
+      {
+        "page": 10,
+        "inkRatio": 0.3437,
+        "textChars": 0
+      },
+      {
+        "page": 11,
+        "inkRatio": 0.2904,
+        "textChars": 0
+      },
+      {
+        "page": 12,
+        "inkRatio": 0.3547,
+        "textChars": 0
+      },
+      {
+        "page": 13,
+        "inkRatio": 0.2987,
+        "textChars": 0
+      },
+      {
+        "page": 14,
+        "inkRatio": 0.2779,
+        "textChars": 0
+      },
+      {
+        "page": 15,
+        "inkRatio": 0.09,
+        "textChars": 0
+      }
+    ],
+    "filename": "depolarised-ischaemic-tissue-conduction-slowing-esmolol-aten-publication.pdf"
+  },
+  "artifacts": [
+    "booklet.html",
+    "depolarised-ischaemic-tissue-conduction-slowing-esmolol-aten-publication.pdf"
+  ]
+}

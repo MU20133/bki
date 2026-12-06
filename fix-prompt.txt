@@ -1,0 +1,18 @@
+﻿Act as a Senior TypeScript Engineer, PDF Rendering Specialist, and Test Engineer. Implement a surgical, production-ready fix for the figure resolution, semantic matching, and rendering pipeline in C:\Users\Dr.Mutaz Elibrahim\Desktop\ai-project\bki-booklet without breaking existing features.
+
+1. Dual-Path Architecture (Keep both independent and working):
+   - Visual Bento Path: lib/visual-bento-renderer.ts
+   - Classic Path: lib/render-document.ts
+
+2. Required Code Changes:
+   - Inspect lib/types.ts to verify the exact Figure interface. Ensure figureById and isValidImageDataUrl resolve all valid image sources on Figure without dropping valid figures.
+   - Fix sectionFigByIndex in lib/visual-bento-renderer.ts so it checks all entries in sec.figureIds (not just at(0)) while avoiding duplicate rendering.
+   - Refine matchFiguresToUnits(unified.units, figures) so units get relevant figures based on topic, reference, and page proximity without unjustified duplicates.
+   - Fix cardFig selection in lib/visual-bento-renderer.ts: remove the idx === 0 restriction and remove modulo cycling (uniquePool.at(pageIdx % ...)). Enforce strict priority: (1) u.figure if valid and unused, (2) valid unused figure from the originating section's figureIds, (3) semantically related unused figure from the validated pool, (4) null if none fits.
+   - Verify renderedFigBox preserves aspect ratio with object-fit: contain and displays reference + page caption. Verify lib/render-document.ts still renders all Classic Layout figures cleanly.
+   - Add concise [bki-figures] logs tracking extracted, validated, matched, and rendered figure counts.
+
+3. Mandatory End-to-End Verification:
+   - Run a practical test script using components/Antiarrhythmia_mini.pdf and components/Antiplatelet.pdf across both visual-bento-renderer.ts and render-document.ts.
+   - Verify in the compiled HTML/PDF output that real <img> tags exist with valid non-empty data:image/ sources and non-zero dimensions (no broken links or synthetic placeholders).
+   - Run npm run build to confirm zero TypeScript or build errors, then provide a structured summary of root causes, changes, and test metrics.

@@ -1,0 +1,261 @@
+{
+  "figureId": "p007-fig-01",
+  "items": [
+    {
+      "bbox": [
+        268.73,
+        174.29,
+        272.13,
+        180.55
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        268.73,
+        179.35
+      ],
+      "size": 6.26,
+      "text": "0"
+    },
+    {
+      "bbox": [
+        265.94,
+        188.46,
+        272.13,
+        194.72
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        265.94,
+        193.52
+      ],
+      "size": 6.26,
+      "text": "24"
+    },
+    {
+      "bbox": [
+        265.81,
+        202.64,
+        272.13,
+        208.9
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        265.81,
+        207.7
+      ],
+      "size": 6.26,
+      "text": "92"
+    },
+    {
+      "bbox": [
+        262.98,
+        216.81,
+        272.13,
+        223.07
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        262.98,
+        221.87
+      ],
+      "size": 6.26,
+      "text": "160"
+    },
+    {
+      "bbox": [
+        262.63,
+        230.98,
+        272.13,
+        237.24
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        262.63,
+        236.04
+      ],
+      "size": 6.26,
+      "text": "202"
+    },
+    {
+      "bbox": [
+        262.81,
+        245.16,
+        272.13,
+        251.42
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        262.81,
+        250.22
+      ],
+      "size": 6.26,
+      "text": "242"
+    },
+    {
+      "bbox": [
+        262.68,
+        259.33,
+        272.13,
+        265.59
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        262.68,
+        264.39
+      ],
+      "size": 6.26,
+      "text": "292"
+    },
+    {
+      "bbox": [
+        262.93,
+        273.5,
+        272.13,
+        279.76
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        262.93,
+        278.56
+      ],
+      "size": 6.26,
+      "text": "322"
+    },
+    {
+      "bbox": [
+        262.97,
+        287.68,
+        272.13,
+        293.94
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        262.97,
+        292.74
+      ],
+      "size": 6.26,
+      "text": "378"
+    },
+    {
+      "bbox": [
+        262.14,
+        301.85,
+        272.13,
+        308.11
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        262.14,
+        306.91
+      ],
+      "size": 6.26,
+      "text": "444"
+    },
+    {
+      "bbox": [
+        263.19,
+        316.02,
+        272.13,
+        322.28
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        263.19,
+        321.08
+      ],
+      "size": 6.26,
+      "text": "518"
+    },
+    {
+      "bbox": [
+        262.71,
+        330.2,
+        272.13,
+        336.46
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        262.71,
+        335.26
+      ],
+      "size": 6.26,
+      "text": "538"
+    },
+    {
+      "bbox": [
+        262.46,
+        344.37,
+        272.13,
+        350.63
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        262.46,
+        349.43
+      ],
+      "size": 6.26,
+      "text": "564"
+    },
+    {
+      "bbox": [
+        262.52,
+        358.54,
+        272.13,
+        364.8
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        262.52,
+        363.6
+      ],
+      "size": 6.26,
+      "text": "662"
+    },
+    {
+      "bbox": [
+        262.48,
+        372.71,
+        272.13,
+        378.98
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        262.48,
+        377.78
+      ],
+      "size": 6.26,
+      "text": "694"
+    },
+    {
+      "bbox": [
+        263.39,
+        386.89,
+        272.13,
+        393.15
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        263.39,
+        391.95
+      ],
+      "size": 6.26,
+      "text": "718"
+    },
+    {
+      "bbox": [
+        262.71,
+        401.06,
+        272.13,
+        407.32
+      ],
+      "font": "GriffithGothic-Bold",
+      "origin": [
+        262.71,
+        406.12
+      ],
+      "size": 6.26,
+      "text": "750"
+    }
+  ],
+  "sourcePage": 7
+}
